@@ -53,10 +53,6 @@ from src.screener import run_screener, run_ohlcv_screener
 from src.fred import fetch_fred_series
 from src.barometer import compute_barometer
 from src.macro_context import compute_macro_context, compute_gold_copper_item, MACRO_SERIES
-from src.flows import (
-    append_aum_snapshot, load_aum_history, compute_flows_aum,
-    append_shares_snapshot, load_shares_history, compute_flows,
-)
 from src.beta import compute_betas
 from src.lookthrough import compute_lookthrough
 from src.cot import compute_cot
@@ -182,35 +178,12 @@ def main():
     )
     print(f"Fetched fundamentals for {len(fundamentals)} ETFs")
 
-    # 4b. Fund-flow (S15 v2) — основният път брои ДЯЛОВЕТЕ: записваме днешния
-    #     shares-outstanding snapshot, после поток = цена × Δдялове (чист, без
-    #     ценово замърсяване). AUM snapshot-ът се трупа ПАРАЛЕЛНО за крос-чек.
-    #     Пълни се напред; "—" докато историята покрие прозореца.
-    print("\nComputing fund flows (v2: price x Δshares)...")
-    fund = fundamentals if not fundamentals.empty else None
-    shares_map = dict(zip(fund["ticker"], fund["shares_out"])) if fund is not None else {}
-    aum_map = dict(zip(fund["ticker"], fund["aum"])) if fund is not None else {}
-
-    shares_hist_path = DATA_DIR / "shares_history.parquet"
-    append_shares_snapshot(shares_hist_path, shares_map, latest_date)
-    shares_history = load_shares_history(shares_hist_path)
-    flows = compute_flows(shares_history, prices_df, latest_date)
-
-    aum_hist_path = DATA_DIR / "aum_history.parquet"
-    append_aum_snapshot(aum_hist_path, aum_map, latest_date)
-    aum_history = load_aum_history(aum_hist_path)
-
-    n_snap = shares_history["date"].nunique() if not shares_history.empty else 0
-    print(f"Flows v2: {len(flows)} ETFs with usable net flow "
-          f"(shares history: {n_snap} snapshots)")
-    # Крос-чек срещу v1 AUM-проксито (диагностика за validation gate-а; не се рендира).
-    flows_aum = compute_flows_aum(aum_history, prices_df, latest_date)
-    if not flows.empty and not flows_aum.empty:
-        cmp = flows.merge(flows_aum, on="ticker", suffixes=("_v2", "_aum"))
-        if not cmp.empty:
-            agree = (np.sign(cmp["est_flow_v2"]) == np.sign(cmp["est_flow_aum"])).mean()
-            print(f"Flows cross-check: {len(cmp)} overlap, "
-                  f"{agree*100:.0f}% same direction (v2 shares vs v1 AUM)")
+    # 4b. Потоците по фондове са МАХНАТИ (ПРОЛЕТР7, 26.11.2026, по избора на Цветослав).
+    #     yfinance `sharesOutstanding` е застинало число (GLD 260,3 млн. дяла на 10.10, 05.11 и
+    #     13.11 при AUM 141,7 -> 131,0 млрд), затова цена x Δдялове беше 0,0 при 64 фонда, а
+    #     AUM-проксито е стъпаловидно (ценови артефакт). Безплатен дневен източник на дялове
+    #     няма. `src/flows.py`, `data/shares_history.parquet` и `data/aum_history.parquet` са
+    #     замразени (не се пишат, остават четими); потокът на златото е тонажът на GLD в ядрото.
 
     # 5. RS Line Signals
     print("\nComputing RS Line signals...")
@@ -350,8 +323,10 @@ def main():
 
     # 6.10 COT позициониране (S18 batch 4) — CFTC keyless Socrata за commodity/rate
     #      ETF. MM net (стоки) / LEV net (лихви), percentile vs 3г; кеш ~седмично.
-    print("\nFetching COT positioning (CFTC)...")
-    cot = compute_cot(tickers, cache_path=DATA_DIR / "cot.parquet")
+    #      ПРОЛЕТР7: чете ядрото (data-core cot_*_net.json, групата primary), не CFTC.
+    #      С ключа за data-core (CI) недостъпно ядро е ЧЕРВЕНО, не празен COT.
+    print("\nReading COT positioning (data-core canon)...")
+    cot = compute_cot(tickers, require=bool(os.environ.get("DATACORE_RO_PAT")))
     n_cot = int(cot["cot_pctile"].notna().sum()) if not cot.empty else 0
     print(f"COT: {n_cot} ETFs with positioning percentile")
 
@@ -399,7 +374,7 @@ def main():
     render_frontend_data(
         deltas, screener, fundamentals, rs_signals,
         category_map, name_map, benchmark_map, output_path,
-        barometer=barometer, ohlcv_df=ohlcv_metrics, flows_df=flows,
+        barometer=barometer, ohlcv_df=ohlcv_metrics,
         spark_map=spark_map, macro=macro_context, betas_df=betas,
         lookthrough_df=lookthrough, cot_df=cot, movers=movers,
         heatstrip=heatstrip, intermarket=intermarket

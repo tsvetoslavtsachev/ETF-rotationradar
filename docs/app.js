@@ -105,24 +105,7 @@ function fmtDollarVol(v, flag) {
   const cls = flag === "thin" ? "negative" : "neutral";
   return `<span class="${cls}">${txt}</span>`;
 }
-function fmtFlow(pct, dollars, dir, windowDays) {
-  // Нетен поток за мащаб+посока (груба оценка). "—" докато историята не стигне.
-  if (pct == null) return `<span style="color:var(--text-muted)">—</span>`;
-  const p = parseFloat(pct);
-  if (isNaN(p)) return `<span style="color:var(--text-muted)">—</span>`;
-  const cls = p > 0 ? "positive" : p < 0 ? "negative" : "neutral";
-  const arrow = p > 0 ? "▲" : p < 0 ? "▼" : "·";
-  let dTxt = "";
-  if (dollars != null && !isNaN(parseFloat(dollars))) {
-    const n = Math.abs(parseFloat(dollars));
-    dTxt = n >= 1e9 ? "$" + (n / 1e9).toFixed(1) + "B"
-         : n >= 1e6 ? "$" + (n / 1e6).toFixed(0) + "M"
-         : "$" + (n / 1e3).toFixed(0) + "K";
-  }
-  const tip = `${dir === "in" ? "приток" : dir === "out" ? "отток" : "плоско"} ${dTxt}` +
-              (windowDays != null ? ` за ~${windowDays}д` : "");
-  return `<span class="${cls}" title="${tip}">${arrow}${Math.abs(p).toFixed(1)}%</span>`;
-}
+// fmtFlow е махнат (ПРОЛЕТР7, 26.11.2026): потоците по фондове бяха 0,0 по конструкция.
 function filteredByCategory(catSelectId) {
   const cat = document.getElementById(catSelectId).value;
   return cat === "all" ? DATA.etfs : DATA.etfs.filter(e => e.category === cat);
@@ -153,7 +136,7 @@ const EXPORT_COLS = [
   ["dist_52w_high", "vs52wH%"], ["drawdown_now", "DDnow%"], ["atr_pct", "ATR%"],
   ["stop_distance_pct", "Stop%"], ["expense_ratio", "ExpRatio%"], ["yield", "Yield%"],
   ["pe_ratio", "PE"], ["aum", "AUM"], ["dollar_vol_20d", "DollarVol20d"],
-  ["est_flow_pct", "Flow%"], ["beta_1y", "Beta1Y"], ["corr_1y", "Corr1Y"],
+  ["beta_1y", "Beta1Y"], ["corr_1y", "Corr1Y"],
   ["conc_top10", "ConcTop10%"], ["cot_pctile", "COTpctile"], ["cot_net", "COTnet"],
 ];
 function csvCell(v) {
@@ -422,7 +405,6 @@ function renderScreener() {
       <td class="num-cell">${e.pe_ratio != null ? fmtNum(e.pe_ratio, 1) : "—"}</td>
       <td class="num-cell">${fmtAUM(e.aum)}</td>
       <td class="num-cell">${fmtDollarVol(e.dollar_vol_20d, e.liquidity_flag)}</td>
-      <td class="num-cell">${fmtFlow(e.est_flow_pct, e.est_flow, e.flow_dir, e.flow_window_days)}</td>
       <td class="num-cell">${e.beta_1y != null ? fmtNum(e.beta_1y, 2) : "—"}</td>
       <td class="num-cell">${e.corr_1y != null ? fmtNum(e.corr_1y, 2) : "—"}</td>
       <td class="num-cell" title="${concTooltip(e)}">${e.conc_top10 != null ? fmtNum(e.conc_top10, 1) + "%" : "—"}</td>

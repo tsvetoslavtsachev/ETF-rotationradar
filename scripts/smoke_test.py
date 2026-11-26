@@ -282,22 +282,39 @@ try:
     assert "top_holdings_json" not in qqq, "raw JSON column should be stripped from payload"
 
     step("12. COT positioning (synthetic summarize + render coverage, без мрежа)")
-    from src.cot import summarize_cot
-    # текущ net силно над историята → percentile ~100; net=190, OI=1000 → 19% от OI
-    cot_rows = [{"m_money_positions_long_all": "200", "m_money_positions_short_all": "10",
-                 "open_interest_all": "1000", "report_date_as_yyyy_mm_dd": "2026-06-09T00:00:00.000"}]
-    cot_rows += [{"m_money_positions_long_all": "100", "m_money_positions_short_all": "80",
-                  "open_interest_all": "1000", "report_date_as_yyyy_mm_dd": f"2026-0{1+i%6}-01T00:00:00.000"}
-                 for i in range(11)]
-    summ = summarize_cot(cot_rows, "mm")
+    # ПРОЛЕТР7: COT се чете от ядрото (data-core cot_*_net.json, групата primary), не от CFTC.
+    from src.cot import summarize_canon, compute_cot, COT_MAP, CanonUnavailable
+    # текущ net силно над историята -> percentile 100; net=190, OI=1000 -> 19% от OI
+    canon_rows = [{"as_of": f"2026-0{1+i%5}-{10+i:02d}", "primary_net": 20.0, "open_interest": 1000.0}
+                  for i in range(11)]
+    canon_rows.append({"as_of": "2026-06-09", "primary_net": 190.0, "open_interest": 1000.0})
+    summ = summarize_canon(canon_rows)
     print(f"cot summ={summ}")
     assert summ["cot_pctile"] == 100, "current net above all history should be ~100 pctile"
     assert summ["cot_net"] == 190 and summ["cot_pct_oi"] == 19.0, "net/%OI mismatch"
-    assert summ["cot_date"] == "2026-06-09", "report date parse failed"
-    # TFF leveraged-money полета (различен суфикс) се разпознават
-    lev = summarize_cot([{"lev_money_positions_long": "50", "lev_money_positions_short": "70",
-                          "open_interest_all": "500", "report_date_as_yyyy_mm_dd": "2026-06-09"}] * 10, "lev")
-    assert lev["cot_net"] == -20, "leveraged net (long-short) should be -20"
+    assert summ["cot_date"] == "2026-06-09", "последният as_of е датата на отчета"
+    assert summarize_canon(canon_rows[:5]) is None, "под MIN_HIST седмици -> None"
+    # TLT няма серия в ядрото: чужд договор не се показва
+    assert COT_MAP["TLT"][0] is None, "TLT не бива да чете чужд договор"
+    # без ядро и с require -> червено, не празен COT
+    import tempfile as _tf
+    _empty = Path(_tf.mkdtemp())
+    _old = os.environ.pop("DATACORE_BASE_ROOT", None)
+    os.environ["DATACORE_BASE_ROOT"] = str(_empty)
+    try:
+        from src import cot as _cotmod
+        _orig = _cotmod.resolve_canon_dir
+        _cotmod.resolve_canon_dir = lambda root=None: None
+        try:
+            compute_cot(["GLD"], require=True)
+            raise AssertionError("недостъпно ядро с require трябва да гърми")
+        except CanonUnavailable:
+            pass
+        _cotmod.resolve_canon_dir = _orig
+    finally:
+        os.environ.pop("DATACORE_BASE_ROOT", None)
+        if _old is not None:
+            os.environ["DATACORE_BASE_ROOT"] = _old
     # render coverage: cot скаларите влизат в payload-а (GLD е в smoke вселената)
     cot_df = pd.DataFrame([{"ticker": "GLD", "cot_pctile": 100, "cot_net": 190, "cot_pct_oi": 19.0,
                             "cot_date": "2026-06-09", "cot_market": "Gold (COMEX)", "cot_kind": "Managed money"}])
@@ -307,6 +324,8 @@ try:
     gld = next(e for e in payload4["etfs"] if e["ticker"] == "GLD")
     assert gld.get("cot_pctile") == 100 and gld.get("cot_market") == "Gold (COMEX)", \
         "COT fields missing from payload"
+    # ПРОЛЕТР7: потоците са махнати; payload-ът не носи est_flow и съседите му
+    assert not any(k in gld for k in ("est_flow", "est_flow_pct", "flow_dir", "flow_window_days")),         "est_flow не бива да се появява в payload-а"
 
     step("13. movers since last week (synthetic ΔRank diff + render coverage, без мрежа)")
     # Две snapshot дати ~5 търговски дни апарт. Конструираме ранговете така, че:
