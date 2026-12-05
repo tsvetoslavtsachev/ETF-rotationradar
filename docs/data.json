@@ -1,13 +1,13 @@
 {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "etfs": [
     {
       "ticker": "ACWI",
       "current_rank": 53.84615384615385,
-      "abs_strength": 61.832061068702295,
+      "abs_strength": 61.06870229007634,
       "rank_1m_ago": 57.692307692307686,
       "rank_3m_ago": 53.84615384615385,
-      "base_rank_6m": 51.26796280642434,
+      "base_rank_6m": 51.352493660185964,
       "delta_1m": -3.8461538461538396,
       "delta_3m": 0.0,
       "quadrant_1m": "neutral",
@@ -199,10 +199,10 @@
       "ticker": "AGG",
       "current_rank": 38.88888888888889,
       "abs_strength": 29.00763358778626,
-      "rank_1m_ago": 38.88888888888889,
+      "rank_1m_ago": 33.33333333333333,
       "rank_3m_ago": 38.88888888888889,
-      "base_rank_6m": 47.19169719169719,
-      "delta_1m": 0.0,
+      "base_rank_6m": 46.88644688644689,
+      "delta_1m": 5.555555555555564,
       "delta_3m": 0.0,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
@@ -228,8 +228,8 @@
       "dollar_vol_20d": 1085030838.81,
       "dollar_vol_trend": -2.3843,
       "liquidity_flag": "ok",
-      "beta_1y": -0.02,
-      "corr_1y": -0.07,
+      "beta_1y": -0.01,
+      "corr_1y": -0.04,
       "conc_top10": null,
       "cot_pctile": null,
       "cot_net": null,
@@ -358,10 +358,10 @@
       "current_rank": 67.74193548387096,
       "abs_strength": 79.38931297709924,
       "rank_1m_ago": 74.19354838709677,
-      "rank_3m_ago": 80.64516129032258,
-      "base_rank_6m": 76.1786600496278,
+      "rank_3m_ago": 87.09677419354838,
+      "base_rank_6m": 76.28500531726338,
       "delta_1m": -6.451612903225808,
-      "delta_3m": -12.903225806451616,
+      "delta_3m": -19.354838709677423,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
       "name": "Global X AI & Technology",
@@ -386,7 +386,7 @@
       "dollar_vol_20d": 111048282.64,
       "dollar_vol_trend": 28.167,
       "liquidity_flag": "ok",
-      "beta_1y": 1.75,
+      "beta_1y": 1.74,
       "corr_1y": 0.88,
       "conc_top10": 33.2,
       "cot_pctile": null,
@@ -552,10 +552,10 @@
       "current_rank": 100.0,
       "abs_strength": 97.70992366412213,
       "rank_1m_ago": 93.54838709677419,
-      "rank_3m_ago": 90.32258064516128,
-      "base_rank_6m": 81.77951081176887,
+      "rank_3m_ago": 93.54838709677419,
+      "base_rank_6m": 82.38213399503721,
       "delta_1m": 6.451612903225808,
-      "delta_3m": 9.677419354838719,
+      "delta_3m": 6.451612903225808,
       "quadrant_1m": "stable_winner",
       "quadrant_3m": "stable_winner",
       "name": "ARK Genomic Revolution",
@@ -580,8 +580,8 @@
       "dollar_vol_20d": 181813904.91,
       "dollar_vol_trend": -22.2672,
       "liquidity_flag": "ok",
-      "beta_1y": 1.55,
-      "corr_1y": 0.49,
+      "beta_1y": 1.5,
+      "corr_1y": 0.48,
       "conc_top10": 58.2,
       "cot_pctile": null,
       "cot_net": null,
@@ -737,11 +737,11 @@
       "ticker": "ARKK",
       "current_rank": 38.70967741935484,
       "abs_strength": 38.16793893129771,
-      "rank_1m_ago": 45.16129032258064,
-      "rank_3m_ago": 12.903225806451612,
-      "base_rank_6m": 23.60864941510103,
-      "delta_1m": -6.451612903225801,
-      "delta_3m": 25.806451612903228,
+      "rank_1m_ago": 48.38709677419355,
+      "rank_3m_ago": 16.129032258064516,
+      "base_rank_6m": 23.679546260191422,
+      "delta_1m": -9.677419354838712,
+      "delta_3m": 22.580645161290324,
       "quadrant_1m": "chronic_loser",
       "quadrant_3m": "riser",
       "name": "ARK Innovation",
@@ -766,8 +766,8 @@
       "dollar_vol_20d": 511885076.21,
       "dollar_vol_trend": 17.369,
       "liquidity_flag": "ok",
-      "beta_1y": 1.81,
-      "corr_1y": 0.75,
+      "beta_1y": 1.77,
+      "corr_1y": 0.73,
       "conc_top10": 45.1,
       "cot_pctile": null,
       "cot_net": null,
@@ -933,7 +933,7 @@
       "abs_strength": 40.458015267175576,
       "rank_1m_ago": 94.44444444444444,
       "rank_3m_ago": 77.77777777777779,
-      "base_rank_6m": 71.55067155067155,
+      "base_rank_6m": 72.1001221001221,
       "delta_1m": 0.0,
       "delta_3m": 16.666666666666657,
       "quadrant_1m": "neutral",
@@ -961,7 +961,7 @@
       "dollar_vol_trend": -1.7124,
       "liquidity_flag": "ok",
       "beta_1y": 0.06,
-      "corr_1y": 0.34,
+      "corr_1y": 0.33,
       "conc_top10": null,
       "cot_pctile": null,
       "cot_net": null,
@@ -1089,13 +1089,13 @@
       "ticker": "BLOK",
       "current_rank": 16.129032258064516,
       "abs_strength": 6.106870229007633,
-      "rank_1m_ago": 22.58064516129032,
-      "rank_3m_ago": 16.129032258064516,
-      "base_rank_6m": 21.127259836937256,
-      "delta_1m": -6.451612903225804,
-      "delta_3m": 0.0,
+      "rank_1m_ago": 25.806451612903224,
+      "rank_3m_ago": 12.903225806451612,
+      "base_rank_6m": 21.09181141439206,
+      "delta_1m": -9.677419354838708,
+      "delta_3m": 3.225806451612904,
       "quadrant_1m": "chronic_loser",
-      "quadrant_3m": "chronic_loser",
+      "quadrant_3m": "riser",
       "name": "Amplify Transformational Data",
       "category": "Thematic",
       "benchmark": "SPY",
@@ -1118,8 +1118,8 @@
       "dollar_vol_20d": 10424662.9,
       "dollar_vol_trend": -16.6059,
       "liquidity_flag": "ok",
-      "beta_1y": 1.69,
-      "corr_1y": 0.73,
+      "beta_1y": 1.67,
+      "corr_1y": 0.72,
       "conc_top10": 29.4,
       "cot_pctile": null,
       "cot_net": null,
@@ -1285,7 +1285,7 @@
       "abs_strength": 28.24427480916031,
       "rank_1m_ago": 44.44444444444444,
       "rank_3m_ago": 33.33333333333333,
-      "base_rank_6m": 44.2002442002442,
+      "base_rank_6m": 44.07814407814408,
       "delta_1m": -11.111111111111114,
       "delta_3m": 0.0,
       "quadrant_1m": "neutral",
@@ -1312,8 +1312,8 @@
       "dollar_vol_20d": 797094166.44,
       "dollar_vol_trend": 0.3943,
       "liquidity_flag": "ok",
-      "beta_1y": -0.02,
-      "corr_1y": -0.06,
+      "beta_1y": -0.01,
+      "corr_1y": -0.04,
       "conc_top10": null,
       "cot_pctile": null,
       "cot_net": null,
@@ -1442,12 +1442,12 @@
       "current_rank": 50.0,
       "abs_strength": 30.53435114503817,
       "rank_1m_ago": 55.55555555555556,
-      "rank_3m_ago": 44.44444444444444,
-      "base_rank_6m": 24.05372405372405,
+      "rank_3m_ago": 50.0,
+      "base_rank_6m": 24.6031746031746,
       "delta_1m": -5.555555555555557,
-      "delta_3m": 5.555555555555557,
+      "delta_3m": 0.0,
       "quadrant_1m": "chronic_loser",
-      "quadrant_3m": "riser",
+      "quadrant_3m": "chronic_loser",
       "name": "Vanguard Total Intl Bond",
       "category": "Fixed Income",
       "benchmark": "BND",
@@ -1471,7 +1471,7 @@
       "dollar_vol_trend": 17.7626,
       "liquidity_flag": "ok",
       "beta_1y": 0.05,
-      "corr_1y": 0.22,
+      "corr_1y": 0.23,
       "conc_top10": null,
       "cot_pctile": null,
       "cot_net": null,
@@ -1601,7 +1601,7 @@
       "abs_strength": 13.740458015267176,
       "rank_1m_ago": 32.25806451612903,
       "rank_3m_ago": 25.806451612903224,
-      "base_rank_6m": 30.698333924140375,
+      "base_rank_6m": 30.521091811414394,
       "delta_1m": -3.2258064516129004,
       "delta_3m": 3.2258064516129075,
       "quadrant_1m": "neutral",
@@ -1628,8 +1628,8 @@
       "dollar_vol_20d": 37301205.18,
       "dollar_vol_trend": 35.9892,
       "liquidity_flag": "ok",
-      "beta_1y": 1.64,
-      "corr_1y": 0.87,
+      "beta_1y": 1.63,
+      "corr_1y": 0.86,
       "conc_top10": 58.7,
       "cot_pctile": null,
       "cot_net": null,
@@ -1794,10 +1794,10 @@
       "current_rank": 93.54838709677419,
       "abs_strength": 95.41984732824427,
       "rank_1m_ago": 87.09677419354838,
-      "rank_3m_ago": 41.935483870967744,
-      "base_rank_6m": 41.2974122651542,
+      "rank_3m_ago": 45.16129032258064,
+      "base_rank_6m": 42.11272598369372,
       "delta_1m": 6.451612903225808,
-      "delta_3m": 51.61290322580645,
+      "delta_3m": 48.38709677419355,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
       "name": "Global X Cybersecurity",
@@ -1822,8 +1822,8 @@
       "dollar_vol_20d": 180361028.72,
       "dollar_vol_trend": 54.9073,
       "liquidity_flag": "ok",
-      "beta_1y": 1.12,
-      "corr_1y": 0.4,
+      "beta_1y": 1.11,
+      "corr_1y": 0.39,
       "conc_top10": 63.1,
       "cot_pctile": null,
       "cot_net": null,
@@ -1981,7 +1981,7 @@
       "abs_strength": 90.07633587786259,
       "rank_1m_ago": 83.87096774193549,
       "rank_3m_ago": 74.19354838709677,
-      "base_rank_6m": 58.09996455157745,
+      "base_rank_6m": 58.77348457993619,
       "delta_1m": 0.0,
       "delta_3m": 9.677419354838719,
       "quadrant_1m": "neutral",
@@ -2008,8 +2008,8 @@
       "dollar_vol_20d": 233974067.62,
       "dollar_vol_trend": 6.078,
       "liquidity_flag": "ok",
-      "beta_1y": 1.16,
-      "corr_1y": 0.55,
+      "beta_1y": 1.15,
+      "corr_1y": 0.54,
       "conc_top10": 55.8,
       "cot_pctile": null,
       "cot_net": null,
@@ -2175,7 +2175,7 @@
       "abs_strength": 83.96946564885496,
       "rank_1m_ago": 70.96774193548387,
       "rank_3m_ago": 35.483870967741936,
-      "base_rank_6m": 37.04360155973059,
+      "base_rank_6m": 37.64622474299894,
       "delta_1m": 0.0,
       "delta_3m": 35.483870967741936,
       "quadrant_1m": "neutral",
@@ -2202,8 +2202,8 @@
       "dollar_vol_20d": 6686399.66,
       "dollar_vol_trend": -14.1832,
       "liquidity_flag": "ok",
-      "beta_1y": 1.24,
-      "corr_1y": 0.52,
+      "beta_1y": 1.23,
+      "corr_1y": 0.51,
       "conc_top10": 48.6,
       "cot_pctile": null,
       "cot_net": null,
@@ -2368,10 +2368,10 @@
       "current_rank": 19.35483870967742,
       "abs_strength": 6.870229007633588,
       "rank_1m_ago": 19.35483870967742,
-      "rank_3m_ago": 58.06451612903226,
-      "base_rank_6m": 63.665366891173335,
+      "rank_3m_ago": 61.29032258064516,
+      "base_rank_6m": 62.88550159517901,
       "delta_1m": 0.0,
-      "delta_3m": -38.70967741935485,
+      "delta_3m": -41.935483870967744,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
       "name": "SPDR S&P Kensho Clean Power",
@@ -2396,8 +2396,8 @@
       "dollar_vol_20d": 877912.35,
       "dollar_vol_trend": 12.9915,
       "liquidity_flag": "thin",
-      "beta_1y": 1.31,
-      "corr_1y": 0.63,
+      "beta_1y": 1.27,
+      "corr_1y": 0.61,
       "conc_top10": 38.3,
       "cot_pctile": null,
       "cot_net": null,
@@ -2590,7 +2590,7 @@
       "dollar_vol_20d": 298500946.99,
       "dollar_vol_trend": 25.34,
       "liquidity_flag": "ok",
-      "beta_1y": 1.92,
+      "beta_1y": 1.91,
       "corr_1y": 0.65,
       "conc_top10": null,
       "cot_pctile": null,
@@ -2719,10 +2719,10 @@
       "ticker": "CORN",
       "current_rank": 56.25,
       "abs_strength": 19.84732824427481,
-      "rank_1m_ago": 25.0,
+      "rank_1m_ago": 31.25,
       "rank_3m_ago": 6.25,
-      "base_rank_6m": 14.217032967032967,
-      "delta_1m": 31.25,
+      "base_rank_6m": 14.491758241758241,
+      "delta_1m": 25.0,
       "delta_3m": 50.0,
       "quadrant_1m": "riser",
       "quadrant_3m": "riser",
@@ -2749,12 +2749,12 @@
       "dollar_vol_trend": -38.6178,
       "liquidity_flag": "thin",
       "beta_1y": 0.14,
-      "corr_1y": 0.14,
+      "corr_1y": 0.13,
       "conc_top10": null,
-      "cot_pctile": 40.0,
-      "cot_net": -94892.0,
-      "cot_pct_oi": -4.2,
-      "cot_date": "2026-11-24",
+      "cot_pctile": 37.0,
+      "cot_net": -108370.0,
+      "cot_pct_oi": -4.9,
+      "cot_date": "2026-12-01",
       "cot_market": "Corn",
       "cot_kind": "Managed money \u00b7 \u0444\u044e\u0447\u044a\u0440\u0441\u0438 \u0438 \u043e\u043f\u0446\u0438\u0438",
       "aum": 107166760.0,
@@ -2878,10 +2878,10 @@
       "current_rank": 81.25,
       "abs_strength": 84.7328244274809,
       "rank_1m_ago": 68.75,
-      "rank_3m_ago": 81.25,
-      "base_rank_6m": 53.22802197802198,
+      "rank_3m_ago": 75.0,
+      "base_rank_6m": 53.70879120879121,
       "delta_1m": 12.5,
-      "delta_3m": 0.0,
+      "delta_3m": 6.25,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
       "name": "United States Copper Index",
@@ -2909,10 +2909,10 @@
       "beta_1y": 0.89,
       "corr_1y": 0.66,
       "conc_top10": null,
-      "cot_pctile": 35.0,
-      "cot_net": 23148.0,
-      "cot_pct_oi": 7.4,
-      "cot_date": "2026-11-24",
+      "cot_pctile": 27.0,
+      "cot_net": 18215.0,
+      "cot_pct_oi": 5.9,
+      "cot_date": "2026-12-01",
       "cot_market": "Copper",
       "cot_kind": "Managed money \u00b7 \u0444\u044e\u0447\u044a\u0440\u0441\u0438 \u0438 \u043e\u043f\u0446\u0438\u0438",
       "aum": 663276992.0,
@@ -3037,7 +3037,7 @@
       "abs_strength": 42.74809160305343,
       "rank_1m_ago": 37.5,
       "rank_3m_ago": 12.5,
-      "base_rank_6m": 20.87912087912088,
+      "base_rank_6m": 21.085164835164836,
       "delta_1m": 25.0,
       "delta_3m": 50.0,
       "quadrant_1m": "riser",
@@ -3064,7 +3064,7 @@
       "dollar_vol_20d": 28106333.98,
       "dollar_vol_trend": -5.9924,
       "liquidity_flag": "ok",
-      "beta_1y": 0.17,
+      "beta_1y": 0.18,
       "corr_1y": 0.25,
       "conc_top10": null,
       "cot_pctile": null,
@@ -3194,10 +3194,10 @@
       "current_rank": 87.5,
       "abs_strength": 93.12977099236642,
       "rank_1m_ago": 81.25,
-      "rank_3m_ago": 56.25,
-      "base_rank_6m": 64.76648351648352,
+      "rank_3m_ago": 50.0,
+      "base_rank_6m": 65.10989010989012,
       "delta_1m": 6.25,
-      "delta_3m": 31.25,
+      "delta_3m": 37.5,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
       "name": "Invesco DB Commodity",
@@ -3222,8 +3222,8 @@
       "dollar_vol_20d": 28478900.09,
       "dollar_vol_trend": 8.3212,
       "liquidity_flag": "ok",
-      "beta_1y": 0.01,
-      "corr_1y": 0.01,
+      "beta_1y": 0.0,
+      "corr_1y": 0.0,
       "conc_top10": null,
       "cot_pctile": null,
       "cot_net": null,
@@ -3353,7 +3353,7 @@
       "abs_strength": 82.44274809160305,
       "rank_1m_ago": 54.54545454545454,
       "rank_3m_ago": 63.63636363636363,
-      "base_rank_6m": 55.14485514485514,
+      "base_rank_6m": 55.24475524475524,
       "delta_1m": 18.181818181818194,
       "delta_3m": 9.0909090909091,
       "quadrant_1m": "neutral",
@@ -3575,7 +3575,7 @@
       "dollar_vol_trend": 9.6319,
       "liquidity_flag": "ok",
       "beta_1y": 0.78,
-      "corr_1y": 0.87,
+      "corr_1y": 0.86,
       "conc_top10": 54.3,
       "cot_pctile": null,
       "cot_net": null,
@@ -3741,7 +3741,7 @@
       "abs_strength": 80.91603053435115,
       "rank_1m_ago": 45.45454545454545,
       "rank_3m_ago": 45.45454545454545,
-      "base_rank_6m": 56.84315684315685,
+      "base_rank_6m": 56.74325674325674,
       "delta_1m": 18.18181818181818,
       "delta_3m": 18.18181818181818,
       "quadrant_1m": "neutral",
@@ -3769,7 +3769,7 @@
       "dollar_vol_trend": 14.2166,
       "liquidity_flag": "ok",
       "beta_1y": 0.29,
-      "corr_1y": 0.35,
+      "corr_1y": 0.36,
       "conc_top10": 19.5,
       "cot_pctile": null,
       "cot_net": null,
@@ -3935,7 +3935,7 @@
       "abs_strength": 74.04580152671755,
       "rank_1m_ago": 88.46153846153845,
       "rank_3m_ago": 88.46153846153845,
-      "base_rank_6m": 87.65849535080304,
+      "base_rank_6m": 87.70076077768385,
       "delta_1m": -11.538461538461519,
       "delta_3m": -11.538461538461519,
       "quadrant_1m": "decayer",
@@ -3962,8 +3962,8 @@
       "dollar_vol_20d": 2043133520.62,
       "dollar_vol_trend": 29.8904,
       "liquidity_flag": "ok",
-      "beta_1y": 1.34,
-      "corr_1y": 0.8,
+      "beta_1y": 1.33,
+      "corr_1y": 0.79,
       "conc_top10": 37.5,
       "cot_pctile": null,
       "cot_net": null,
@@ -4128,10 +4128,10 @@
       "current_rank": 38.46153846153847,
       "abs_strength": 51.908396946564885,
       "rank_1m_ago": 65.38461538461539,
-      "rank_3m_ago": 80.76923076923077,
-      "base_rank_6m": 82.79797125950972,
+      "rank_3m_ago": 84.61538461538461,
+      "base_rank_6m": 82.50211327134404,
       "delta_1m": -26.92307692307692,
-      "delta_3m": -42.30769230769231,
+      "delta_3m": -46.153846153846146,
       "quadrant_1m": "decayer",
       "quadrant_3m": "decayer",
       "name": "iShares MSCI Israel",
@@ -4156,7 +4156,7 @@
       "dollar_vol_20d": 7349465.18,
       "dollar_vol_trend": 9.9072,
       "liquidity_flag": "ok",
-      "beta_1y": 1.05,
+      "beta_1y": 1.04,
       "corr_1y": 0.62,
       "conc_top10": 54.5,
       "cot_pctile": null,
@@ -4323,7 +4323,7 @@
       "abs_strength": 32.06106870229007,
       "rank_1m_ago": 61.111111111111114,
       "rank_3m_ago": 100.0,
-      "base_rank_6m": 93.52869352869354,
+      "base_rank_6m": 93.1013431013431,
       "delta_1m": 0.0,
       "delta_3m": -38.888888888888886,
       "quadrant_1m": "stable_winner",
@@ -4350,8 +4350,8 @@
       "dollar_vol_20d": 736271733.73,
       "dollar_vol_trend": -3.3507,
       "liquidity_flag": "ok",
-      "beta_1y": 0.21,
-      "corr_1y": 0.52,
+      "beta_1y": 0.22,
+      "corr_1y": 0.55,
       "conc_top10": null,
       "cot_pctile": null,
       "cot_net": null,
@@ -4481,7 +4481,7 @@
       "abs_strength": 78.62595419847328,
       "rank_1m_ago": 26.923076923076923,
       "rank_3m_ago": 26.923076923076923,
-      "base_rank_6m": 27.049873203719358,
+      "base_rank_6m": 27.007607776838544,
       "delta_1m": 61.53846153846153,
       "delta_3m": 61.53846153846153,
       "quadrant_1m": "neutral",
@@ -4508,8 +4508,8 @@
       "dollar_vol_20d": 87075992.52,
       "dollar_vol_trend": 5.1856,
       "liquidity_flag": "ok",
-      "beta_1y": 0.77,
-      "corr_1y": 0.65,
+      "beta_1y": 0.76,
+      "corr_1y": 0.64,
       "conc_top10": 65.8,
       "cot_pctile": null,
       "cot_net": null,
@@ -4674,10 +4674,10 @@
       "current_rank": 92.3076923076923,
       "abs_strength": 80.1526717557252,
       "rank_1m_ago": 69.23076923076923,
-      "rank_3m_ago": 61.53846153846154,
-      "base_rank_6m": 66.9061707523246,
+      "rank_3m_ago": 69.23076923076923,
+      "base_rank_6m": 66.94843617920542,
       "delta_1m": 23.07692307692308,
-      "delta_3m": 30.769230769230766,
+      "delta_3m": 23.07692307692308,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
       "name": "iShares MSCI Canada",
@@ -4869,7 +4869,7 @@
       "abs_strength": 43.51145038167939,
       "rank_1m_ago": 23.076923076923077,
       "rank_3m_ago": 19.230769230769234,
-      "base_rank_6m": 19.188503803888423,
+      "base_rank_6m": 19.315300084530854,
       "delta_1m": 7.692307692307693,
       "delta_3m": 11.538461538461537,
       "quadrant_1m": "riser",
@@ -4896,7 +4896,7 @@
       "dollar_vol_20d": 65818066.22,
       "dollar_vol_trend": 38.8215,
       "liquidity_flag": "ok",
-      "beta_1y": 0.91,
+      "beta_1y": 0.92,
       "corr_1y": 0.74,
       "conc_top10": 63.0,
       "cot_pctile": null,
@@ -5061,10 +5061,10 @@
       "ticker": "EWI",
       "current_rank": 42.30769230769231,
       "abs_strength": 54.19847328244275,
-      "rank_1m_ago": 53.84615384615385,
+      "rank_1m_ago": 50.0,
       "rank_3m_ago": 76.92307692307693,
-      "base_rank_6m": 65.89180050718512,
-      "delta_1m": -11.53846153846154,
+      "base_rank_6m": 65.80726965342349,
+      "delta_1m": -7.692307692307693,
       "delta_3m": -34.61538461538463,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
@@ -5256,10 +5256,10 @@
       "current_rank": 84.61538461538461,
       "abs_strength": 77.09923664122137,
       "rank_1m_ago": 80.76923076923077,
-      "rank_3m_ago": 69.23076923076923,
-      "base_rank_6m": 71.80896027049873,
+      "rank_3m_ago": 73.07692307692307,
+      "base_rank_6m": 71.93575655114117,
       "delta_1m": 3.8461538461538396,
-      "delta_3m": 15.384615384615387,
+      "delta_3m": 11.538461538461547,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
       "name": "iShares MSCI Japan",
@@ -5284,8 +5284,8 @@
       "dollar_vol_20d": 499318062.24,
       "dollar_vol_trend": 21.1518,
       "liquidity_flag": "ok",
-      "beta_1y": 1.11,
-      "corr_1y": 0.76,
+      "beta_1y": 1.1,
+      "corr_1y": 0.75,
       "conc_top10": 29.7,
       "cot_pctile": null,
       "cot_net": null,
@@ -5479,7 +5479,7 @@
       "dollar_vol_trend": 5.8517,
       "liquidity_flag": "ok",
       "beta_1y": 0.74,
-      "corr_1y": 0.63,
+      "corr_1y": 0.64,
       "conc_top10": 73.3,
       "cot_pctile": null,
       "cot_net": null,
@@ -5645,7 +5645,7 @@
       "abs_strength": 25.954198473282442,
       "rank_1m_ago": 19.230769230769234,
       "rank_3m_ago": 23.076923076923077,
-      "base_rank_6m": 22.56973795435334,
+      "base_rank_6m": 22.52747252747253,
       "delta_1m": 0.0,
       "delta_3m": -3.846153846153843,
       "quadrant_1m": "chronic_loser",
@@ -5673,7 +5673,7 @@
       "dollar_vol_trend": -5.4562,
       "liquidity_flag": "ok",
       "beta_1y": 0.74,
-      "corr_1y": 0.64,
+      "corr_1y": 0.63,
       "conc_top10": 59.1,
       "cot_pctile": null,
       "cot_net": null,
@@ -5836,12 +5836,12 @@
     {
       "ticker": "EWS",
       "current_rank": 61.53846153846154,
-      "abs_strength": 64.8854961832061,
+      "abs_strength": 64.12213740458014,
       "rank_1m_ago": 76.92307692307693,
-      "rank_3m_ago": 34.61538461538461,
-      "base_rank_6m": 51.81741335587489,
+      "rank_3m_ago": 46.15384615384615,
+      "base_rank_6m": 52.366863905325445,
       "delta_1m": -15.384615384615394,
-      "delta_3m": 26.923076923076927,
+      "delta_3m": 15.384615384615387,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
       "name": "iShares MSCI Singapore",
@@ -5866,7 +5866,7 @@
       "dollar_vol_20d": 54130223.37,
       "dollar_vol_trend": 2.8026,
       "liquidity_flag": "ok",
-      "beta_1y": 0.71,
+      "beta_1y": 0.72,
       "corr_1y": 0.67,
       "conc_top10": 84.0,
       "cot_pctile": null,
@@ -6060,8 +6060,8 @@
       "dollar_vol_20d": 1143529427.37,
       "dollar_vol_trend": 60.1204,
       "liquidity_flag": "ok",
-      "beta_1y": 2.32,
-      "corr_1y": 0.84,
+      "beta_1y": 2.31,
+      "corr_1y": 0.83,
       "conc_top10": 47.8,
       "cot_pctile": null,
       "cot_net": null,
@@ -6225,11 +6225,11 @@
       "ticker": "EWU",
       "current_rank": 80.76923076923077,
       "abs_strength": 76.33587786259542,
-      "rank_1m_ago": 46.15384615384615,
-      "rank_3m_ago": 38.46153846153847,
-      "base_rank_6m": 47.252747252747255,
-      "delta_1m": 34.61538461538462,
-      "delta_3m": 42.30769230769231,
+      "rank_1m_ago": 42.30769230769231,
+      "rank_3m_ago": 34.61538461538461,
+      "base_rank_6m": 47.21048182586644,
+      "delta_1m": 38.46153846153847,
+      "delta_3m": 46.15384615384616,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
       "name": "iShares MSCI UK",
@@ -6254,8 +6254,8 @@
       "dollar_vol_20d": 59328375.05,
       "dollar_vol_trend": 17.5459,
       "liquidity_flag": "ok",
-      "beta_1y": 0.6,
-      "corr_1y": 0.6,
+      "beta_1y": 0.59,
+      "corr_1y": 0.59,
       "conc_top10": 53.5,
       "cot_pctile": null,
       "cot_net": null,
@@ -6419,10 +6419,10 @@
       "ticker": "EWW",
       "current_rank": 73.07692307692307,
       "abs_strength": 73.2824427480916,
-      "rank_1m_ago": 50.0,
+      "rank_1m_ago": 53.84615384615385,
       "rank_3m_ago": 65.38461538461539,
-      "base_rank_6m": 63.56720202874049,
-      "delta_1m": 23.076923076923066,
+      "base_rank_6m": 63.31360946745563,
+      "delta_1m": 19.23076923076922,
       "delta_3m": 7.692307692307679,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
@@ -6642,8 +6642,8 @@
       "dollar_vol_20d": 2507148402.17,
       "dollar_vol_trend": -0.025,
       "liquidity_flag": "ok",
-      "beta_1y": 2.24,
-      "corr_1y": 0.63,
+      "beta_1y": 2.21,
+      "corr_1y": 0.62,
       "conc_top10": 61.7,
       "cot_pctile": null,
       "cot_net": null,
@@ -6808,10 +6808,10 @@
       "current_rank": 23.076923076923077,
       "abs_strength": 32.82442748091603,
       "rank_1m_ago": 92.3076923076923,
-      "rank_3m_ago": 73.07692307692307,
-      "base_rank_6m": 76.62721893491124,
+      "rank_3m_ago": 61.53846153846154,
+      "base_rank_6m": 76.66948436179206,
       "delta_1m": -69.23076923076923,
-      "delta_3m": -49.999999999999986,
+      "delta_3m": -38.46153846153847,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
       "name": "iShares MSCI Brazil",
@@ -6836,8 +6836,8 @@
       "dollar_vol_20d": 1213150253.78,
       "dollar_vol_trend": -28.907,
       "liquidity_flag": "ok",
-      "beta_1y": 1.08,
-      "corr_1y": 0.4,
+      "beta_1y": 1.1,
+      "corr_1y": 0.41,
       "conc_top10": 49.1,
       "cot_pctile": null,
       "cot_net": null,
@@ -7003,7 +7003,7 @@
       "abs_strength": 45.80152671755725,
       "rank_1m_ago": 30.76923076923077,
       "rank_3m_ago": 57.692307692307686,
-      "base_rank_6m": 42.39222316145393,
+      "base_rank_6m": 42.265426880811496,
       "delta_1m": 3.846153846153843,
       "delta_3m": -23.076923076923073,
       "quadrant_1m": "neutral",
@@ -7194,11 +7194,11 @@
     {
       "ticker": "FAN",
       "current_rank": 61.29032258064516,
-      "abs_strength": 65.64885496183206,
-      "rank_1m_ago": 58.06451612903226,
+      "abs_strength": 64.8854961832061,
+      "rank_1m_ago": 54.83870967741935,
       "rank_3m_ago": 64.51612903225806,
-      "base_rank_6m": 67.74193548387096,
-      "delta_1m": 3.225806451612897,
+      "base_rank_6m": 67.56469337114498,
+      "delta_1m": 6.451612903225808,
       "delta_3m": -3.225806451612904,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
@@ -7224,8 +7224,8 @@
       "dollar_vol_20d": 584591.71,
       "dollar_vol_trend": -40.9035,
       "liquidity_flag": "thin",
-      "beta_1y": 0.52,
-      "corr_1y": 0.44,
+      "beta_1y": 0.5,
+      "corr_1y": 0.42,
       "conc_top10": 54.4,
       "cot_pctile": null,
       "cot_net": null,
@@ -7391,7 +7391,7 @@
       "abs_strength": 4.580152671755725,
       "rank_1m_ago": 6.451612903225806,
       "rank_3m_ago": 3.225806451612903,
-      "base_rank_6m": 3.899326479971641,
+      "base_rank_6m": 3.863878057426444,
       "delta_1m": 6.451612903225806,
       "delta_3m": 9.677419354838708,
       "quadrant_1m": "riser",
@@ -7418,7 +7418,7 @@
       "dollar_vol_20d": 1054073.52,
       "dollar_vol_trend": 2.6047,
       "liquidity_flag": "thin",
-      "beta_1y": 1.38,
+      "beta_1y": 1.37,
       "corr_1y": 0.67,
       "conc_top10": 52.0,
       "cot_pctile": null,
@@ -7585,7 +7585,7 @@
       "abs_strength": 41.221374045801525,
       "rank_1m_ago": 100.0,
       "rank_3m_ago": 88.88888888888889,
-      "base_rank_6m": 78.81562881562883,
+      "base_rank_6m": 79.60927960927961,
       "delta_1m": 0.0,
       "delta_3m": 11.111111111111114,
       "quadrant_1m": "neutral",
@@ -7612,8 +7612,8 @@
       "dollar_vol_20d": 109533902.8,
       "dollar_vol_trend": -3.1538,
       "liquidity_flag": "ok",
-      "beta_1y": 0.01,
-      "corr_1y": 0.28,
+      "beta_1y": 0.02,
+      "corr_1y": 0.34,
       "conc_top10": null,
       "cot_pctile": null,
       "cot_net": null,
@@ -7770,8 +7770,8 @@
       "dollar_vol_20d": 6316912.02,
       "dollar_vol_trend": -26.2791,
       "liquidity_flag": "ok",
-      "beta_1y": 0.07,
-      "corr_1y": 0.19,
+      "beta_1y": 0.08,
+      "corr_1y": 0.21,
       "conc_top10": null,
       "cot_pctile": null,
       "cot_net": null,
@@ -7901,7 +7901,7 @@
       "abs_strength": 22.137404580152673,
       "rank_1m_ago": 25.0,
       "rank_3m_ago": 50.0,
-      "base_rank_6m": 55.494505494505496,
+      "base_rank_6m": 54.67032967032967,
       "delta_1m": 25.0,
       "delta_3m": 0.0,
       "quadrant_1m": "neutral",
@@ -7928,8 +7928,8 @@
       "dollar_vol_20d": 8831118.65,
       "dollar_vol_trend": 84.9279,
       "liquidity_flag": "ok",
-      "beta_1y": 0.05,
-      "corr_1y": 0.11,
+      "beta_1y": 0.06,
+      "corr_1y": 0.13,
       "conc_top10": null,
       "cot_pctile": null,
       "cot_net": null,
@@ -8058,10 +8058,10 @@
       "current_rank": 11.538461538461538,
       "abs_strength": 7.633587786259542,
       "rank_1m_ago": 15.384615384615385,
-      "rank_3m_ago": 15.384615384615385,
+      "rank_3m_ago": 11.538461538461538,
       "base_rank_6m": 11.369399830938292,
       "delta_1m": -3.8461538461538467,
-      "delta_3m": -3.8461538461538467,
+      "delta_3m": 0.0,
       "quadrant_1m": "chronic_loser",
       "quadrant_3m": "chronic_loser",
       "name": "iShares China Large-Cap",
@@ -8086,8 +8086,8 @@
       "dollar_vol_20d": 808385350.14,
       "dollar_vol_trend": 18.16,
       "liquidity_flag": "ok",
-      "beta_1y": 0.47,
-      "corr_1y": 0.37,
+      "beta_1y": 0.48,
+      "corr_1y": 0.38,
       "conc_top10": 58.3,
       "cot_pctile": null,
       "cot_net": null,
@@ -8253,7 +8253,7 @@
       "abs_strength": 22.900763358778626,
       "rank_1m_ago": 50.0,
       "rank_3m_ago": 25.0,
-      "base_rank_6m": 28.846153846153847,
+      "base_rank_6m": 29.12087912087912,
       "delta_1m": 25.0,
       "delta_3m": 50.0,
       "quadrant_1m": "neutral",
@@ -8281,7 +8281,7 @@
       "dollar_vol_trend": -4.2707,
       "liquidity_flag": "ok",
       "beta_1y": 0.0,
-      "corr_1y": 0.0,
+      "corr_1y": 0.01,
       "conc_top10": null,
       "cot_pctile": null,
       "cot_net": null,
@@ -8409,11 +8409,11 @@
       "ticker": "GDX",
       "current_rank": 50.0,
       "abs_strength": 19.083969465648856,
-      "rank_1m_ago": 50.0,
-      "rank_3m_ago": 50.0,
-      "base_rank_6m": 59.27197802197802,
-      "delta_1m": 0.0,
-      "delta_3m": 0.0,
+      "rank_1m_ago": 56.25,
+      "rank_3m_ago": 56.25,
+      "base_rank_6m": 59.13461538461539,
+      "delta_1m": -6.25,
+      "delta_3m": -6.25,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
       "name": "VanEck Gold Miners",
@@ -8438,7 +8438,7 @@
       "dollar_vol_20d": 2338889776.73,
       "dollar_vol_trend": 19.8378,
       "liquidity_flag": "ok",
-      "beta_1y": 1.67,
+      "beta_1y": 1.68,
       "corr_1y": 0.46,
       "conc_top10": null,
       "cot_pctile": null,
@@ -8567,10 +8567,10 @@
       "ticker": "GDXJ",
       "current_rank": 25.0,
       "abs_strength": 12.977099236641221,
-      "rank_1m_ago": 56.25,
+      "rank_1m_ago": 62.5,
       "rank_3m_ago": 68.75,
-      "base_rank_6m": 66.34615384615384,
-      "delta_1m": -31.25,
+      "base_rank_6m": 66.20879120879121,
+      "delta_1m": -37.5,
       "delta_3m": -43.75,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
@@ -8596,7 +8596,7 @@
       "dollar_vol_20d": 546325579.48,
       "dollar_vol_trend": 15.7218,
       "liquidity_flag": "ok",
-      "beta_1y": 1.95,
+      "beta_1y": 1.96,
       "corr_1y": 0.49,
       "conc_top10": null,
       "cot_pctile": null,
@@ -8725,11 +8725,11 @@
       "ticker": "GII",
       "current_rank": 48.38709677419355,
       "abs_strength": 48.091603053435115,
-      "rank_1m_ago": 48.38709677419355,
-      "rank_3m_ago": 32.25806451612903,
-      "base_rank_6m": 36.12194257355548,
-      "delta_1m": 0.0,
-      "delta_3m": 16.12903225806452,
+      "rank_1m_ago": 45.16129032258064,
+      "rank_3m_ago": 29.03225806451613,
+      "base_rank_6m": 36.33463310882666,
+      "delta_1m": 3.225806451612911,
+      "delta_3m": 19.35483870967742,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
       "name": "SPDR Global Infrastructure",
@@ -8755,7 +8755,7 @@
       "dollar_vol_trend": 63.9199,
       "liquidity_flag": "ok",
       "beta_1y": 0.22,
-      "corr_1y": 0.3,
+      "corr_1y": 0.29,
       "conc_top10": 38.6,
       "cot_pctile": null,
       "cot_net": null,
@@ -8770,7 +8770,7 @@
       "pe_ratio": 19.411245,
       "holdings_turnover": 10.0,
       "is_bullish": true,
-      "days_in_trend": 26.0,
+      "days_in_trend": 27.0,
       "last_signal": 1.0,
       "spark": [
         57.415,
@@ -8921,7 +8921,7 @@
       "abs_strength": 14.50381679389313,
       "rank_1m_ago": 12.5,
       "rank_3m_ago": 25.0,
-      "base_rank_6m": 30.63186813186813,
+      "base_rank_6m": 30.357142857142858,
       "delta_1m": 18.75,
       "delta_3m": 6.25,
       "quadrant_1m": "neutral",
@@ -8951,10 +8951,10 @@
       "beta_1y": 0.77,
       "corr_1y": 0.46,
       "conc_top10": null,
-      "cot_pctile": 14.0,
-      "cot_net": 100524.0,
-      "cot_pct_oi": 19.3,
-      "cot_date": "2026-11-24",
+      "cot_pctile": 6.0,
+      "cot_net": 92562.0,
+      "cot_pct_oi": 18.1,
+      "cot_date": "2026-12-01",
       "cot_market": "Gold (COMEX)",
       "cot_kind": "Managed money \u00b7 \u0444\u044e\u0447\u044a\u0440\u0441\u0438 \u0438 \u043e\u043f\u0446\u0438\u0438",
       "aum": 131009642496.0,
@@ -9079,7 +9079,7 @@
       "abs_strength": 27.480916030534353,
       "rank_1m_ago": 27.77777777777778,
       "rank_3m_ago": 27.77777777777778,
-      "base_rank_6m": 26.190476190476186,
+      "base_rank_6m": 26.31257631257631,
       "delta_1m": 0.0,
       "delta_3m": 0.0,
       "quadrant_1m": "neutral",
@@ -9107,7 +9107,7 @@
       "dollar_vol_trend": 59.572,
       "liquidity_flag": "ok",
       "beta_1y": -0.04,
-      "corr_1y": -0.17,
+      "corr_1y": -0.14,
       "conc_top10": null,
       "cot_pctile": null,
       "cot_net": null,
@@ -9237,7 +9237,7 @@
       "abs_strength": 91.6030534351145,
       "rank_1m_ago": 90.32258064516128,
       "rank_3m_ago": 77.41935483870968,
-      "base_rank_6m": 60.900389932648,
+      "base_rank_6m": 61.680255228642324,
       "delta_1m": -3.225806451612897,
       "delta_3m": 9.677419354838705,
       "quadrant_1m": "neutral",
@@ -9264,8 +9264,8 @@
       "dollar_vol_20d": 64613298.1,
       "dollar_vol_trend": 23.0485,
       "liquidity_flag": "ok",
-      "beta_1y": 0.97,
-      "corr_1y": 0.44,
+      "beta_1y": 0.96,
+      "corr_1y": 0.43,
       "conc_top10": 51.9,
       "cot_pctile": null,
       "cot_net": null,
@@ -9426,10 +9426,10 @@
       "current_rank": 66.66666666666666,
       "abs_strength": 34.35114503816794,
       "rank_1m_ago": 83.33333333333334,
-      "rank_3m_ago": 72.22222222222221,
+      "rank_3m_ago": 83.33333333333334,
       "base_rank_6m": 80.64713064713065,
       "delta_1m": -16.666666666666686,
-      "delta_3m": -5.555555555555557,
+      "delta_3m": -16.666666666666686,
       "quadrant_1m": "decayer",
       "quadrant_3m": "decayer",
       "name": "iShares High Yield Bond",
@@ -9455,7 +9455,7 @@
       "dollar_vol_trend": -15.337,
       "liquidity_flag": "ok",
       "beta_1y": 0.13,
-      "corr_1y": 0.58,
+      "corr_1y": 0.59,
       "conc_top10": null,
       "cot_pctile": null,
       "cot_net": null,
@@ -9585,7 +9585,7 @@
       "abs_strength": 15.267175572519085,
       "rank_1m_ago": 18.75,
       "rank_3m_ago": 31.25,
-      "base_rank_6m": 37.01923076923077,
+      "base_rank_6m": 36.744505494505496,
       "delta_1m": 18.75,
       "delta_3m": 6.25,
       "quadrant_1m": "neutral",
@@ -9615,10 +9615,10 @@
       "beta_1y": 0.77,
       "corr_1y": 0.46,
       "conc_top10": null,
-      "cot_pctile": 14.0,
-      "cot_net": 100524.0,
-      "cot_pct_oi": 19.3,
-      "cot_date": "2026-11-24",
+      "cot_pctile": 6.0,
+      "cot_net": 92562.0,
+      "cot_pct_oi": 18.1,
+      "cot_date": "2026-12-01",
       "cot_market": "Gold (COMEX)",
       "cot_kind": "Managed money \u00b7 \u0444\u044e\u0447\u044a\u0440\u0441\u0438 \u0438 \u043e\u043f\u0446\u0438\u0438",
       "aum": 58116382720.0,
@@ -9743,7 +9743,7 @@
       "abs_strength": 87.02290076335878,
       "rank_1m_ago": 77.41935483870968,
       "rank_3m_ago": 83.87096774193549,
-      "base_rank_6m": 75.71783055654024,
+      "base_rank_6m": 76.0014179369018,
       "delta_1m": -3.225806451612911,
       "delta_3m": -9.677419354838719,
       "quadrant_1m": "neutral",
@@ -9770,7 +9770,7 @@
       "dollar_vol_20d": 487177901.26,
       "dollar_vol_trend": 23.3359,
       "liquidity_flag": "ok",
-      "beta_1y": 0.79,
+      "beta_1y": 0.78,
       "corr_1y": 0.53,
       "conc_top10": 51.4,
       "cot_pctile": null,
@@ -9928,10 +9928,10 @@
       "current_rank": 32.25806451612903,
       "abs_strength": 17.557251908396946,
       "rank_1m_ago": 41.935483870967744,
-      "rank_3m_ago": 61.29032258064516,
-      "base_rank_6m": 66.2885501595179,
+      "rank_3m_ago": 51.61290322580645,
+      "base_rank_6m": 65.82772066643034,
       "delta_1m": -9.677419354838712,
-      "delta_3m": -29.032258064516128,
+      "delta_3m": -19.354838709677416,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
       "name": "iShares Global Clean Energy",
@@ -9956,8 +9956,8 @@
       "dollar_vol_20d": 86864921.15,
       "dollar_vol_trend": -13.3608,
       "liquidity_flag": "ok",
-      "beta_1y": 1.08,
-      "corr_1y": 0.6,
+      "beta_1y": 1.06,
+      "corr_1y": 0.59,
       "conc_top10": 51.7,
       "cot_pctile": null,
       "cot_net": null,
@@ -10123,7 +10123,7 @@
       "abs_strength": 23.66412213740458,
       "rank_1m_ago": 11.11111111111111,
       "rank_3m_ago": 11.11111111111111,
-      "base_rank_6m": 18.925518925518926,
+      "base_rank_6m": 18.68131868131868,
       "delta_1m": 5.555555555555554,
       "delta_3m": 5.555555555555554,
       "quadrant_1m": "riser",
@@ -10150,13 +10150,13 @@
       "dollar_vol_20d": 1023633512.48,
       "dollar_vol_trend": -0.0805,
       "liquidity_flag": "ok",
-      "beta_1y": -0.05,
-      "corr_1y": -0.14,
+      "beta_1y": -0.04,
+      "corr_1y": -0.12,
       "conc_top10": null,
-      "cot_pctile": 1.0,
-      "cot_net": -2566916.0,
-      "cot_pct_oi": -38.9,
-      "cot_date": "2026-11-24",
+      "cot_pctile": 3.0,
+      "cot_net": -2468464.0,
+      "cot_pct_oi": -39.5,
+      "cot_date": "2026-12-01",
       "cot_market": "UST 10Y Note",
       "cot_kind": "Leveraged funds \u00b7 \u0441\u0430\u043c\u043e \u0444\u044e\u0447\u044a\u0440\u0441\u0438",
       "aum": 43529359360.0,
@@ -10280,10 +10280,10 @@
       "current_rank": 65.38461538461539,
       "abs_strength": 69.46564885496184,
       "rank_1m_ago": 84.61538461538461,
-      "rank_3m_ago": 84.61538461538461,
-      "base_rank_6m": 82.58664412510566,
+      "rank_3m_ago": 80.76923076923077,
+      "base_rank_6m": 82.62890955198648,
       "delta_1m": -19.230769230769226,
-      "delta_3m": -19.230769230769226,
+      "delta_3m": -15.384615384615387,
       "quadrant_1m": "decayer",
       "quadrant_3m": "decayer",
       "name": "iShares Core MSCI EM",
@@ -10308,8 +10308,8 @@
       "dollar_vol_20d": 1190154728.7,
       "dollar_vol_trend": 13.1719,
       "liquidity_flag": "ok",
-      "beta_1y": 1.33,
-      "corr_1y": 0.81,
+      "beta_1y": 1.32,
+      "corr_1y": 0.8,
       "conc_top10": 33.0,
       "cot_pctile": null,
       "cot_net": null,
@@ -10474,10 +10474,10 @@
       "current_rank": 46.15384615384615,
       "abs_strength": 56.48854961832062,
       "rank_1m_ago": 34.61538461538461,
-      "rank_3m_ago": 42.30769230769231,
+      "rank_3m_ago": 38.46153846153847,
       "base_rank_6m": 35.798816568047336,
       "delta_1m": 11.53846153846154,
-      "delta_3m": 3.8461538461538467,
+      "delta_3m": 7.692307692307686,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
       "name": "iShares Core MSCI Europe",
@@ -10666,11 +10666,11 @@
     {
       "ticker": "IFRA",
       "current_rank": 58.06451612903226,
-      "abs_strength": 64.12213740458014,
-      "rank_1m_ago": 54.83870967741935,
+      "abs_strength": 63.358778625954194,
+      "rank_1m_ago": 51.61290322580645,
       "rank_3m_ago": 38.70967741935484,
-      "base_rank_6m": 48.67068415455512,
-      "delta_1m": 3.225806451612911,
+      "base_rank_6m": 48.741580999645514,
+      "delta_1m": 6.451612903225815,
       "delta_3m": 19.354838709677423,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
@@ -10696,8 +10696,8 @@
       "dollar_vol_20d": 16831520.12,
       "dollar_vol_trend": -7.8191,
       "liquidity_flag": "ok",
-      "beta_1y": 0.47,
-      "corr_1y": 0.44,
+      "beta_1y": 0.46,
+      "corr_1y": 0.43,
       "conc_top10": 33.1,
       "cot_pctile": null,
       "cot_net": null,
@@ -10861,10 +10861,10 @@
       "ticker": "IHI",
       "current_rank": 25.806451612903224,
       "abs_strength": 12.213740458015266,
-      "rank_1m_ago": 12.903225806451612,
+      "rank_1m_ago": 9.67741935483871,
       "rank_3m_ago": 6.451612903225806,
-      "base_rank_6m": 8.47217298830202,
-      "delta_1m": 12.903225806451612,
+      "base_rank_6m": 8.543069833392414,
+      "delta_1m": 16.129032258064512,
       "delta_3m": 19.354838709677416,
       "quadrant_1m": "riser",
       "quadrant_3m": "riser",
@@ -10890,8 +10890,8 @@
       "dollar_vol_20d": 175990225.54,
       "dollar_vol_trend": 8.7363,
       "liquidity_flag": "ok",
-      "beta_1y": 0.35,
-      "corr_1y": 0.28,
+      "beta_1y": 0.36,
+      "corr_1y": 0.29,
       "conc_top10": 75.8,
       "cot_pctile": null,
       "cot_net": null,
@@ -11047,10 +11047,10 @@
       "ticker": "IJH",
       "current_rank": 80.0,
       "abs_strength": 68.70229007633588,
-      "rank_1m_ago": 70.0,
+      "rank_1m_ago": 30.0,
       "rank_3m_ago": 20.0,
       "base_rank_6m": 52.857142857142854,
-      "delta_1m": 10.0,
+      "delta_1m": 50.0,
       "delta_3m": 60.0,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
@@ -11243,7 +11243,7 @@
       "abs_strength": 81.67938931297711,
       "rank_1m_ago": 90.0,
       "rank_3m_ago": 90.0,
-      "base_rank_6m": 89.12087912087912,
+      "base_rank_6m": 89.23076923076923,
       "delta_1m": 10.0,
       "delta_3m": 10.0,
       "quadrant_1m": "stable_winner",
@@ -11436,12 +11436,12 @@
       "current_rank": 15.384615384615385,
       "abs_strength": 11.450381679389313,
       "rank_1m_ago": 11.538461538461538,
-      "rank_3m_ago": 11.538461538461538,
-      "base_rank_6m": 12.299239222316146,
+      "rank_3m_ago": 15.384615384615385,
+      "base_rank_6m": 12.383770076077768,
       "delta_1m": 3.8461538461538467,
-      "delta_3m": 3.8461538461538467,
+      "delta_3m": 0.0,
       "quadrant_1m": "riser",
-      "quadrant_3m": "riser",
+      "quadrant_3m": "chronic_loser",
       "name": "iShares MSCI India",
       "category": "Intl Equity",
       "benchmark": "EEM",
@@ -11630,10 +11630,10 @@
       "current_rank": 45.16129032258064,
       "abs_strength": 47.32824427480916,
       "rank_1m_ago": 35.483870967741936,
-      "rank_3m_ago": 54.83870967741935,
-      "base_rank_6m": 45.05494505494506,
+      "rank_3m_ago": 58.06451612903226,
+      "base_rank_6m": 45.09039347749025,
       "delta_1m": 9.677419354838705,
-      "delta_3m": -9.677419354838712,
+      "delta_3m": -12.903225806451623,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
       "name": "iShares US Aerospace & Def",
@@ -11658,8 +11658,8 @@
       "dollar_vol_20d": 154414362.21,
       "dollar_vol_trend": -12.3572,
       "liquidity_flag": "ok",
-      "beta_1y": 0.94,
-      "corr_1y": 0.6,
+      "beta_1y": 0.93,
+      "corr_1y": 0.59,
       "conc_top10": 76.3,
       "cot_pctile": null,
       "cot_net": null,
@@ -11813,19 +11813,19 @@
     },
     {
       "ticker": "IVV",
-      "current_rank": 50.0,
-      "abs_strength": 58.778625954198475,
-      "rank_1m_ago": 50.0,
-      "rank_3m_ago": 60.0,
+      "current_rank": 40.0,
+      "abs_strength": 58.01526717557252,
+      "rank_1m_ago": 70.0,
+      "rank_3m_ago": 50.0,
       "base_rank_6m": 45.824175824175825,
-      "delta_1m": 0.0,
+      "delta_1m": -30.0,
       "delta_3m": -10.0,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
       "name": "iShares Core S&P 500",
       "category": "US Equity",
       "benchmark": "SPY",
-      "percentile_rank": 50.0,
+      "percentile_rank": 40.0,
       "ret_1m": -1.7435,
       "ret_3m": -3.1835,
       "ret_6m": -1.4415,
@@ -12011,7 +12011,7 @@
       "abs_strength": 87.78625954198473,
       "rank_1m_ago": 72.72727272727273,
       "rank_3m_ago": 90.9090909090909,
-      "base_rank_6m": 81.81818181818183,
+      "base_rank_6m": 81.71828171828173,
       "delta_1m": 9.090909090909093,
       "delta_3m": -9.09090909090908,
       "quadrant_1m": "stable_winner",
@@ -12038,7 +12038,7 @@
       "dollar_vol_20d": 632780232.04,
       "dollar_vol_trend": 17.7654,
       "liquidity_flag": "ok",
-      "beta_1y": 0.62,
+      "beta_1y": 0.63,
       "corr_1y": 0.84,
       "conc_top10": 29.3,
       "cot_pctile": null,
@@ -12205,7 +12205,7 @@
       "abs_strength": 24.427480916030532,
       "rank_1m_ago": 9.090909090909092,
       "rank_3m_ago": 18.181818181818183,
-      "base_rank_6m": 23.676323676323676,
+      "base_rank_6m": 23.076923076923077,
       "delta_1m": 0.0,
       "delta_3m": -9.090909090909092,
       "quadrant_1m": "chronic_loser",
@@ -12232,8 +12232,8 @@
       "dollar_vol_20d": 975966190.41,
       "dollar_vol_trend": 38.1217,
       "liquidity_flag": "ok",
-      "beta_1y": 1.37,
-      "corr_1y": 0.97,
+      "beta_1y": 1.36,
+      "corr_1y": 0.96,
       "conc_top10": 57.2,
       "cot_pctile": null,
       "cot_net": null,
@@ -12397,10 +12397,10 @@
       "ticker": "IWM",
       "current_rank": 90.0,
       "abs_strength": 74.80916030534351,
-      "rank_1m_ago": 80.0,
+      "rank_1m_ago": 50.0,
       "rank_3m_ago": 100.0,
-      "base_rank_6m": 92.3076923076923,
-      "delta_1m": 10.0,
+      "base_rank_6m": 91.75824175824175,
+      "delta_1m": 40.0,
       "delta_3m": -10.0,
       "quadrant_1m": "stable_winner",
       "quadrant_3m": "decayer",
@@ -12620,8 +12620,8 @@
       "dollar_vol_20d": 519800094.15,
       "dollar_vol_trend": -8.8231,
       "liquidity_flag": "ok",
-      "beta_1y": 0.34,
-      "corr_1y": 0.35,
+      "beta_1y": 0.35,
+      "corr_1y": 0.36,
       "conc_top10": 52.8,
       "cot_pctile": null,
       "cot_net": null,
@@ -12783,7 +12783,7 @@
       "abs_strength": 35.11450381679389,
       "rank_1m_ago": 88.88888888888889,
       "rank_3m_ago": 94.44444444444444,
-      "base_rank_6m": 89.13308913308913,
+      "base_rank_6m": 89.07203907203908,
       "delta_1m": -16.66666666666667,
       "delta_3m": -22.22222222222223,
       "quadrant_1m": "decayer",
@@ -12810,8 +12810,8 @@
       "dollar_vol_20d": 316855055.46,
       "dollar_vol_trend": -15.1529,
       "liquidity_flag": "ok",
-      "beta_1y": 0.13,
-      "corr_1y": 0.56,
+      "beta_1y": 0.14,
+      "corr_1y": 0.58,
       "conc_top10": null,
       "cot_pctile": null,
       "cot_net": null,
@@ -12941,7 +12941,7 @@
       "abs_strength": 0.7633587786259541,
       "rank_1m_ago": 3.8461538461538463,
       "rank_3m_ago": 3.8461538461538463,
-      "base_rank_6m": 4.057480980557903,
+      "base_rank_6m": 4.015215553677092,
       "delta_1m": 0.0,
       "delta_3m": 0.0,
       "quadrant_1m": "chronic_loser",
@@ -12968,8 +12968,8 @@
       "dollar_vol_20d": 655912244.16,
       "dollar_vol_trend": 39.3813,
       "liquidity_flag": "ok",
-      "beta_1y": 0.81,
-      "corr_1y": 0.44,
+      "beta_1y": 0.82,
+      "corr_1y": 0.45,
       "conc_top10": 61.6,
       "cot_pctile": null,
       "cot_net": null,
@@ -13135,7 +13135,7 @@
       "abs_strength": 21.374045801526716,
       "rank_1m_ago": 16.666666666666664,
       "rank_3m_ago": 16.666666666666664,
-      "base_rank_6m": 34.49328449328449,
+      "base_rank_6m": 33.882783882783876,
       "delta_1m": -5.555555555555554,
       "delta_3m": -5.555555555555554,
       "quadrant_1m": "neutral",
@@ -13162,8 +13162,8 @@
       "dollar_vol_20d": 2886266373.86,
       "dollar_vol_trend": -12.0876,
       "liquidity_flag": "ok",
-      "beta_1y": 0.02,
-      "corr_1y": 0.07,
+      "beta_1y": 0.03,
+      "corr_1y": 0.08,
       "conc_top10": null,
       "cot_pctile": null,
       "cot_net": null,
@@ -13293,7 +13293,7 @@
       "abs_strength": 5.343511450381679,
       "rank_1m_ago": 7.6923076923076925,
       "rank_3m_ago": 7.6923076923076925,
-      "base_rank_6m": 11.665257819103974,
+      "base_rank_6m": 11.538461538461538,
       "delta_1m": 0.0,
       "delta_3m": 0.0,
       "quadrant_1m": "chronic_loser",
@@ -13483,19 +13483,19 @@
     },
     {
       "ticker": "MDY",
-      "current_rank": 70.0,
-      "abs_strength": 66.41221374045801,
+      "current_rank": 60.0,
+      "abs_strength": 65.64885496183206,
       "rank_1m_ago": 20.0,
       "rank_3m_ago": 10.0,
       "base_rank_6m": 38.24175824175824,
-      "delta_1m": 50.0,
-      "delta_3m": 60.0,
+      "delta_1m": 40.0,
+      "delta_3m": 50.0,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
       "name": "SPDR S&P 400 Mid-Cap",
       "category": "US Equity",
       "benchmark": "SPY",
-      "percentile_rank": 70.0,
+      "percentile_rank": 60.0,
       "ret_1m": -0.589,
       "ret_3m": -1.9346,
       "ret_6m": -1.7724,
@@ -13514,7 +13514,7 @@
       "dollar_vol_20d": 546061402.52,
       "dollar_vol_trend": 14.3376,
       "liquidity_flag": "ok",
-      "beta_1y": 0.77,
+      "beta_1y": 0.76,
       "corr_1y": 0.77,
       "conc_top10": 7.9,
       "cot_pctile": null,
@@ -13678,7 +13678,7 @@
     {
       "ticker": "MTUM",
       "current_rank": 27.27272727272727,
-      "abs_strength": 60.30534351145038,
+      "abs_strength": 59.541984732824424,
       "rank_1m_ago": 90.9090909090909,
       "rank_3m_ago": 81.81818181818183,
       "base_rank_6m": 81.41858141858141,
@@ -13708,8 +13708,8 @@
       "dollar_vol_20d": 280609385.82,
       "dollar_vol_trend": -22.7968,
       "liquidity_flag": "ok",
-      "beta_1y": 1.42,
-      "corr_1y": 0.8,
+      "beta_1y": 1.4,
+      "corr_1y": 0.78,
       "conc_top10": 34.3,
       "cot_pctile": null,
       "cot_net": null,
@@ -13874,10 +13874,10 @@
       "current_rank": 55.55555555555556,
       "abs_strength": 31.297709923664126,
       "rank_1m_ago": 22.22222222222222,
-      "rank_3m_ago": 83.33333333333334,
-      "base_rank_6m": 73.56532356532357,
+      "rank_3m_ago": 72.22222222222221,
+      "base_rank_6m": 72.83272283272282,
       "delta_1m": 33.333333333333336,
-      "delta_3m": -27.777777777777786,
+      "delta_3m": -16.666666666666657,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
       "name": "iShares National Muni Bond",
@@ -13902,8 +13902,8 @@
       "dollar_vol_20d": 1035775543.66,
       "dollar_vol_trend": -24.5543,
       "liquidity_flag": "ok",
-      "beta_1y": 0.03,
-      "corr_1y": 0.12,
+      "beta_1y": 0.04,
+      "corr_1y": 0.14,
       "conc_top10": null,
       "cot_pctile": null,
       "cot_net": null,
@@ -14033,7 +14033,7 @@
       "abs_strength": 2.2900763358778624,
       "rank_1m_ago": 3.225806451612903,
       "rank_3m_ago": 9.67741935483871,
-      "base_rank_6m": 17.440623892236793,
+      "base_rank_6m": 16.802552286423253,
       "delta_1m": 0.0,
       "delta_3m": -6.451612903225807,
       "quadrant_1m": "chronic_loser",
@@ -14060,8 +14060,8 @@
       "dollar_vol_20d": 50233423.23,
       "dollar_vol_trend": 10.1344,
       "liquidity_flag": "ok",
-      "beta_1y": 1.45,
-      "corr_1y": 0.66,
+      "beta_1y": 1.42,
+      "corr_1y": 0.65,
       "conc_top10": 66.4,
       "cot_pctile": null,
       "cot_net": null,
@@ -14227,7 +14227,7 @@
       "abs_strength": 1.5267175572519083,
       "rank_1m_ago": 6.25,
       "rank_3m_ago": 37.5,
-      "base_rank_6m": 17.445054945054945,
+      "base_rank_6m": 17.17032967032967,
       "delta_1m": 0.0,
       "delta_3m": -31.25,
       "quadrant_1m": "chronic_loser",
@@ -14254,13 +14254,13 @@
       "dollar_vol_20d": 23636733.75,
       "dollar_vol_trend": 14.9466,
       "liquidity_flag": "ok",
-      "beta_1y": 1.28,
-      "corr_1y": 0.42,
+      "beta_1y": 1.23,
+      "corr_1y": 0.4,
       "conc_top10": null,
       "cot_pctile": 1.0,
-      "cot_net": -16514.0,
-      "cot_pct_oi": -52.4,
-      "cot_date": "2026-11-24",
+      "cot_net": -17488.0,
+      "cot_pct_oi": -59.0,
+      "cot_date": "2026-12-01",
       "cot_market": "Palladium",
       "cot_kind": "Managed money \u00b7 \u0444\u044e\u0447\u044a\u0440\u0441\u0438 \u0438 \u043e\u043f\u0446\u0438\u0438",
       "aum": 504621184.0,
@@ -14384,10 +14384,10 @@
       "current_rank": 64.51612903225806,
       "abs_strength": 72.51908396946564,
       "rank_1m_ago": 61.29032258064516,
-      "rank_3m_ago": 51.61290322580645,
-      "base_rank_6m": 57.67458348103509,
+      "rank_3m_ago": 54.83870967741935,
+      "base_rank_6m": 57.710031903580294,
       "delta_1m": 3.225806451612904,
-      "delta_3m": 12.903225806451616,
+      "delta_3m": 9.677419354838712,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
       "name": "Global X US Infrastructure Dev",
@@ -14412,8 +14412,8 @@
       "dollar_vol_20d": 106780594.58,
       "dollar_vol_trend": 16.4335,
       "liquidity_flag": "ok",
-      "beta_1y": 0.83,
-      "corr_1y": 0.61,
+      "beta_1y": 0.82,
+      "corr_1y": 0.6,
       "conc_top10": 33.8,
       "cot_pctile": null,
       "cot_net": null,
@@ -14579,7 +14579,7 @@
       "abs_strength": 93.89312977099237,
       "rank_1m_ago": 93.75,
       "rank_3m_ago": 62.5,
-      "base_rank_6m": 71.35989010989012,
+      "base_rank_6m": 71.77197802197803,
       "delta_1m": 0.0,
       "delta_3m": 31.25,
       "quadrant_1m": "neutral",
@@ -14606,8 +14606,8 @@
       "dollar_vol_20d": 130605386.28,
       "dollar_vol_trend": 13.8127,
       "liquidity_flag": "ok",
-      "beta_1y": 0.0,
-      "corr_1y": 0.0,
+      "beta_1y": -0.01,
+      "corr_1y": -0.0,
       "conc_top10": null,
       "cot_pctile": null,
       "cot_net": null,
@@ -14737,7 +14737,7 @@
       "abs_strength": 49.61832061068702,
       "rank_1m_ago": 38.70967741935484,
       "rank_3m_ago": 48.38709677419355,
-      "base_rank_6m": 41.226515420063805,
+      "base_rank_6m": 41.261963842609006,
       "delta_1m": 12.903225806451609,
       "delta_3m": 3.225806451612897,
       "quadrant_1m": "neutral",
@@ -14764,8 +14764,8 @@
       "dollar_vol_20d": 41214968.83,
       "dollar_vol_trend": -2.6144,
       "liquidity_flag": "ok",
-      "beta_1y": 0.99,
-      "corr_1y": 0.65,
+      "beta_1y": 0.98,
+      "corr_1y": 0.64,
       "conc_top10": 61.7,
       "cot_pctile": null,
       "cot_net": null,
@@ -14929,10 +14929,10 @@
       "ticker": "PPLT",
       "current_rank": 12.5,
       "abs_strength": 8.396946564885496,
-      "rank_1m_ago": 31.25,
+      "rank_1m_ago": 25.0,
       "rank_3m_ago": 43.75,
-      "base_rank_6m": 37.98076923076923,
-      "delta_1m": -18.75,
+      "base_rank_6m": 37.56868131868132,
+      "delta_1m": -12.5,
       "delta_3m": -31.25,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
@@ -14961,10 +14961,10 @@
       "beta_1y": 1.17,
       "corr_1y": 0.35,
       "conc_top10": null,
-      "cot_pctile": 12.0,
-      "cot_net": -2581.0,
-      "cot_pct_oi": -2.4,
-      "cot_date": "2026-11-24",
+      "cot_pctile": 7.0,
+      "cot_net": -5606.0,
+      "cot_pct_oi": -5.0,
+      "cot_date": "2026-12-01",
       "cot_market": "Platinum",
       "cot_kind": "Managed money \u00b7 \u0444\u044e\u0447\u044a\u0440\u0441\u0438 \u0438 \u043e\u043f\u0446\u0438\u0438",
       "aum": 1678477312.0,
@@ -15087,11 +15087,11 @@
       "ticker": "QCLN",
       "current_rank": 35.483870967741936,
       "abs_strength": 26.717557251908396,
-      "rank_1m_ago": 51.61290322580645,
-      "rank_3m_ago": 87.09677419354838,
-      "base_rank_6m": 76.67493796526054,
-      "delta_1m": -16.129032258064512,
-      "delta_3m": -51.61290322580645,
+      "rank_1m_ago": 58.06451612903226,
+      "rank_3m_ago": 80.64516129032258,
+      "base_rank_6m": 76.28500531726338,
+      "delta_1m": -22.580645161290327,
+      "delta_3m": -45.16129032258064,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
       "name": "First Trust NASDAQ Clean Edge",
@@ -15116,8 +15116,8 @@
       "dollar_vol_20d": 4210675.11,
       "dollar_vol_trend": -13.6218,
       "liquidity_flag": "thin",
-      "beta_1y": 1.73,
-      "corr_1y": 0.76,
+      "beta_1y": 1.69,
+      "corr_1y": 0.74,
       "conc_top10": 60.5,
       "cot_pctile": null,
       "cot_net": null,
@@ -15283,7 +15283,7 @@
       "abs_strength": 54.961832061068705,
       "rank_1m_ago": 100.0,
       "rank_3m_ago": 80.0,
-      "base_rank_6m": 86.81318681318682,
+      "base_rank_6m": 86.92307692307692,
       "delta_1m": -90.0,
       "delta_3m": -70.0,
       "quadrant_1m": "decayer",
@@ -15310,7 +15310,7 @@
       "dollar_vol_20d": 40265597886.17,
       "dollar_vol_trend": 30.1001,
       "liquidity_flag": "ok",
-      "beta_1y": 1.38,
+      "beta_1y": 1.37,
       "corr_1y": 0.94,
       "conc_top10": 46.5,
       "cot_pctile": null,
@@ -15477,7 +15477,7 @@
       "abs_strength": 67.17557251908397,
       "rank_1m_ago": 63.63636363636363,
       "rank_3m_ago": 54.54545454545454,
-      "base_rank_6m": 48.951048951048946,
+      "base_rank_6m": 49.25074925074925,
       "delta_1m": -27.272727272727266,
       "delta_3m": -18.181818181818173,
       "quadrant_1m": "neutral",
@@ -15504,7 +15504,7 @@
       "dollar_vol_20d": 311063594.11,
       "dollar_vol_trend": 19.1384,
       "liquidity_flag": "ok",
-      "beta_1y": 0.84,
+      "beta_1y": 0.85,
       "corr_1y": 0.95,
       "conc_top10": 44.8,
       "cot_pctile": null,
@@ -15669,11 +15669,11 @@
       "ticker": "ROBO",
       "current_rank": 54.83870967741935,
       "abs_strength": 52.67175572519084,
-      "rank_1m_ago": 67.74193548387096,
-      "rank_3m_ago": 70.96774193548387,
-      "base_rank_6m": 67.91917759659694,
-      "delta_1m": -12.903225806451609,
-      "delta_3m": -16.12903225806452,
+      "rank_1m_ago": 64.51612903225806,
+      "rank_3m_ago": 67.74193548387096,
+      "base_rank_6m": 67.88372917405175,
+      "delta_1m": -9.677419354838712,
+      "delta_3m": -12.903225806451609,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
       "name": "ROBO Global Robotics",
@@ -15698,8 +15698,8 @@
       "dollar_vol_20d": 11256304.34,
       "dollar_vol_trend": 12.3914,
       "liquidity_flag": "ok",
-      "beta_1y": 1.63,
-      "corr_1y": 0.87,
+      "beta_1y": 1.62,
+      "corr_1y": 0.86,
       "conc_top10": 17.4,
       "cot_pctile": null,
       "cot_net": null,
@@ -15865,11 +15865,11 @@
       "abs_strength": 90.83969465648855,
       "rank_1m_ago": 81.81818181818183,
       "rank_3m_ago": 72.72727272727273,
-      "base_rank_6m": 79.92007992007993,
+      "base_rank_6m": 80.01998001998003,
       "delta_1m": 9.09090909090908,
       "delta_3m": 18.181818181818173,
-      "quadrant_1m": "neutral",
-      "quadrant_3m": "neutral",
+      "quadrant_1m": "stable_winner",
+      "quadrant_3m": "stable_winner",
       "name": "Schwab US Dividend Equity",
       "category": "Factor",
       "benchmark": "SPY",
@@ -15892,8 +15892,8 @@
       "dollar_vol_20d": 964798048.51,
       "dollar_vol_trend": 14.3746,
       "liquidity_flag": "ok",
-      "beta_1y": 0.39,
-      "corr_1y": 0.44,
+      "beta_1y": 0.4,
+      "corr_1y": 0.45,
       "conc_top10": 41.3,
       "cot_pctile": null,
       "cot_net": null,
@@ -16056,7 +16056,7 @@
     {
       "ticker": "SCHH",
       "current_rank": 100.0,
-      "abs_strength": 63.358778625954194,
+      "abs_strength": 62.59541984732825,
       "rank_1m_ago": 100.0,
       "rank_3m_ago": 100.0,
       "base_rank_6m": 100.0,
@@ -16086,8 +16086,8 @@
       "dollar_vol_20d": 250822103.96,
       "dollar_vol_trend": 9.2443,
       "liquidity_flag": "ok",
-      "beta_1y": 0.3,
-      "corr_1y": 0.31,
+      "beta_1y": 0.31,
+      "corr_1y": 0.32,
       "conc_top10": 51.1,
       "cot_pctile": null,
       "cot_net": null,
@@ -16244,10 +16244,10 @@
       "current_rank": 83.33333333333334,
       "abs_strength": 37.404580152671755,
       "rank_1m_ago": 72.22222222222221,
-      "rank_3m_ago": 55.55555555555556,
-      "base_rank_6m": 44.139194139194146,
+      "rank_3m_ago": 61.111111111111114,
+      "base_rank_6m": 44.81074481074481,
       "delta_1m": 11.111111111111128,
-      "delta_3m": 27.777777777777786,
+      "delta_3m": 22.22222222222223,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
       "name": "iShares 1-3 Yr Treasury",
@@ -16272,13 +16272,13 @@
       "dollar_vol_20d": 488214855.3,
       "dollar_vol_trend": 22.1187,
       "liquidity_flag": "ok",
-      "beta_1y": -0.02,
-      "corr_1y": -0.16,
+      "beta_1y": -0.01,
+      "corr_1y": -0.12,
       "conc_top10": null,
-      "cot_pctile": 100.0,
-      "cot_net": -1144896.0,
-      "cot_pct_oi": -27.4,
-      "cot_date": "2026-11-24",
+      "cot_pctile": 99.0,
+      "cot_net": -1174419.0,
+      "cot_pct_oi": -29.3,
+      "cot_date": "2026-12-01",
       "cot_market": "UST 2Y Note",
       "cot_kind": "Leveraged funds \u00b7 \u0441\u0430\u043c\u043e \u0444\u044e\u0447\u044a\u0440\u0441\u0438",
       "aum": 27439355904.0,
@@ -16402,10 +16402,10 @@
       "current_rank": 43.75,
       "abs_strength": 16.030534351145036,
       "rank_1m_ago": 75.0,
-      "rank_3m_ago": 75.0,
-      "base_rank_6m": 79.32692307692308,
+      "rank_3m_ago": 81.25,
+      "base_rank_6m": 79.12087912087912,
       "delta_1m": -31.25,
-      "delta_3m": -31.25,
+      "delta_3m": -37.5,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
       "name": "Global X Silver Miners",
@@ -16430,7 +16430,7 @@
       "dollar_vol_20d": 92494243.93,
       "dollar_vol_trend": 15.0611,
       "liquidity_flag": "ok",
-      "beta_1y": 1.96,
+      "beta_1y": 1.97,
       "corr_1y": 0.5,
       "conc_top10": null,
       "cot_pctile": null,
@@ -16561,7 +16561,7 @@
       "abs_strength": 70.99236641221374,
       "rank_1m_ago": 36.36363636363637,
       "rank_3m_ago": 27.27272727272727,
-      "base_rank_6m": 29.27072927072927,
+      "base_rank_6m": 29.470529470529474,
       "delta_1m": 9.090909090909086,
       "delta_3m": 18.181818181818183,
       "quadrant_1m": "neutral",
@@ -16589,7 +16589,7 @@
       "dollar_vol_trend": -3.4664,
       "liquidity_flag": "thin",
       "beta_1y": 0.73,
-      "corr_1y": 0.86,
+      "corr_1y": 0.85,
       "conc_top10": 3.7,
       "cot_pctile": null,
       "cot_net": null,
@@ -16753,10 +16753,10 @@
       "ticker": "SLV",
       "current_rank": 18.75,
       "abs_strength": 9.16030534351145,
-      "rank_1m_ago": 62.5,
+      "rank_1m_ago": 50.0,
       "rank_3m_ago": 87.5,
-      "base_rank_6m": 84.34065934065934,
-      "delta_1m": -43.75,
+      "base_rank_6m": 83.79120879120879,
+      "delta_1m": -31.25,
       "delta_3m": -68.75,
       "quadrant_1m": "decayer",
       "quadrant_3m": "decayer",
@@ -16782,13 +16782,13 @@
       "dollar_vol_20d": 1015198219.74,
       "dollar_vol_trend": 8.2633,
       "liquidity_flag": "ok",
-      "beta_1y": 1.67,
-      "corr_1y": 0.47,
+      "beta_1y": 1.66,
+      "corr_1y": 0.46,
       "conc_top10": null,
-      "cot_pctile": 3.0,
-      "cot_net": -2763.0,
-      "cot_pct_oi": -2.0,
-      "cot_date": "2026-11-24",
+      "cot_pctile": 4.0,
+      "cot_net": -2670.0,
+      "cot_pct_oi": -2.1,
+      "cot_date": "2026-12-01",
       "cot_market": "Silver",
       "cot_kind": "Managed money \u00b7 \u0444\u044e\u0447\u044a\u0440\u0441\u0438 \u0438 \u043e\u043f\u0446\u0438\u0438",
       "aum": 25189588992.0,
@@ -17126,7 +17126,7 @@
       "dollar_vol_20d": 6805250799.63,
       "dollar_vol_trend": 32.5775,
       "liquidity_flag": "ok",
-      "beta_1y": 2.22,
+      "beta_1y": 2.21,
       "corr_1y": 0.75,
       "conc_top10": 61.0,
       "cot_pctile": null,
@@ -17281,36 +17281,36 @@
     },
     {
       "ticker": "SPY",
-      "current_rank": 30.0,
-      "abs_strength": 57.25190839694656,
-      "rank_1m_ago": 40.0,
+      "current_rank": 70.0,
+      "abs_strength": 66.41221374045801,
+      "rank_1m_ago": 60.0,
       "rank_3m_ago": 40.0,
-      "base_rank_6m": 30.10989010989011,
-      "delta_1m": -10.0,
-      "delta_3m": -10.0,
+      "base_rank_6m": 30.21978021978022,
+      "delta_1m": 10.0,
+      "delta_3m": 30.0,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
       "name": "SPDR S&P 500",
       "category": "US Equity",
       "benchmark": "SPY",
-      "percentile_rank": 30.0,
-      "ret_1m": -1.7604,
-      "ret_3m": -3.1974,
-      "ret_6m": -1.5429,
-      "ret_12m": 9.7845,
-      "vol_1m": 32.1549,
-      "vol_3m": 19.9733,
-      "vol_12m": 15.0163,
-      "sharpe_12m": 0.6516,
+      "percentile_rank": 70.0,
+      "ret_1m": -5.0508,
+      "ret_3m": -5.2327,
+      "ret_6m": -0.7839,
+      "ret_12m": 7.6101,
+      "vol_1m": 27.7781,
+      "vol_3m": 20.1523,
+      "vol_12m": 15.0924,
+      "sharpe_12m": 0.5042,
       "max_dd_12m": -11.4595,
-      "dist_52w_high": -5.1637,
-      "drawdown_now": -5.1637,
-      "atr_14": 13.5594,
-      "atr_pct": 1.8352,
-      "chandelier_stop": 734.9619,
-      "stop_distance_pct": 0.5276,
-      "dollar_vol_20d": 46612302738.56,
-      "dollar_vol_trend": 25.7442,
+      "dist_52w_high": -6.5474,
+      "drawdown_now": -6.5474,
+      "atr_14": 13.1712,
+      "atr_pct": 1.809,
+      "chandelier_stop": 736.1265,
+      "stop_distance_pct": -1.1052,
+      "dollar_vol_20d": 42935074900.96,
+      "dollar_vol_trend": 15.496,
       "liquidity_flag": "ok",
       "beta_1y": 1.0,
       "corr_1y": 1.0,
@@ -17434,7 +17434,7 @@
         754.37,
         689.81,
         728.32,
-        738.86
+        728.08
       ],
       "holdings": [
         [
@@ -17477,11 +17477,11 @@
       "ticker": "TAN",
       "current_rank": 22.58064516129032,
       "abs_strength": 9.923664122137405,
-      "rank_1m_ago": 25.806451612903224,
-      "rank_3m_ago": 45.16129032258064,
-      "base_rank_6m": 61.00673520028358,
-      "delta_1m": -3.225806451612904,
-      "delta_3m": -22.58064516129032,
+      "rank_1m_ago": 22.58064516129032,
+      "rank_3m_ago": 41.935483870967744,
+      "base_rank_6m": 60.297766749379655,
+      "delta_1m": 0.0,
+      "delta_3m": -19.354838709677423,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
       "name": "Invesco Solar",
@@ -17506,8 +17506,8 @@
       "dollar_vol_20d": 91320703.19,
       "dollar_vol_trend": 51.9569,
       "liquidity_flag": "ok",
-      "beta_1y": 1.15,
-      "corr_1y": 0.45,
+      "beta_1y": 1.13,
+      "corr_1y": 0.44,
       "conc_top10": 62.3,
       "cot_pctile": null,
       "cot_net": null,
@@ -17671,10 +17671,10 @@
       "ticker": "TIP",
       "current_rank": 44.44444444444444,
       "abs_strength": 29.770992366412212,
-      "rank_1m_ago": 33.33333333333333,
+      "rank_1m_ago": 38.88888888888889,
       "rank_3m_ago": 22.22222222222222,
-      "base_rank_6m": 35.653235653235654,
-      "delta_1m": 11.111111111111114,
+      "base_rank_6m": 35.34798534798534,
+      "delta_1m": 5.55555555555555,
       "delta_3m": 22.22222222222222,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
@@ -17700,8 +17700,8 @@
       "dollar_vol_20d": 285786532.97,
       "dollar_vol_trend": 23.97,
       "liquidity_flag": "ok",
-      "beta_1y": -0.02,
-      "corr_1y": -0.09,
+      "beta_1y": -0.01,
+      "corr_1y": -0.06,
       "conc_top10": null,
       "cot_pctile": null,
       "cot_net": null,
@@ -17831,7 +17831,7 @@
       "abs_strength": 18.3206106870229,
       "rank_1m_ago": 5.555555555555555,
       "rank_3m_ago": 5.555555555555555,
-      "base_rank_6m": 16.056166056166056,
+      "base_rank_6m": 15.873015873015872,
       "delta_1m": 0.0,
       "delta_3m": 0.0,
       "quadrant_1m": "chronic_loser",
@@ -17858,8 +17858,8 @@
       "dollar_vol_20d": 3275603594.29,
       "dollar_vol_trend": -1.2186,
       "liquidity_flag": "ok",
-      "beta_1y": -0.1,
-      "corr_1y": -0.16,
+      "beta_1y": -0.09,
+      "corr_1y": -0.14,
       "conc_top10": null,
       "cot_pctile": null,
       "cot_net": null,
@@ -17987,11 +17987,11 @@
       "ticker": "URA",
       "current_rank": 6.451612903225806,
       "abs_strength": 3.0534351145038165,
-      "rank_1m_ago": 9.67741935483871,
-      "rank_3m_ago": 29.03225806451613,
-      "base_rank_6m": 33.49875930521092,
-      "delta_1m": -3.225806451612904,
-      "delta_3m": -22.580645161290327,
+      "rank_1m_ago": 12.903225806451612,
+      "rank_3m_ago": 32.25806451612903,
+      "base_rank_6m": 32.754342431761785,
+      "delta_1m": -6.451612903225806,
+      "delta_3m": -25.806451612903224,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
       "name": "VanEck Uranium & Nuclear",
@@ -18016,8 +18016,8 @@
       "dollar_vol_20d": 162252925.68,
       "dollar_vol_trend": 8.7718,
       "liquidity_flag": "ok",
-      "beta_1y": 1.85,
-      "corr_1y": 0.69,
+      "beta_1y": 1.83,
+      "corr_1y": 0.68,
       "conc_top10": 54.2,
       "cot_pctile": null,
       "cot_net": null,
@@ -18182,10 +18182,10 @@
       "current_rank": 9.67741935483871,
       "abs_strength": 3.816793893129771,
       "rank_1m_ago": 16.129032258064516,
-      "rank_3m_ago": 22.58064516129032,
-      "base_rank_6m": 32.22261609358383,
+      "rank_3m_ago": 19.35483870967742,
+      "base_rank_6m": 31.58454448777029,
       "delta_1m": -6.451612903225806,
-      "delta_3m": -12.90322580645161,
+      "delta_3m": -9.67741935483871,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
       "name": "Sprott Uranium Miners",
@@ -18210,7 +18210,7 @@
       "dollar_vol_20d": 39515911.64,
       "dollar_vol_trend": 13.0743,
       "liquidity_flag": "ok",
-      "beta_1y": 1.63,
+      "beta_1y": 1.62,
       "corr_1y": 0.59,
       "conc_top10": 81.1,
       "cot_pctile": null,
@@ -18373,7 +18373,7 @@
       "abs_strength": 53.43511450381679,
       "rank_1m_ago": 18.181818181818183,
       "rank_3m_ago": 9.090909090909092,
-      "base_rank_6m": 11.988011988011989,
+      "base_rank_6m": 12.087912087912088,
       "delta_1m": 0.0,
       "delta_3m": 9.090909090909092,
       "quadrant_1m": "chronic_loser",
@@ -18567,7 +18567,7 @@
       "abs_strength": 100.0,
       "rank_1m_ago": 100.0,
       "rank_3m_ago": 93.75,
-      "base_rank_6m": 89.97252747252747,
+      "base_rank_6m": 90.17857142857143,
       "delta_1m": 0.0,
       "delta_3m": 6.25,
       "quadrant_1m": "stable_winner",
@@ -18594,13 +18594,13 @@
       "dollar_vol_20d": 579615395.69,
       "dollar_vol_trend": -24.7782,
       "liquidity_flag": "ok",
-      "beta_1y": -0.67,
+      "beta_1y": -0.7,
       "corr_1y": -0.19,
       "conc_top10": null,
-      "cot_pctile": 16.0,
-      "cot_net": 57564.0,
-      "cot_pct_oi": 2.5,
-      "cot_date": "2026-11-24",
+      "cot_pctile": 17.0,
+      "cot_net": 60800.0,
+      "cot_pct_oi": 2.6,
+      "cot_date": "2026-12-01",
       "cot_market": "WTI Crude",
       "cot_kind": "Managed money \u00b7 \u0444\u044e\u0447\u044a\u0440\u0441\u0438 \u0438 \u043e\u043f\u0446\u0438\u0438",
       "aum": 1946440704.0,
@@ -18725,7 +18725,7 @@
       "abs_strength": 44.274809160305345,
       "rank_1m_ago": 100.0,
       "rank_3m_ago": 100.0,
-      "base_rank_6m": 98.9010989010989,
+      "base_rank_6m": 99.45054945054945,
       "delta_1m": 0.0,
       "delta_3m": 0.0,
       "quadrant_1m": "stable_winner",
@@ -18753,7 +18753,7 @@
       "dollar_vol_trend": 3.2448,
       "liquidity_flag": "ok",
       "beta_1y": -0.06,
-      "corr_1y": -0.16,
+      "corr_1y": -0.17,
       "conc_top10": null,
       "cot_pctile": null,
       "cot_net": null,
@@ -18882,10 +18882,10 @@
       "current_rank": 22.22222222222222,
       "abs_strength": 25.190839694656486,
       "rank_1m_ago": 50.0,
-      "rank_3m_ago": 50.0,
-      "base_rank_6m": 53.47985347985348,
+      "rank_3m_ago": 44.44444444444444,
+      "base_rank_6m": 53.17460317460317,
       "delta_1m": -27.77777777777778,
-      "delta_3m": -27.77777777777778,
+      "delta_3m": -22.22222222222222,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
       "name": "Vanguard Interm-Term Corp Bond",
@@ -18911,7 +18911,7 @@
       "dollar_vol_trend": -3.2874,
       "liquidity_flag": "ok",
       "beta_1y": 0.02,
-      "corr_1y": 0.06,
+      "corr_1y": 0.08,
       "conc_top10": null,
       "cot_pctile": null,
       "cot_net": null,
@@ -19041,7 +19041,7 @@
       "abs_strength": 35.87786259541985,
       "rank_1m_ago": 66.66666666666666,
       "rank_3m_ago": 66.66666666666666,
-      "base_rank_6m": 59.03540903540903,
+      "base_rank_6m": 59.34065934065933,
       "delta_1m": 11.111111111111128,
       "delta_3m": 11.111111111111128,
       "quadrant_1m": "neutral",
@@ -19068,8 +19068,8 @@
       "dollar_vol_20d": 409373428.74,
       "dollar_vol_trend": -13.5228,
       "liquidity_flag": "ok",
-      "beta_1y": 0.0,
-      "corr_1y": 0.0,
+      "beta_1y": 0.01,
+      "corr_1y": 0.04,
       "conc_top10": null,
       "cot_pctile": null,
       "cot_net": null,
@@ -19196,12 +19196,12 @@
     {
       "ticker": "VGK",
       "current_rank": 50.0,
-      "abs_strength": 61.06870229007634,
+      "abs_strength": 60.30534351145038,
       "rank_1m_ago": 38.46153846153847,
-      "rank_3m_ago": 46.15384615384615,
+      "rank_3m_ago": 42.30769230769231,
       "base_rank_6m": 41.124260355029584,
       "delta_1m": 11.538461538461533,
-      "delta_3m": 3.8461538461538467,
+      "delta_3m": 7.692307692307693,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
       "name": "Vanguard FTSE Europe",
@@ -19420,8 +19420,8 @@
       "dollar_vol_20d": 314150659.34,
       "dollar_vol_trend": 12.7419,
       "liquidity_flag": "ok",
-      "beta_1y": 0.65,
-      "corr_1y": 0.83,
+      "beta_1y": 0.66,
+      "corr_1y": 0.84,
       "conc_top10": 34.8,
       "cot_pctile": null,
       "cot_net": null,
@@ -19809,7 +19809,7 @@
       "dollar_vol_trend": -6.3954,
       "liquidity_flag": "ok",
       "beta_1y": 0.34,
-      "corr_1y": 0.36,
+      "corr_1y": 0.37,
       "conc_top10": 55.9,
       "cot_pctile": null,
       "cot_net": null,
@@ -19975,7 +19975,7 @@
       "abs_strength": 16.793893129770993,
       "rank_1m_ago": 20.0,
       "rank_3m_ago": 20.0,
-      "base_rank_6m": 22.197802197802197,
+      "base_rank_6m": 21.75824175824176,
       "delta_1m": 0.0,
       "delta_3m": 0.0,
       "quadrant_1m": "chronic_loser",
@@ -20002,7 +20002,7 @@
       "dollar_vol_20d": 12397511.88,
       "dollar_vol_trend": -8.6513,
       "liquidity_flag": "ok",
-      "beta_1y": 0.54,
+      "beta_1y": 0.55,
       "corr_1y": 0.53,
       "conc_top10": 21.2,
       "cot_pctile": null,
@@ -20165,19 +20165,19 @@
     },
     {
       "ticker": "VOO",
-      "current_rank": 40.0,
-      "abs_strength": 58.01526717557252,
-      "rank_1m_ago": 60.0,
-      "rank_3m_ago": 70.0,
-      "base_rank_6m": 44.72527472527472,
-      "delta_1m": -20.0,
+      "current_rank": 30.0,
+      "abs_strength": 57.25190839694656,
+      "rank_1m_ago": 80.0,
+      "rank_3m_ago": 60.0,
+      "base_rank_6m": 44.94505494505494,
+      "delta_1m": -50.0,
       "delta_3m": -30.0,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
       "name": "Vanguard S&P 500",
       "category": "US Equity",
       "benchmark": "SPY",
-      "percentile_rank": 40.0,
+      "percentile_rank": 30.0,
       "ret_1m": -1.7575,
       "ret_3m": -3.1978,
       "ret_6m": -1.5087,
@@ -20360,10 +20360,10 @@
     {
       "ticker": "VT",
       "current_rank": 57.692307692307686,
-      "abs_strength": 62.59541984732825,
+      "abs_strength": 61.832061068702295,
       "rank_1m_ago": 61.53846153846154,
       "rank_3m_ago": 50.0,
-      "base_rank_6m": 53.63482671174979,
+      "base_rank_6m": 53.71935756551141,
       "delta_1m": -3.846153846153854,
       "delta_3m": 7.692307692307686,
       "quadrant_1m": "neutral",
@@ -20391,7 +20391,7 @@
       "dollar_vol_trend": 10.3071,
       "liquidity_flag": "ok",
       "beta_1y": 0.98,
-      "corr_1y": 0.97,
+      "corr_1y": 0.96,
       "conc_top10": 21.5,
       "cot_pctile": null,
       "cot_net": null,
@@ -20553,19 +20553,19 @@
     },
     {
       "ticker": "VTI",
-      "current_rank": 60.0,
-      "abs_strength": 59.541984732824424,
-      "rank_1m_ago": 30.0,
-      "rank_3m_ago": 50.0,
+      "current_rank": 50.0,
+      "abs_strength": 58.778625954198475,
+      "rank_1m_ago": 40.0,
+      "rank_3m_ago": 70.0,
       "base_rank_6m": 46.92307692307692,
-      "delta_1m": 30.0,
-      "delta_3m": 10.0,
+      "delta_1m": 10.0,
+      "delta_3m": -20.0,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
       "name": "Vanguard Total Market",
       "category": "US Equity",
       "benchmark": "SPY",
-      "percentile_rank": 60.0,
+      "percentile_rank": 50.0,
       "ret_1m": -1.4838,
       "ret_3m": -3.0381,
       "ret_6m": -1.3908,
@@ -20585,7 +20585,7 @@
       "dollar_vol_trend": 27.9089,
       "liquidity_flag": "ok",
       "beta_1y": 0.98,
-      "corr_1y": 1.0,
+      "corr_1y": 0.99,
       "conc_top10": 33.1,
       "cot_pctile": null,
       "cot_net": null,
@@ -20750,10 +20750,10 @@
       "current_rank": 88.88888888888889,
       "abs_strength": 38.93129770992366,
       "rank_1m_ago": 77.77777777777779,
-      "rank_3m_ago": 61.111111111111114,
-      "base_rank_6m": 59.34065934065934,
+      "rank_3m_ago": 55.55555555555556,
+      "base_rank_6m": 59.64590964590964,
       "delta_1m": 11.1111111111111,
-      "delta_3m": 27.77777777777777,
+      "delta_3m": 33.33333333333333,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
       "name": "Vanguard Short-Term TIPS",
@@ -20779,7 +20779,7 @@
       "dollar_vol_trend": 2.6594,
       "liquidity_flag": "ok",
       "beta_1y": -0.01,
-      "corr_1y": -0.07,
+      "corr_1y": -0.06,
       "conc_top10": null,
       "cot_pctile": null,
       "cot_net": null,
@@ -20907,10 +20907,10 @@
       "ticker": "VWO",
       "current_rank": 26.923076923076923,
       "abs_strength": 41.98473282442748,
-      "rank_1m_ago": 42.30769230769231,
+      "rank_1m_ago": 46.15384615384615,
       "rank_3m_ago": 30.76923076923077,
-      "base_rank_6m": 41.75824175824176,
-      "delta_1m": -15.384615384615383,
+      "base_rank_6m": 41.58918005071851,
+      "delta_1m": -19.23076923076923,
       "delta_3m": -3.8461538461538467,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
@@ -20937,7 +20937,7 @@
       "dollar_vol_trend": 36.4321,
       "liquidity_flag": "ok",
       "beta_1y": 1.07,
-      "corr_1y": 0.86,
+      "corr_1y": 0.85,
       "conc_top10": 26.3,
       "cot_pctile": null,
       "cot_net": null,
@@ -21101,11 +21101,11 @@
       "ticker": "WCLD",
       "current_rank": 80.64516129032258,
       "abs_strength": 89.31297709923665,
-      "rank_1m_ago": 64.51612903225806,
-      "rank_3m_ago": 19.35483870967742,
-      "base_rank_6m": 27.791563275434243,
-      "delta_1m": 16.129032258064512,
-      "delta_3m": 61.29032258064515,
+      "rank_1m_ago": 67.74193548387096,
+      "rank_3m_ago": 22.58064516129032,
+      "base_rank_6m": 28.465083303792984,
+      "delta_1m": 12.903225806451616,
+      "delta_3m": 58.064516129032256,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
       "name": "WisdomTree Cloud Computing",
@@ -21130,7 +21130,7 @@
       "dollar_vol_20d": 13137839.52,
       "dollar_vol_trend": -45.0978,
       "liquidity_flag": "ok",
-      "beta_1y": 1.13,
+      "beta_1y": 1.14,
       "corr_1y": 0.42,
       "conc_top10": 20.3,
       "cot_pctile": null,
@@ -21293,7 +21293,7 @@
       "abs_strength": 45.038167938931295,
       "rank_1m_ago": 43.75,
       "rank_3m_ago": 18.75,
-      "base_rank_6m": 29.326923076923077,
+      "base_rank_6m": 29.67032967032967,
       "delta_1m": 25.0,
       "delta_3m": 50.0,
       "quadrant_1m": "neutral",
@@ -21323,10 +21323,10 @@
       "beta_1y": 0.18,
       "corr_1y": 0.12,
       "conc_top10": null,
-      "cot_pctile": 28.0,
-      "cot_net": -83934.0,
-      "cot_pct_oi": -15.3,
-      "cot_date": "2026-11-24",
+      "cot_pctile": 27.0,
+      "cot_net": -85003.0,
+      "cot_pct_oi": -15.4,
+      "cot_date": "2026-12-01",
       "cot_market": "Wheat SRW",
       "cot_kind": "Managed money \u00b7 \u0444\u044e\u0447\u044a\u0440\u0441\u0438 \u0438 \u043e\u043f\u0446\u0438\u0438",
       "aum": 234461744.0,
@@ -21450,10 +21450,10 @@
       "current_rank": 41.935483870967744,
       "abs_strength": 39.69465648854962,
       "rank_1m_ago": 29.03225806451613,
-      "rank_3m_ago": 67.74193548387096,
-      "base_rank_6m": 53.030840127614326,
+      "rank_3m_ago": 70.96774193548387,
+      "base_rank_6m": 52.747252747252745,
       "delta_1m": 12.903225806451612,
-      "delta_3m": -25.806451612903217,
+      "delta_3m": -29.032258064516128,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
       "name": "SPDR Aerospace & Defense",
@@ -21478,8 +21478,8 @@
       "dollar_vol_20d": 67918219.83,
       "dollar_vol_trend": -17.8071,
       "liquidity_flag": "ok",
-      "beta_1y": 1.31,
-      "corr_1y": 0.65,
+      "beta_1y": 1.29,
+      "corr_1y": 0.64,
       "conc_top10": 32.9,
       "cot_pctile": null,
       "cot_net": null,
@@ -21636,10 +21636,10 @@
       "current_rank": 77.41935483870968,
       "abs_strength": 88.54961832061069,
       "rank_1m_ago": 80.64516129032258,
-      "rank_3m_ago": 93.54838709677419,
-      "base_rank_6m": 88.86919532080822,
+      "rank_3m_ago": 90.32258064516128,
+      "base_rank_6m": 88.90464374335342,
       "delta_1m": -3.225806451612897,
-      "delta_3m": -16.129032258064512,
+      "delta_3m": -12.903225806451601,
       "quadrant_1m": "decayer",
       "quadrant_3m": "decayer",
       "name": "SPDR Biotech",
@@ -21664,7 +21664,7 @@
       "dollar_vol_20d": 1418573895.54,
       "dollar_vol_trend": 0.4531,
       "liquidity_flag": "ok",
-      "beta_1y": 1.06,
+      "beta_1y": 1.05,
       "corr_1y": 0.57,
       "conc_top10": 18.1,
       "cot_pctile": null,
@@ -21825,10 +21825,10 @@
       "ticker": "XLB",
       "current_rank": 90.0,
       "abs_strength": 86.25954198473282,
-      "rank_1m_ago": 80.0,
+      "rank_1m_ago": 70.0,
       "rank_3m_ago": 60.0,
       "base_rank_6m": 65.6043956043956,
-      "delta_1m": 10.0,
+      "delta_1m": 20.0,
       "delta_3m": 30.0,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
@@ -21854,8 +21854,8 @@
       "dollar_vol_20d": 642204284.35,
       "dollar_vol_trend": 7.6526,
       "liquidity_flag": "ok",
-      "beta_1y": 0.64,
-      "corr_1y": 0.5,
+      "beta_1y": 0.65,
+      "corr_1y": 0.51,
       "conc_top10": 58.1,
       "cot_pctile": null,
       "cot_net": null,
@@ -22017,7 +22017,7 @@
       "abs_strength": 10.687022900763358,
       "rank_1m_ago": 30.0,
       "rank_3m_ago": 10.0,
-      "base_rank_6m": 22.417582417582416,
+      "base_rank_6m": 22.197802197802197,
       "delta_1m": -20.0,
       "delta_3m": 0.0,
       "quadrant_1m": "chronic_loser",
@@ -22044,8 +22044,8 @@
       "dollar_vol_20d": 752909873.45,
       "dollar_vol_trend": 3.9909,
       "liquidity_flag": "ok",
-      "beta_1y": 0.94,
-      "corr_1y": 0.72,
+      "beta_1y": 0.93,
+      "corr_1y": 0.71,
       "conc_top10": 75.2,
       "cot_pctile": null,
       "cot_net": null,
@@ -22203,7 +22203,7 @@
       "abs_strength": 96.18320610687023,
       "rank_1m_ago": 100.0,
       "rank_3m_ago": 90.0,
-      "base_rank_6m": 95.05494505494505,
+      "base_rank_6m": 95.16483516483517,
       "delta_1m": 0.0,
       "delta_3m": 10.0,
       "quadrant_1m": "stable_winner",
@@ -22230,8 +22230,8 @@
       "dollar_vol_20d": 2173674971.33,
       "dollar_vol_trend": 0.2716,
       "liquidity_flag": "ok",
-      "beta_1y": -0.09,
-      "corr_1y": -0.05,
+      "beta_1y": -0.1,
+      "corr_1y": -0.06,
       "conc_top10": 78.4,
       "cot_pctile": null,
       "cot_net": null,
@@ -22389,7 +22389,7 @@
       "abs_strength": 51.14503816793893,
       "rank_1m_ago": 40.0,
       "rank_3m_ago": 50.0,
-      "base_rank_6m": 32.527472527472526,
+      "base_rank_6m": 32.857142857142854,
       "delta_1m": 0.0,
       "delta_3m": -10.0,
       "quadrant_1m": "neutral",
@@ -22583,7 +22583,7 @@
       "abs_strength": 67.93893129770993,
       "rank_1m_ago": 60.0,
       "rank_3m_ago": 80.0,
-      "base_rank_6m": 71.20879120879121,
+      "base_rank_6m": 70.98901098901099,
       "delta_1m": -10.0,
       "delta_3m": -30.0,
       "quadrant_1m": "neutral",
@@ -22610,8 +22610,8 @@
       "dollar_vol_20d": 1535343592.49,
       "dollar_vol_trend": 11.9871,
       "liquidity_flag": "ok",
-      "beta_1y": 0.79,
-      "corr_1y": 0.72,
+      "beta_1y": 0.77,
+      "corr_1y": 0.71,
       "conc_top10": 37.4,
       "cot_pctile": null,
       "cot_net": null,
@@ -22777,7 +22777,7 @@
       "abs_strength": 85.49618320610686,
       "rank_1m_ago": 90.0,
       "rank_3m_ago": 100.0,
-      "base_rank_6m": 94.72527472527473,
+      "base_rank_6m": 94.61538461538461,
       "delta_1m": -10.0,
       "delta_3m": -20.0,
       "quadrant_1m": "decayer",
@@ -22963,7 +22963,7 @@
       "abs_strength": 77.86259541984732,
       "rank_1m_ago": 50.0,
       "rank_3m_ago": 40.0,
-      "base_rank_6m": 36.7032967032967,
+      "base_rank_6m": 37.032967032967036,
       "delta_1m": 10.0,
       "delta_3m": 20.0,
       "quadrant_1m": "neutral",
@@ -22990,8 +22990,8 @@
       "dollar_vol_20d": 1966065659.82,
       "dollar_vol_trend": 39.657,
       "liquidity_flag": "ok",
-      "beta_1y": 0.12,
-      "corr_1y": 0.13,
+      "beta_1y": 0.13,
+      "corr_1y": 0.14,
       "conc_top10": 63.3,
       "cot_pctile": null,
       "cot_net": null,
@@ -23157,7 +23157,7 @@
       "abs_strength": 50.38167938931297,
       "rank_1m_ago": 60.0,
       "rank_3m_ago": 60.0,
-      "base_rank_6m": 51.20879120879121,
+      "base_rank_6m": 51.64835164835165,
       "delta_1m": 20.0,
       "delta_3m": 20.0,
       "quadrant_1m": "neutral",
@@ -23184,8 +23184,8 @@
       "dollar_vol_20d": 341790868.4,
       "dollar_vol_trend": 10.3733,
       "liquidity_flag": "ok",
-      "beta_1y": 0.33,
-      "corr_1y": 0.34,
+      "beta_1y": 0.34,
+      "corr_1y": 0.35,
       "conc_top10": 59.0,
       "cot_pctile": null,
       "cot_net": null,
@@ -23343,7 +23343,7 @@
       "abs_strength": 36.6412213740458,
       "rank_1m_ago": 20.0,
       "rank_3m_ago": 30.0,
-      "base_rank_6m": 36.81318681318681,
+      "base_rank_6m": 36.37362637362637,
       "delta_1m": 10.0,
       "delta_3m": 0.0,
       "quadrant_1m": "neutral",
@@ -23370,8 +23370,8 @@
       "dollar_vol_20d": 1054145397.31,
       "dollar_vol_trend": -7.8203,
       "liquidity_flag": "ok",
-      "beta_1y": 0.07,
-      "corr_1y": 0.06,
+      "beta_1y": 0.06,
+      "corr_1y": 0.05,
       "conc_top10": 58.7,
       "cot_pctile": null,
       "cot_net": null,
@@ -23527,10 +23527,10 @@
       "ticker": "XLV",
       "current_rank": 70.0,
       "abs_strength": 83.20610687022901,
-      "rank_1m_ago": 70.0,
+      "rank_1m_ago": 80.0,
       "rank_3m_ago": 70.0,
-      "base_rank_6m": 70.43956043956044,
-      "delta_1m": 0.0,
+      "base_rank_6m": 70.98901098901099,
+      "delta_1m": -10.0,
       "delta_3m": 0.0,
       "quadrant_1m": "neutral",
       "quadrant_3m": "neutral",
@@ -23557,7 +23557,7 @@
       "dollar_vol_trend": 32.9196,
       "liquidity_flag": "ok",
       "beta_1y": 0.35,
-      "corr_1y": 0.31,
+      "corr_1y": 0.32,
       "conc_top10": 61.4,
       "cot_pctile": null,
       "cot_net": null,
@@ -23715,7 +23715,7 @@
       "abs_strength": 33.587786259541986,
       "rank_1m_ago": 10.0,
       "rank_3m_ago": 20.0,
-      "base_rank_6m": 24.505494505494507,
+      "base_rank_6m": 24.175824175824175,
       "delta_1m": 10.0,
       "delta_3m": 0.0,
       "quadrant_1m": "riser",
@@ -23912,7 +23912,7 @@
     "US Sector"
   ],
   "barometer": {
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "indicators": [
       {
         "key": "hy_spread",
@@ -23926,7 +23926,7 @@
         "alarm_threshold": 3.5,
         "calibrated": "2026-06-18",
         "dist_to_alarm": 0.02,
-        "z": 2.53,
+        "z": 2.45,
         "z_base": null,
         "z_alarm": null,
         "trend_4w": "up",
@@ -23974,17 +23974,17 @@
         "source": "yfinance ^VIX",
         "kind": "abs",
         "stress_dir": "high",
-        "value": 20.43,
+        "value": 21.67,
         "zone": "gray",
         "base_threshold": 20.0,
         "alarm_threshold": 25.0,
         "calibrated": "2026-06-18",
-        "dist_to_alarm": 4.57,
-        "z": 1.22,
+        "dist_to_alarm": 3.33,
+        "z": 1.7,
         "z_base": null,
         "z_alarm": null,
         "trend_4w": "down",
-        "change_4w_pct": -19.84
+        "change_4w_pct": -17.59
       },
       {
         "key": "breakeven_10y",
@@ -23992,17 +23992,17 @@
         "source": "FRED T10YIE",
         "kind": "abs",
         "stress_dir": "high",
-        "value": 2.13,
+        "value": 2.11,
         "zone": "base",
         "base_threshold": 2.4,
         "alarm_threshold": 2.6,
         "calibrated": "2026-06-18",
-        "dist_to_alarm": 0.47,
-        "z": -2.7,
+        "dist_to_alarm": 0.49,
+        "z": -2.97,
         "z_base": null,
         "z_alarm": null,
         "trend_4w": "down",
-        "change_4w_pct": -3.8
+        "change_4w_pct": -2.96
       },
       {
         "key": "move",
@@ -24010,17 +24010,17 @@
         "source": "yfinance ^MOVE",
         "kind": "robust_z",
         "stress_dir": "high",
-        "value": 92.72,
+        "value": 90.43,
         "zone": "base",
         "base_threshold": null,
         "alarm_threshold": null,
         "calibrated": null,
         "dist_to_alarm": null,
-        "z": 0.65,
+        "z": 0.52,
         "z_base": 1.0,
         "z_alarm": 2.0,
-        "trend_4w": "up",
-        "change_4w_pct": 5.25
+        "trend_4w": "down",
+        "change_4w_pct": -9.45
       },
       {
         "key": "hyg_lqd",
@@ -24082,17 +24082,17 @@
         "source": "yfinance VUG/VTV (\u0440\u0430\u0441\u0442\u0435\u0436/\u0441\u0442\u043e\u0439\u043d\u043e\u0441\u0442; z_alarm 2.5 \u2014 S16)",
         "kind": "robust_z",
         "stress_dir": "high",
-        "value": 0.3665,
+        "value": 0.3569,
         "zone": "base",
         "base_threshold": null,
         "alarm_threshold": null,
         "calibrated": null,
         "dist_to_alarm": null,
-        "z": -1.62,
+        "z": -1.98,
         "z_base": 1.0,
         "z_alarm": 2.5,
-        "trend_4w": "down",
-        "change_4w_pct": -2.91
+        "trend_4w": "flat",
+        "change_4w_pct": -0.38
       }
     ],
     "snapshot": [
@@ -24102,7 +24102,7 @@
         "kind": "abs",
         "base": 3.0,
         "alarm": 3.5,
-        "z": 2.53,
+        "z": 2.45,
         "zone": "gray",
         "trend": "up",
         "stress_dir": "high",
@@ -24210,14 +24210,14 @@
             "value": 3.68
           },
           {
-            "date": "2026-12-02",
+            "date": "2026-12-03",
             "value": 3.48
           }
         ],
-        "value_date": "2026-12-02",
+        "value_date": "2026-12-03",
         "value_since": "2026-12-02",
-        "lag_sessions": 2,
-        "freshness": "late",
+        "lag_sessions": 1,
+        "freshness": "fresh",
         "stale": false
       },
       {
@@ -24470,11 +24470,11 @@
       },
       {
         "indicator": "VIX",
-        "value": 20.43,
+        "value": 21.67,
         "kind": "abs",
         "base": 20.0,
         "alarm": 25.0,
-        "z": 1.22,
+        "z": 1.7,
         "zone": "gray",
         "trend": "down",
         "stress_dir": "high",
@@ -24583,7 +24583,7 @@
           },
           {
             "date": "2026-12-04",
-            "value": 20.43
+            "value": 21.67
           }
         ],
         "value_date": "2026-12-04",
@@ -24594,11 +24594,11 @@
       },
       {
         "indicator": "10Y breakeven",
-        "value": 2.13,
+        "value": 2.11,
         "kind": "abs",
         "base": 2.4,
         "alarm": 2.6,
-        "z": -2.7,
+        "z": -2.97,
         "zone": "base",
         "trend": "down",
         "stress_dir": "high",
@@ -24706,25 +24706,25 @@
             "value": 2.15
           },
           {
-            "date": "2026-12-03",
-            "value": 2.13
+            "date": "2026-12-04",
+            "value": 2.11
           }
         ],
-        "value_date": "2026-12-03",
-        "value_since": "2026-12-03",
-        "lag_sessions": 1,
+        "value_date": "2026-12-04",
+        "value_since": "2026-12-04",
+        "lag_sessions": 0,
         "freshness": "fresh",
         "stale": false
       },
       {
         "indicator": "MOVE",
-        "value": 92.72,
+        "value": 90.43,
         "kind": "robust_z",
         "base": null,
         "alarm": null,
-        "z": 0.65,
+        "z": 0.52,
         "zone": "base",
-        "trend": "up",
+        "trend": "down",
         "stress_dir": "high",
         "z_base": 1.0,
         "z_alarm": 2.0,
@@ -24830,13 +24830,13 @@
             "value": 95.3
           },
           {
-            "date": "2026-12-03",
-            "value": 92.72
+            "date": "2026-12-04",
+            "value": 90.43
           }
         ],
-        "value_date": "2026-12-03",
-        "value_since": "2026-12-03",
-        "lag_sessions": 1,
+        "value_date": "2026-12-04",
+        "value_since": "2026-12-04",
+        "lag_sessions": 0,
         "freshness": "fresh",
         "stale": false
       },
@@ -25214,13 +25214,13 @@
       },
       {
         "indicator": "VUG/VTV",
-        "value": 0.3665,
+        "value": 0.3569,
         "kind": "robust_z",
         "base": null,
         "alarm": null,
-        "z": -1.62,
+        "z": -1.98,
         "zone": "base",
-        "trend": "down",
+        "trend": "flat",
         "stress_dir": "high",
         "z_base": 1.0,
         "z_alarm": 2.5,
@@ -25326,13 +25326,13 @@
             "value": 0.3607
           },
           {
-            "date": "2026-12-03",
-            "value": 0.3665
+            "date": "2026-12-04",
+            "value": 0.3569
           }
         ],
-        "value_date": "2026-12-03",
-        "value_since": "2026-12-03",
-        "lag_sessions": 1,
+        "value_date": "2026-12-04",
+        "value_since": "2026-12-04",
+        "lag_sessions": 0,
         "freshness": "fresh",
         "stale": false
       }
@@ -25343,12 +25343,12 @@
         "zone": "gray",
         "kind": "abs",
         "dist_to_alarm": 0.02,
-        "z": 2.53,
+        "z": 2.45,
         "trend_4w": "up",
         "change_4w_pct": 11.88,
-        "value_date": "2026-12-02",
-        "lag_sessions": 2,
-        "freshness": "late",
+        "value_date": "2026-12-03",
+        "lag_sessions": 1,
+        "freshness": "fresh",
         "stale": false
       },
       {
@@ -25381,10 +25381,10 @@
         "indicator": "VIX",
         "zone": "gray",
         "kind": "abs",
-        "dist_to_alarm": 4.57,
-        "z": 1.22,
+        "dist_to_alarm": 3.33,
+        "z": 1.7,
         "trend_4w": "down",
-        "change_4w_pct": -19.84,
+        "change_4w_pct": -17.59,
         "value_date": "2026-12-04",
         "lag_sessions": 0,
         "freshness": "fresh",
@@ -25394,12 +25394,12 @@
         "indicator": "10Y breakeven",
         "zone": "base",
         "kind": "abs",
-        "dist_to_alarm": 0.47,
-        "z": -2.7,
+        "dist_to_alarm": 0.49,
+        "z": -2.97,
         "trend_4w": "down",
-        "change_4w_pct": -3.8,
-        "value_date": "2026-12-03",
-        "lag_sessions": 1,
+        "change_4w_pct": -2.96,
+        "value_date": "2026-12-04",
+        "lag_sessions": 0,
         "freshness": "fresh",
         "stale": false
       },
@@ -25408,11 +25408,11 @@
         "zone": "base",
         "kind": "robust_z",
         "dist_to_alarm": null,
-        "z": 0.65,
-        "trend_4w": "up",
-        "change_4w_pct": 5.25,
-        "value_date": "2026-12-03",
-        "lag_sessions": 1,
+        "z": 0.52,
+        "trend_4w": "down",
+        "change_4w_pct": -9.45,
+        "value_date": "2026-12-04",
+        "lag_sessions": 0,
         "freshness": "fresh",
         "stale": false
       },
@@ -25460,11 +25460,11 @@
         "zone": "base",
         "kind": "robust_z",
         "dist_to_alarm": null,
-        "z": -1.62,
-        "trend_4w": "down",
-        "change_4w_pct": -2.91,
-        "value_date": "2026-12-03",
-        "lag_sessions": 1,
+        "z": -1.98,
+        "trend_4w": "flat",
+        "change_4w_pct": -0.38,
+        "value_date": "2026-12-04",
+        "lag_sessions": 0,
         "freshness": "fresh",
         "stale": false
       }
@@ -25572,7 +25572,6 @@
       "fresh_lag": 1,
       "stale_lag": 3,
       "late": [
-        "HY-spread",
         "XLE/SPY",
         "GLD/TLT",
         "HYG/LQD",
@@ -25584,7 +25583,7 @@
     }
   },
   "macro": {
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "items": [
       {
         "key": "stlfsi",
@@ -25622,13 +25621,13 @@
       {
         "key": "curve_2s10s",
         "name": "\u041a\u0440\u0438\u0432\u0430 2s10s",
-        "value": 0.21,
+        "value": 0.22,
         "zone": "gray",
         "z": null,
         "note": "\u0438\u043d\u0432\u0435\u0440\u0441\u0438\u044f (<0) = \u043f\u0440\u0435\u0434\u0443\u043f\u0440\u0435\u0434\u0438\u0442\u0435\u043b\u0435\u043d \u0441\u0438\u0433\u043d\u0430\u043b",
         "source": "FRED T10Y2Y",
         "trend_4w": "down",
-        "change_4w_pct": -12.9
+        "change_4w_pct": -16.07
       },
       {
         "key": "recession_prob",
@@ -25656,8 +25655,8 @@
   },
   "movers": {
     "available": true,
-    "as_of": "2026-12-03",
-    "prev_date": "2026-11-25",
+    "as_of": "2026-12-04",
+    "prev_date": "2026-11-27",
     "window_bdays": 5,
     "threshold": 15.0,
     "top_n": 15,
@@ -25675,8 +25674,16 @@
         "name": "SPDR S&P 400 Mid-Cap",
         "category": "US Equity",
         "prev": 20,
-        "now": 70,
-        "delta": 50
+        "now": 60,
+        "delta": 40
+      },
+      {
+        "ticker": "CORN",
+        "name": "Teucrium Corn Fund",
+        "category": "Commodity",
+        "prev": 25,
+        "now": 56,
+        "delta": 31
       },
       {
         "ticker": "VIG",
@@ -25687,12 +25694,12 @@
         "delta": 27
       },
       {
-        "ticker": "CORN",
-        "name": "Teucrium Corn Fund",
-        "category": "Commodity",
-        "prev": 31,
-        "now": 56,
-        "delta": 25
+        "ticker": "EWU",
+        "name": "iShares MSCI UK",
+        "category": "Intl Equity",
+        "prev": 54,
+        "now": 81,
+        "delta": 27
       },
       {
         "ticker": "FXF",
@@ -25703,19 +25710,27 @@
         "delta": 25
       },
       {
-        "ticker": "EWU",
-        "name": "iShares MSCI UK",
+        "ticker": "WEAT",
+        "name": "Teucrium Wheat Fund",
+        "category": "Commodity",
+        "prev": 44,
+        "now": 69,
+        "delta": 25
+      },
+      {
+        "ticker": "EWW",
+        "name": "iShares MSCI Mexico",
         "category": "Intl Equity",
-        "prev": 58,
-        "now": 81,
+        "prev": 50,
+        "now": 73,
         "delta": 23
       },
       {
-        "ticker": "VTI",
-        "name": "Vanguard Total Market",
+        "ticker": "SPY",
+        "name": "SPDR S&P 500",
         "category": "US Equity",
-        "prev": 40,
-        "now": 60,
+        "prev": 50,
+        "now": 70,
         "delta": 20
       },
       {
@@ -25735,14 +25750,6 @@
         "delta": 19
       },
       {
-        "ticker": "WEAT",
-        "name": "Teucrium Wheat Fund",
-        "category": "Commodity",
-        "prev": 50,
-        "now": 69,
-        "delta": 19
-      },
-      {
         "ticker": "IHI",
         "name": "iShares Medical Devices",
         "category": "Thematic",
@@ -25756,17 +25763,9 @@
         "ticker": "QQQ",
         "name": "Invesco Nasdaq 100",
         "category": "US Equity",
-        "prev": 90,
+        "prev": 100,
         "now": 10,
-        "delta": -80
-      },
-      {
-        "ticker": "EIS",
-        "name": "iShares MSCI Israel",
-        "category": "Intl Equity",
-        "prev": 92,
-        "now": 38,
-        "delta": -54
+        "delta": -90
       },
       {
         "ticker": "MTUM",
@@ -25777,9 +25776,25 @@
         "delta": -45
       },
       {
-        "ticker": "FXE",
-        "name": "Invesco CurrencyShares Euro",
-        "category": "Currency",
+        "ticker": "VOO",
+        "name": "Vanguard S&P 500",
+        "category": "US Equity",
+        "prev": 70,
+        "now": 30,
+        "delta": -40
+      },
+      {
+        "ticker": "EIS",
+        "name": "iShares MSCI Israel",
+        "category": "Intl Equity",
+        "prev": 73,
+        "now": 38,
+        "delta": -35
+      },
+      {
+        "ticker": "GDXJ",
+        "name": "VanEck Junior Gold Miners",
+        "category": "Commodity",
         "prev": 50,
         "now": 25,
         "delta": -25
@@ -25793,28 +25808,28 @@
         "delta": -25
       },
       {
-        "ticker": "IVV",
-        "name": "iShares Core S&P 500",
-        "category": "US Equity",
-        "prev": 70,
-        "now": 50,
-        "delta": -20
+        "ticker": "FXE",
+        "name": "Invesco CurrencyShares Euro",
+        "category": "Currency",
+        "prev": 50,
+        "now": 25,
+        "delta": -25
       },
       {
-        "ticker": "VOO",
-        "name": "Vanguard S&P 500",
+        "ticker": "IVV",
+        "name": "iShares Core S&P 500",
         "category": "US Equity",
         "prev": 60,
         "now": 40,
         "delta": -20
       },
       {
-        "ticker": "SPY",
-        "name": "SPDR S&P 500",
-        "category": "US Equity",
-        "prev": 50,
-        "now": 30,
-        "delta": -20
+        "ticker": "PPLT",
+        "name": "Aberdeen Platinum ETF",
+        "category": "Commodity",
+        "prev": 31,
+        "now": 12,
+        "delta": -19
       },
       {
         "ticker": "SLV",
@@ -25825,32 +25840,80 @@
         "delta": -19
       },
       {
-        "ticker": "GDXJ",
-        "name": "VanEck Junior Gold Miners",
-        "category": "Commodity",
-        "prev": 44,
-        "now": 25,
-        "delta": -19
+        "ticker": "URA",
+        "name": "VanEck Uranium & Nuclear",
+        "category": "Thematic",
+        "prev": 23,
+        "now": 6,
+        "delta": -16
+      },
+      {
+        "ticker": "IEMG",
+        "name": "iShares Core MSCI EM",
+        "category": "Intl Equity",
+        "prev": 81,
+        "now": 65,
+        "delta": -15
+      },
+      {
+        "ticker": "ACWI",
+        "name": "iShares MSCI ACWI",
+        "category": "Intl Equity",
+        "prev": 69,
+        "now": 54,
+        "delta": -15
       }
     ],
     "entered": [
       {
+        "ticker": "IJR",
+        "name": "iShares Core S&P Small-Cap",
+        "category": "US Equity",
+        "prev": 90,
+        "now": 100,
+        "delta": 10
+      },
+      {
+        "ticker": "BUG",
+        "name": "Global X Cybersecurity",
+        "category": "Thematic",
+        "prev": 90,
+        "now": 94,
+        "delta": 3
+      },
+      {
         "ticker": "EWC",
         "name": "iShares MSCI Canada",
         "category": "Intl Equity",
-        "prev": 85,
+        "prev": 88,
         "now": 92,
-        "delta": 8
+        "delta": 4
       }
     ],
     "left": [
       {
-        "ticker": "EIS",
-        "name": "iShares MSCI Israel",
+        "ticker": "QQQ",
+        "name": "Invesco Nasdaq 100",
+        "category": "US Equity",
+        "prev": 100,
+        "now": 10,
+        "delta": -90
+      },
+      {
+        "ticker": "SMH",
+        "name": "VanEck Semiconductor",
+        "category": "Thematic",
+        "prev": 94,
+        "now": 90,
+        "delta": -3
+      },
+      {
+        "ticker": "EWJ",
+        "name": "iShares MSCI Japan",
         "category": "Intl Equity",
         "prev": 92,
-        "now": 38,
-        "delta": -54
+        "now": 85,
+        "delta": -8
       }
     ]
   },
@@ -25884,13 +25947,13 @@
       "2026-11-13",
       "2026-11-20",
       "2026-11-27",
-      "2026-12-03"
+      "2026-12-04"
     ],
     "categories": [
       "US Sector",
       "Factor",
-      "Intl Equity",
       "US Equity",
+      "Intl Equity",
       "Thematic",
       "Real Estate",
       "Fixed Income",
@@ -25954,34 +26017,6 @@
         73.3,
         71.8
       ],
-      "Intl Equity": [
-        59.9,
-        59.2,
-        59.2,
-        61.5,
-        60.7,
-        61.8,
-        63.0,
-        60.7,
-        59.5,
-        56.9,
-        53.8,
-        62.6,
-        60.3,
-        59.9,
-        54.6,
-        65.3,
-        64.5,
-        66.8,
-        68.3,
-        63.4,
-        61.1,
-        56.1,
-        61.1,
-        61.1,
-        63.0,
-        61.5
-      ],
       "US Equity": [
         57.6,
         59.2,
@@ -26008,7 +26043,35 @@
         67.6,
         66.0,
         69.1,
-        59.2
+        62.2
+      ],
+      "Intl Equity": [
+        59.9,
+        59.2,
+        59.2,
+        61.5,
+        60.7,
+        61.8,
+        63.0,
+        60.7,
+        59.5,
+        56.9,
+        53.8,
+        62.6,
+        60.3,
+        59.9,
+        54.6,
+        65.3,
+        64.5,
+        66.8,
+        68.3,
+        63.4,
+        61.1,
+        56.1,
+        61.1,
+        61.1,
+        63.0,
+        60.7
       ],
       "Thematic": [
         68.7,
@@ -26173,45 +26236,45 @@
     "data": {
       "SPY": {
         "TLT": {
-          "c26": -0.47,
-          "c52": -0.16
+          "c26": -0.45,
+          "c52": -0.14
         },
         "GLD": {
           "c26": 0.5,
           "c52": 0.46
         },
         "USO": {
-          "c26": -0.06,
+          "c26": -0.08,
           "c52": -0.19
         },
         "UUP": {
-          "c26": 0.01,
-          "c52": -0.16
+          "c26": -0.01,
+          "c52": -0.17
         },
         "EEM": {
-          "c26": 0.84,
-          "c52": 0.8
+          "c26": 0.83,
+          "c52": 0.79
         },
         "HYG": {
-          "c26": 0.44,
-          "c52": 0.58
+          "c26": 0.45,
+          "c52": 0.59
         },
         "URA": {
-          "c26": 0.79,
-          "c52": 0.69
+          "c26": 0.77,
+          "c52": 0.68
         },
         "SOXX": {
-          "c26": 0.78,
+          "c26": 0.76,
           "c52": 0.75
         },
         "ITA": {
-          "c26": 0.68,
-          "c52": 0.6
+          "c26": 0.66,
+          "c52": 0.59
         }
       },
       "QQQ": {
         "SPY": {
-          "c26": 0.95,
+          "c26": 0.94,
           "c52": 0.94
         },
         "TLT": {
@@ -26296,7 +26359,7 @@
       "DIA": {
         "SPY": {
           "c26": 0.9,
-          "c52": 0.87
+          "c52": 0.86
         },
         "TLT": {
           "c26": -0.27,
@@ -26337,8 +26400,8 @@
       },
       "VTI": {
         "SPY": {
-          "c26": 1.0,
-          "c52": 1.0
+          "c26": 0.99,
+          "c52": 0.99
         },
         "TLT": {
           "c26": -0.45,
@@ -26505,7 +26568,7 @@
       },
       "IVV": {
         "SPY": {
-          "c26": 1.0,
+          "c26": 0.99,
           "c52": 1.0
         },
         "TLT": {
@@ -26547,7 +26610,7 @@
       },
       "VOO": {
         "SPY": {
-          "c26": 1.0,
+          "c26": 0.99,
           "c52": 1.0
         },
         "TLT": {
@@ -26589,7 +26652,7 @@
       },
       "XLK": {
         "SPY": {
-          "c26": 0.9,
+          "c26": 0.89,
           "c52": 0.89
         },
         "TLT": {
@@ -26631,7 +26694,7 @@
       },
       "XLF": {
         "SPY": {
-          "c26": 0.73,
+          "c26": 0.74,
           "c52": 0.66
         },
         "TLT": {
@@ -26673,8 +26736,8 @@
       },
       "XLE": {
         "SPY": {
-          "c26": 0.29,
-          "c52": -0.05
+          "c26": 0.28,
+          "c52": -0.06
         },
         "TLT": {
           "c26": -0.32,
@@ -26715,8 +26778,8 @@
       },
       "XLV": {
         "SPY": {
-          "c26": 0.33,
-          "c52": 0.31
+          "c26": 0.34,
+          "c52": 0.32
         },
         "TLT": {
           "c26": 0.01,
@@ -26757,8 +26820,8 @@
       },
       "XLI": {
         "SPY": {
-          "c26": 0.82,
-          "c52": 0.72
+          "c26": 0.8,
+          "c52": 0.71
         },
         "TLT": {
           "c26": -0.4,
@@ -26841,8 +26904,8 @@
       },
       "XLP": {
         "SPY": {
-          "c26": 0.17,
-          "c52": 0.13
+          "c26": 0.19,
+          "c52": 0.14
         },
         "TLT": {
           "c26": 0.21,
@@ -26883,8 +26946,8 @@
       },
       "XLU": {
         "SPY": {
-          "c26": 0.2,
-          "c52": 0.06
+          "c26": 0.19,
+          "c52": 0.05
         },
         "TLT": {
           "c26": 0.04,
@@ -26925,8 +26988,8 @@
       },
       "XLB": {
         "SPY": {
-          "c26": 0.66,
-          "c52": 0.5
+          "c26": 0.68,
+          "c52": 0.51
         },
         "TLT": {
           "c26": 0.06,
@@ -26967,8 +27030,8 @@
       },
       "XLC": {
         "SPY": {
-          "c26": 0.71,
-          "c52": 0.72
+          "c26": 0.69,
+          "c52": 0.71
         },
         "TLT": {
           "c26": -0.43,
@@ -27009,7 +27072,7 @@
       },
       "QUAL": {
         "SPY": {
-          "c26": 0.96,
+          "c26": 0.97,
           "c52": 0.95
         },
         "TLT": {
@@ -27051,8 +27114,8 @@
       },
       "MTUM": {
         "SPY": {
-          "c26": 0.77,
-          "c52": 0.8
+          "c26": 0.75,
+          "c52": 0.78
         },
         "TLT": {
           "c26": -0.53,
@@ -27093,7 +27156,7 @@
       },
       "USMV": {
         "SPY": {
-          "c26": 0.8,
+          "c26": 0.81,
           "c52": 0.73
         },
         "TLT": {
@@ -27135,7 +27198,7 @@
       },
       "VLUE": {
         "SPY": {
-          "c26": 0.79,
+          "c26": 0.78,
           "c52": 0.77
         },
         "TLT": {
@@ -27178,7 +27241,7 @@
       "SIZE": {
         "SPY": {
           "c26": 0.88,
-          "c52": 0.86
+          "c52": 0.85
         },
         "TLT": {
           "c26": -0.27,
@@ -27219,8 +27282,8 @@
       },
       "IWF": {
         "SPY": {
-          "c26": 0.97,
-          "c52": 0.97
+          "c26": 0.96,
+          "c52": 0.96
         },
         "TLT": {
           "c26": -0.52,
@@ -27261,7 +27324,7 @@
       },
       "IWD": {
         "SPY": {
-          "c26": 0.86,
+          "c26": 0.87,
           "c52": 0.84
         },
         "TLT": {
@@ -27345,8 +27408,8 @@
       },
       "VIG": {
         "SPY": {
-          "c26": 0.86,
-          "c52": 0.83
+          "c26": 0.87,
+          "c52": 0.84
         },
         "TLT": {
           "c26": -0.3,
@@ -27387,8 +27450,8 @@
       },
       "DVY": {
         "SPY": {
-          "c26": 0.46,
-          "c52": 0.35
+          "c26": 0.47,
+          "c52": 0.36
         },
         "TLT": {
           "c26": -0.02,
@@ -27429,8 +27492,8 @@
       },
       "SCHD": {
         "SPY": {
-          "c26": 0.56,
-          "c52": 0.44
+          "c26": 0.57,
+          "c52": 0.45
         },
         "TLT": {
           "c26": -0.07,
@@ -27471,8 +27534,8 @@
       },
       "ITA": {
         "SPY": {
-          "c26": 0.68,
-          "c52": 0.6
+          "c26": 0.66,
+          "c52": 0.59
         },
         "TLT": {
           "c26": -0.25,
@@ -27509,8 +27572,8 @@
       },
       "XAR": {
         "SPY": {
-          "c26": 0.72,
-          "c52": 0.65
+          "c26": 0.7,
+          "c52": 0.64
         },
         "TLT": {
           "c26": -0.3,
@@ -27551,8 +27614,8 @@
       },
       "PPA": {
         "SPY": {
-          "c26": 0.74,
-          "c52": 0.65
+          "c26": 0.72,
+          "c52": 0.64
         },
         "TLT": {
           "c26": -0.29,
@@ -27593,8 +27656,8 @@
       },
       "URA": {
         "SPY": {
-          "c26": 0.79,
-          "c52": 0.69
+          "c26": 0.77,
+          "c52": 0.68
         },
         "TLT": {
           "c26": -0.25,
@@ -27631,7 +27694,7 @@
       },
       "URNM": {
         "SPY": {
-          "c26": 0.73,
+          "c26": 0.71,
           "c52": 0.59
         },
         "TLT": {
@@ -27673,8 +27736,8 @@
       },
       "NLR": {
         "SPY": {
-          "c26": 0.77,
-          "c52": 0.66
+          "c26": 0.74,
+          "c52": 0.65
         },
         "TLT": {
           "c26": -0.31,
@@ -27715,8 +27778,8 @@
       },
       "ICLN": {
         "SPY": {
-          "c26": 0.66,
-          "c52": 0.6
+          "c26": 0.63,
+          "c52": 0.59
         },
         "TLT": {
           "c26": -0.27,
@@ -27757,8 +27820,8 @@
       },
       "QCLN": {
         "SPY": {
-          "c26": 0.82,
-          "c52": 0.76
+          "c26": 0.78,
+          "c52": 0.74
         },
         "TLT": {
           "c26": -0.46,
@@ -27799,8 +27862,8 @@
       },
       "TAN": {
         "SPY": {
-          "c26": 0.55,
-          "c52": 0.45
+          "c26": 0.53,
+          "c52": 0.44
         },
         "TLT": {
           "c26": -0.11,
@@ -27841,8 +27904,8 @@
       },
       "FAN": {
         "SPY": {
-          "c26": 0.51,
-          "c52": 0.44
+          "c26": 0.48,
+          "c52": 0.42
         },
         "TLT": {
           "c26": -0.27,
@@ -27883,8 +27946,8 @@
       },
       "CNRG": {
         "SPY": {
-          "c26": 0.74,
-          "c52": 0.63
+          "c26": 0.7,
+          "c52": 0.61
         },
         "TLT": {
           "c26": -0.32,
@@ -27925,7 +27988,7 @@
       },
       "SOXX": {
         "SPY": {
-          "c26": 0.78,
+          "c26": 0.76,
           "c52": 0.75
         },
         "TLT": {
@@ -27963,7 +28026,7 @@
       },
       "SMH": {
         "SPY": {
-          "c26": 0.82,
+          "c26": 0.81,
           "c52": 0.79
         },
         "TLT": {
@@ -28005,7 +28068,7 @@
       },
       "AIQ": {
         "SPY": {
-          "c26": 0.91,
+          "c26": 0.89,
           "c52": 0.88
         },
         "TLT": {
@@ -28047,8 +28110,8 @@
       },
       "ARKK": {
         "SPY": {
-          "c26": 0.78,
-          "c52": 0.75
+          "c26": 0.76,
+          "c52": 0.73
         },
         "TLT": {
           "c26": -0.28,
@@ -28089,8 +28152,8 @@
       },
       "BOTZ": {
         "SPY": {
-          "c26": 0.9,
-          "c52": 0.87
+          "c26": 0.89,
+          "c52": 0.86
         },
         "TLT": {
           "c26": -0.43,
@@ -28131,8 +28194,8 @@
       },
       "ROBO": {
         "SPY": {
-          "c26": 0.92,
-          "c52": 0.87
+          "c26": 0.91,
+          "c52": 0.86
         },
         "TLT": {
           "c26": -0.52,
@@ -28173,8 +28236,8 @@
       },
       "HACK": {
         "SPY": {
-          "c26": 0.49,
-          "c52": 0.44
+          "c26": 0.48,
+          "c52": 0.43
         },
         "TLT": {
           "c26": -0.17,
@@ -28216,7 +28279,7 @@
       "BUG": {
         "SPY": {
           "c26": 0.41,
-          "c52": 0.4
+          "c52": 0.39
         },
         "TLT": {
           "c26": -0.07,
@@ -28257,8 +28320,8 @@
       },
       "CIBR": {
         "SPY": {
-          "c26": 0.6,
-          "c52": 0.55
+          "c26": 0.58,
+          "c52": 0.54
         },
         "TLT": {
           "c26": -0.31,
@@ -28341,8 +28404,8 @@
       },
       "CLOU": {
         "SPY": {
-          "c26": 0.67,
-          "c52": 0.52
+          "c26": 0.66,
+          "c52": 0.51
         },
         "TLT": {
           "c26": -0.33,
@@ -28425,8 +28488,8 @@
       },
       "BLOK": {
         "SPY": {
-          "c26": 0.75,
-          "c52": 0.73
+          "c26": 0.72,
+          "c52": 0.72
         },
         "TLT": {
           "c26": -0.42,
@@ -28467,7 +28530,7 @@
       },
       "IBB": {
         "SPY": {
-          "c26": 0.51,
+          "c26": 0.5,
           "c52": 0.53
         },
         "TLT": {
@@ -28509,7 +28572,7 @@
       },
       "XBI": {
         "SPY": {
-          "c26": 0.52,
+          "c26": 0.51,
           "c52": 0.57
         },
         "TLT": {
@@ -28551,8 +28614,8 @@
       },
       "IHI": {
         "SPY": {
-          "c26": 0.32,
-          "c52": 0.28
+          "c26": 0.34,
+          "c52": 0.29
         },
         "TLT": {
           "c26": 0.17,
@@ -28593,8 +28656,8 @@
       },
       "ARKG": {
         "SPY": {
-          "c26": 0.44,
-          "c52": 0.49
+          "c26": 0.42,
+          "c52": 0.48
         },
         "TLT": {
           "c26": -0.08,
@@ -28635,8 +28698,8 @@
       },
       "PAVE": {
         "SPY": {
-          "c26": 0.73,
-          "c52": 0.61
+          "c26": 0.71,
+          "c52": 0.6
         },
         "TLT": {
           "c26": -0.33,
@@ -28677,8 +28740,8 @@
       },
       "IFRA": {
         "SPY": {
-          "c26": 0.58,
-          "c52": 0.44
+          "c26": 0.55,
+          "c52": 0.43
         },
         "TLT": {
           "c26": -0.23,
@@ -28719,8 +28782,8 @@
       },
       "GII": {
         "SPY": {
-          "c26": 0.48,
-          "c52": 0.3
+          "c26": 0.46,
+          "c52": 0.29
         },
         "TLT": {
           "c26": -0.06,
@@ -28762,7 +28825,7 @@
       "EWU": {
         "SPY": {
           "c26": 0.65,
-          "c52": 0.6
+          "c52": 0.59
         },
         "TLT": {
           "c26": -0.25,
@@ -28845,8 +28908,8 @@
       },
       "EWQ": {
         "SPY": {
-          "c26": 0.66,
-          "c52": 0.64
+          "c26": 0.65,
+          "c52": 0.63
         },
         "TLT": {
           "c26": -0.22,
@@ -28929,8 +28992,8 @@
       },
       "EWP": {
         "SPY": {
-          "c26": 0.67,
-          "c52": 0.63
+          "c26": 0.68,
+          "c52": 0.64
         },
         "TLT": {
           "c26": -0.28,
@@ -29055,7 +29118,7 @@
       },
       "IEUR": {
         "SPY": {
-          "c26": 0.79,
+          "c26": 0.78,
           "c52": 0.73
         },
         "TLT": {
@@ -29097,8 +29160,8 @@
       },
       "EWJ": {
         "SPY": {
-          "c26": 0.9,
-          "c52": 0.76
+          "c26": 0.89,
+          "c52": 0.75
         },
         "TLT": {
           "c26": -0.45,
@@ -29139,8 +29202,8 @@
       },
       "EWA": {
         "SPY": {
-          "c26": 0.73,
-          "c52": 0.65
+          "c26": 0.71,
+          "c52": 0.64
         },
         "TLT": {
           "c26": -0.13,
@@ -29181,7 +29244,7 @@
       },
       "EWC": {
         "SPY": {
-          "c26": 0.77,
+          "c26": 0.76,
           "c52": 0.71
         },
         "TLT": {
@@ -29223,8 +29286,8 @@
       },
       "EWT": {
         "SPY": {
-          "c26": 0.93,
-          "c52": 0.84
+          "c26": 0.92,
+          "c52": 0.83
         },
         "TLT": {
           "c26": -0.47,
@@ -29265,8 +29328,8 @@
       },
       "EWY": {
         "SPY": {
-          "c26": 0.63,
-          "c52": 0.63
+          "c26": 0.61,
+          "c52": 0.62
         },
         "TLT": {
           "c26": -0.35,
@@ -29307,7 +29370,7 @@
       },
       "EWS": {
         "SPY": {
-          "c26": 0.73,
+          "c26": 0.74,
           "c52": 0.67
         },
         "TLT": {
@@ -29433,8 +29496,8 @@
       },
       "FXI": {
         "SPY": {
-          "c26": 0.29,
-          "c52": 0.37
+          "c26": 0.3,
+          "c52": 0.38
         },
         "TLT": {
           "c26": -0.15,
@@ -29475,8 +29538,8 @@
       },
       "KWEB": {
         "SPY": {
-          "c26": 0.4,
-          "c52": 0.44
+          "c26": 0.41,
+          "c52": 0.45
         },
         "TLT": {
           "c26": -0.09,
@@ -29517,8 +29580,8 @@
       },
       "EWZ": {
         "SPY": {
-          "c26": 0.45,
-          "c52": 0.4
+          "c26": 0.46,
+          "c52": 0.41
         },
         "TLT": {
           "c26": -0.21,
@@ -29559,8 +29622,8 @@
       },
       "EEM": {
         "SPY": {
-          "c26": 0.84,
-          "c52": 0.8
+          "c26": 0.83,
+          "c52": 0.79
         },
         "TLT": {
           "c26": -0.42,
@@ -29597,8 +29660,8 @@
       },
       "VWO": {
         "SPY": {
-          "c26": 0.92,
-          "c52": 0.86
+          "c26": 0.91,
+          "c52": 0.85
         },
         "TLT": {
           "c26": -0.4,
@@ -29639,8 +29702,8 @@
       },
       "IEMG": {
         "SPY": {
-          "c26": 0.86,
-          "c52": 0.81
+          "c26": 0.84,
+          "c52": 0.8
         },
         "TLT": {
           "c26": -0.42,
@@ -29681,7 +29744,7 @@
       },
       "EWW": {
         "SPY": {
-          "c26": 0.41,
+          "c26": 0.4,
           "c52": 0.41
         },
         "TLT": {
@@ -29723,7 +29786,7 @@
       },
       "EIS": {
         "SPY": {
-          "c26": 0.74,
+          "c26": 0.72,
           "c52": 0.62
         },
         "TLT": {
@@ -29765,7 +29828,7 @@
       },
       "ACWI": {
         "SPY": {
-          "c26": 0.99,
+          "c26": 0.98,
           "c52": 0.97
         },
         "TLT": {
@@ -29807,8 +29870,8 @@
       },
       "VT": {
         "SPY": {
-          "c26": 0.99,
-          "c52": 0.97
+          "c26": 0.98,
+          "c52": 0.96
         },
         "TLT": {
           "c26": -0.43,
@@ -29849,8 +29912,8 @@
       },
       "TLT": {
         "SPY": {
-          "c26": -0.47,
-          "c52": -0.16
+          "c26": -0.45,
+          "c52": -0.14
         },
         "GLD": {
           "c26": -0.07,
@@ -29887,8 +29950,8 @@
       },
       "IEF": {
         "SPY": {
-          "c26": -0.5,
-          "c52": -0.14
+          "c26": -0.47,
+          "c52": -0.12
         },
         "TLT": {
           "c26": 0.92,
@@ -29929,8 +29992,8 @@
       },
       "SHY": {
         "SPY": {
-          "c26": -0.46,
-          "c52": -0.16
+          "c26": -0.4,
+          "c52": -0.12
         },
         "TLT": {
           "c26": 0.66,
@@ -29971,8 +30034,8 @@
       },
       "GOVT": {
         "SPY": {
-          "c26": -0.52,
-          "c52": -0.17
+          "c26": -0.48,
+          "c52": -0.14
         },
         "TLT": {
           "c26": 0.93,
@@ -30013,8 +30076,8 @@
       },
       "BND": {
         "SPY": {
-          "c26": -0.42,
-          "c52": -0.06
+          "c26": -0.39,
+          "c52": -0.04
         },
         "TLT": {
           "c26": 0.94,
@@ -30055,8 +30118,8 @@
       },
       "AGG": {
         "SPY": {
-          "c26": -0.43,
-          "c52": -0.07
+          "c26": -0.39,
+          "c52": -0.04
         },
         "TLT": {
           "c26": 0.93,
@@ -30097,8 +30160,8 @@
       },
       "BNDX": {
         "SPY": {
-          "c26": -0.15,
-          "c52": 0.22
+          "c26": -0.13,
+          "c52": 0.23
         },
         "TLT": {
           "c26": 0.72,
@@ -30139,8 +30202,8 @@
       },
       "LQD": {
         "SPY": {
-          "c26": -0.3,
-          "c52": 0.07
+          "c26": -0.28,
+          "c52": 0.08
         },
         "TLT": {
           "c26": 0.91,
@@ -30181,8 +30244,8 @@
       },
       "HYG": {
         "SPY": {
-          "c26": 0.44,
-          "c52": 0.58
+          "c26": 0.45,
+          "c52": 0.59
         },
         "TLT": {
           "c26": 0.3,
@@ -30219,8 +30282,8 @@
       },
       "JNK": {
         "SPY": {
-          "c26": 0.42,
-          "c52": 0.56
+          "c26": 0.44,
+          "c52": 0.58
         },
         "TLT": {
           "c26": 0.3,
@@ -30261,8 +30324,8 @@
       },
       "EMB": {
         "SPY": {
-          "c26": 0.39,
-          "c52": 0.52
+          "c26": 0.43,
+          "c52": 0.55
         },
         "TLT": {
           "c26": 0.51,
@@ -30303,8 +30366,8 @@
       },
       "TIP": {
         "SPY": {
-          "c26": -0.44,
-          "c52": -0.09
+          "c26": -0.39,
+          "c52": -0.06
         },
         "TLT": {
           "c26": 0.83,
@@ -30345,8 +30408,8 @@
       },
       "VTIP": {
         "SPY": {
-          "c26": -0.34,
-          "c52": -0.07
+          "c26": -0.32,
+          "c52": -0.06
         },
         "TLT": {
           "c26": 0.49,
@@ -30387,8 +30450,8 @@
       },
       "MUB": {
         "SPY": {
-          "c26": -0.12,
-          "c52": 0.12
+          "c26": -0.1,
+          "c52": 0.14
         },
         "TLT": {
           "c26": 0.7,
@@ -30429,8 +30492,8 @@
       },
       "VCIT": {
         "SPY": {
-          "c26": -0.33,
-          "c52": 0.06
+          "c26": -0.29,
+          "c52": 0.08
         },
         "TLT": {
           "c26": 0.89,
@@ -30471,8 +30534,8 @@
       },
       "VCSH": {
         "SPY": {
-          "c26": -0.37,
-          "c52": 0.0
+          "c26": -0.32,
+          "c52": 0.04
         },
         "TLT": {
           "c26": 0.78,
@@ -30513,8 +30576,8 @@
       },
       "BKLN": {
         "SPY": {
-          "c26": 0.47,
-          "c52": 0.34
+          "c26": 0.46,
+          "c52": 0.33
         },
         "TLT": {
           "c26": -0.19,
@@ -30555,8 +30618,8 @@
       },
       "FLOT": {
         "SPY": {
-          "c26": 0.18,
-          "c52": 0.28
+          "c26": 0.28,
+          "c52": 0.34
         },
         "TLT": {
           "c26": 0.03,
@@ -30635,7 +30698,7 @@
       },
       "IAU": {
         "SPY": {
-          "c26": 0.5,
+          "c26": 0.49,
           "c52": 0.46
         },
         "TLT": {
@@ -30677,8 +30740,8 @@
       },
       "SLV": {
         "SPY": {
-          "c26": 0.61,
-          "c52": 0.47
+          "c26": 0.6,
+          "c52": 0.46
         },
         "TLT": {
           "c26": -0.24,
@@ -30719,7 +30782,7 @@
       },
       "USO": {
         "SPY": {
-          "c26": -0.06,
+          "c26": -0.08,
           "c52": -0.19
         },
         "TLT": {
@@ -30757,8 +30820,8 @@
       },
       "DBC": {
         "SPY": {
-          "c26": 0.19,
-          "c52": 0.01
+          "c26": 0.18,
+          "c52": 0.0
         },
         "TLT": {
           "c26": -0.27,
@@ -30799,7 +30862,7 @@
       },
       "DBA": {
         "SPY": {
-          "c26": 0.37,
+          "c26": 0.38,
           "c52": 0.25
         },
         "TLT": {
@@ -30841,8 +30904,8 @@
       },
       "PDBC": {
         "SPY": {
-          "c26": 0.19,
-          "c52": 0.0
+          "c26": 0.18,
+          "c52": -0.0
         },
         "TLT": {
           "c26": -0.28,
@@ -30883,7 +30946,7 @@
       },
       "CPER": {
         "SPY": {
-          "c26": 0.69,
+          "c26": 0.68,
           "c52": 0.66
         },
         "TLT": {
@@ -30925,7 +30988,7 @@
       },
       "WEAT": {
         "SPY": {
-          "c26": 0.18,
+          "c26": 0.17,
           "c52": 0.12
         },
         "TLT": {
@@ -30968,7 +31031,7 @@
       "CORN": {
         "SPY": {
           "c26": 0.23,
-          "c52": 0.14
+          "c52": 0.13
         },
         "TLT": {
           "c26": -0.12,
@@ -31009,8 +31072,8 @@
       },
       "PALL": {
         "SPY": {
-          "c26": 0.5,
-          "c52": 0.42
+          "c26": 0.46,
+          "c52": 0.4
         },
         "TLT": {
           "c26": -0.11,
@@ -31051,7 +31114,7 @@
       },
       "PPLT": {
         "SPY": {
-          "c26": 0.5,
+          "c26": 0.49,
           "c52": 0.35
         },
         "TLT": {
@@ -31093,7 +31156,7 @@
       },
       "COPX": {
         "SPY": {
-          "c26": 0.71,
+          "c26": 0.7,
           "c52": 0.65
         },
         "TLT": {
@@ -31261,8 +31324,8 @@
       },
       "VNQ": {
         "SPY": {
-          "c26": 0.22,
-          "c52": 0.36
+          "c26": 0.23,
+          "c52": 0.37
         },
         "TLT": {
           "c26": 0.07,
@@ -31303,8 +31366,8 @@
       },
       "IYR": {
         "SPY": {
-          "c26": 0.22,
-          "c52": 0.35
+          "c26": 0.23,
+          "c52": 0.36
         },
         "TLT": {
           "c26": 0.09,
@@ -31345,8 +31408,8 @@
       },
       "SCHH": {
         "SPY": {
-          "c26": 0.17,
-          "c52": 0.31
+          "c26": 0.18,
+          "c52": 0.32
         },
         "TLT": {
           "c26": 0.07,
@@ -31387,8 +31450,8 @@
       },
       "XLRE": {
         "SPY": {
-          "c26": 0.24,
-          "c52": 0.34
+          "c26": 0.25,
+          "c52": 0.35
         },
         "TLT": {
           "c26": 0.07,
@@ -31429,7 +31492,7 @@
       },
       "VNQI": {
         "SPY": {
-          "c26": 0.42,
+          "c26": 0.43,
           "c52": 0.53
         },
         "TLT": {
@@ -31471,8 +31534,8 @@
       },
       "UUP": {
         "SPY": {
-          "c26": 0.01,
-          "c52": -0.16
+          "c26": -0.01,
+          "c52": -0.17
         },
         "TLT": {
           "c26": -0.14,
@@ -31509,8 +31572,8 @@
       },
       "FXE": {
         "SPY": {
-          "c26": 0.02,
-          "c52": 0.19
+          "c26": 0.05,
+          "c52": 0.21
         },
         "TLT": {
           "c26": 0.14,
@@ -31551,8 +31614,8 @@
       },
       "FXY": {
         "SPY": {
-          "c26": -0.1,
-          "c52": 0.0
+          "c26": -0.08,
+          "c52": 0.01
         },
         "TLT": {
           "c26": 0.02,
@@ -31593,8 +31656,8 @@
       },
       "FXF": {
         "SPY": {
-          "c26": -0.15,
-          "c52": 0.11
+          "c26": -0.11,
+          "c52": 0.13
         },
         "TLT": {
           "c26": 0.36,
