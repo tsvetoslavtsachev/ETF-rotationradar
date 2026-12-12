@@ -1465,10 +1465,10 @@
         "value": 0.14,
         "zone": "gray",
         "label": "плоска",
-        "value_date": "2026-12-09",
+        "value_date": "2026-12-11",
         "note": "лидерен бадж (крива 2s10s) — оцветява прочита, НЕ глас в брояча",
-        "lag_sessions": 2,
-        "freshness": "late",
+        "lag_sessions": 0,
+        "freshness": "fresh",
         "stale": false
       }
     },
