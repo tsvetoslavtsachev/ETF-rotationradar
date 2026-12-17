@@ -8,9 +8,9 @@
     "breakeven_10y": {
       "series_id": "mkt_breakeven_10y",
       "base_rows": 5990,
-      "tail_rows": 2,
+      "tail_rows": 3,
       "base_last": "2026-12-11",
-      "fetch_last": "2026-12-15",
+      "fetch_last": "2026-12-16",
       "overlap": 5990,
       "overlap_mismatches": 0,
       "worst_abs_diff": 0.0,
@@ -21,9 +21,9 @@
     "hy_spread": {
       "series_id": "mkt_hy_oas",
       "base_rows": 842,
-      "tail_rows": 2,
+      "tail_rows": 3,
       "base_last": "2026-12-10",
-      "fetch_last": "2026-12-14",
+      "fetch_last": "2026-12-15",
       "overlap": 782,
       "overlap_mismatches": 0,
       "worst_abs_diff": 0.0,
