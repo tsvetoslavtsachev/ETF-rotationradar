@@ -1471,8 +1471,8 @@
       "atr_pct": 0.4186,
       "chandelier_stop": 47.5496,
       "stop_distance_pct": -1.1263,
-      "dollar_vol_20d": 281170786.5,
-      "dollar_vol_trend": 3.7899,
+      "dollar_vol_20d": 281211693.9,
+      "dollar_vol_trend": 3.8001,
       "liquidity_flag": "ok",
       "beta_1y": 0.01,
       "corr_1y": 0.05,
@@ -1823,8 +1823,8 @@
       "atr_pct": 4.1604,
       "chandelier_stop": 53.3839,
       "stop_distance_pct": 11.7038,
-      "dollar_vol_20d": 344087185.75,
-      "dollar_vol_trend": 84.8109,
+      "dollar_vol_20d": 344138879.04,
+      "dollar_vol_trend": 84.8224,
       "liquidity_flag": "ok",
       "beta_1y": 1.25,
       "corr_1y": 0.42,
@@ -2755,10 +2755,10 @@
       "beta_1y": 0.16,
       "corr_1y": 0.15,
       "conc_top10": null,
-      "cot_pctile": 21.0,
-      "cot_net": -203136.0,
-      "cot_pct_oi": -8.7,
-      "cot_date": "2026-12-16",
+      "cot_pctile": 17.0,
+      "cot_net": -227812.0,
+      "cot_pct_oi": -9.7,
+      "cot_date": "2026-12-21",
       "cot_market": "Corn",
       "cot_kind": "Managed money \u00b7 \u0444\u044e\u0447\u044a\u0440\u0441\u0438 \u0438 \u043e\u043f\u0446\u0438\u0438",
       "aum": 134731216.0,
@@ -2913,10 +2913,10 @@
       "beta_1y": 0.83,
       "corr_1y": 0.67,
       "conc_top10": null,
-      "cot_pctile": 33.0,
-      "cot_net": 22703.0,
-      "cot_pct_oi": 7.0,
-      "cot_date": "2026-12-16",
+      "cot_pctile": 37.0,
+      "cot_net": 24546.0,
+      "cot_pct_oi": 7.7,
+      "cot_date": "2026-12-21",
       "cot_market": "Copper",
       "cot_kind": "Managed money \u00b7 \u0444\u044e\u0447\u044a\u0440\u0441\u0438 \u0438 \u043e\u043f\u0446\u0438\u0438",
       "aum": 485560736.0,
@@ -6643,8 +6643,8 @@
       "atr_pct": 4.2344,
       "chandelier_stop": 121.6941,
       "stop_distance_pct": 4.4863,
-      "dollar_vol_20d": 1960973160.53,
-      "dollar_vol_trend": -9.5738,
+      "dollar_vol_20d": 1961889875.51,
+      "dollar_vol_trend": -9.5436,
       "liquidity_flag": "ok",
       "beta_1y": 2.06,
       "corr_1y": 0.6,
@@ -8439,8 +8439,8 @@
       "atr_pct": 3.8856,
       "chandelier_stop": 74.5617,
       "stop_distance_pct": 2.4955,
-      "dollar_vol_20d": 1944359681.84,
-      "dollar_vol_trend": 0.8792,
+      "dollar_vol_20d": 1944443798.85,
+      "dollar_vol_trend": 0.8822,
       "liquidity_flag": "ok",
       "beta_1y": 1.57,
       "corr_1y": 0.45,
@@ -8949,16 +8949,16 @@
       "atr_pct": 2.1631,
       "chandelier_stop": 331.4113,
       "stop_distance_pct": -0.0366,
-      "dollar_vol_20d": 3253654563.83,
-      "dollar_vol_trend": -2.3936,
+      "dollar_vol_20d": 3254691501.56,
+      "dollar_vol_trend": -2.3721,
       "liquidity_flag": "ok",
       "beta_1y": 0.69,
       "corr_1y": 0.44,
       "conc_top10": null,
-      "cot_pctile": 25.0,
-      "cot_net": 108566.0,
-      "cot_pct_oi": 20.3,
-      "cot_date": "2026-12-16",
+      "cot_pctile": 24.0,
+      "cot_net": 106699.0,
+      "cot_pct_oi": 20.0,
+      "cot_date": "2026-12-21",
       "cot_market": "Gold (COMEX)",
       "cot_kind": "Managed money \u00b7 \u0444\u044e\u0447\u044a\u0440\u0441\u0438 \u0438 \u043e\u043f\u0446\u0438\u0438",
       "aum": 121222176768.0,
@@ -9613,16 +9613,16 @@
       "atr_pct": 2.1471,
       "chandelier_stop": 67.9731,
       "stop_distance_pct": -0.034,
-      "dollar_vol_20d": 509081475.33,
-      "dollar_vol_trend": 19.2726,
+      "dollar_vol_20d": 509131418.57,
+      "dollar_vol_trend": 19.2799,
       "liquidity_flag": "ok",
       "beta_1y": 0.69,
       "corr_1y": 0.43,
       "conc_top10": null,
-      "cot_pctile": 25.0,
-      "cot_net": 108566.0,
-      "cot_pct_oi": 20.3,
-      "cot_date": "2026-12-16",
+      "cot_pctile": 24.0,
+      "cot_net": 106699.0,
+      "cot_pct_oi": 20.0,
+      "cot_date": "2026-12-21",
       "cot_market": "Gold (COMEX)",
       "cot_kind": "Managed money \u00b7 \u0444\u044e\u0447\u044a\u0440\u0441\u0438 \u0438 \u043e\u043f\u0446\u0438\u0438",
       "aum": 53899235328.0,
@@ -10157,10 +10157,10 @@
       "beta_1y": -0.06,
       "corr_1y": -0.17,
       "conc_top10": null,
-      "cot_pctile": 3.0,
-      "cot_net": -2539222.0,
-      "cot_pct_oi": -40.2,
-      "cot_date": "2026-12-16",
+      "cot_pctile": 1.0,
+      "cot_net": -2607232.0,
+      "cot_pct_oi": -41.4,
+      "cot_date": "2026-12-21",
       "cot_market": "UST 10Y Note",
       "cot_kind": "Leveraged funds \u00b7 \u0441\u0430\u043c\u043e \u0444\u044e\u0447\u044a\u0440\u0441\u0438",
       "aum": 45579825152.0,
@@ -12427,8 +12427,8 @@
       "atr_pct": 1.8215,
       "chandelier_stop": 262.5036,
       "stop_distance_pct": 1.9008,
-      "dollar_vol_20d": 6855548086.99,
-      "dollar_vol_trend": -2.5028,
+      "dollar_vol_20d": 6855775538.48,
+      "dollar_vol_trend": -2.5006,
       "liquidity_flag": "ok",
       "beta_1y": 0.91,
       "corr_1y": 0.8,
@@ -14261,10 +14261,10 @@
       "beta_1y": 1.17,
       "corr_1y": 0.44,
       "conc_top10": null,
-      "cot_pctile": 1.0,
-      "cot_net": -17300.0,
-      "cot_pct_oi": -56.6,
-      "cot_date": "2026-12-16",
+      "cot_pctile": 3.0,
+      "cot_net": -16683.0,
+      "cot_pct_oi": -56.1,
+      "cot_date": "2026-12-21",
       "cot_market": "Palladium",
       "cot_kind": "Managed money \u00b7 \u0444\u044e\u0447\u044a\u0440\u0441\u0438 \u0438 \u043e\u043f\u0446\u0438\u0438",
       "aum": 475943776.0,
@@ -14965,10 +14965,10 @@
       "beta_1y": 1.08,
       "corr_1y": 0.39,
       "conc_top10": null,
-      "cot_pctile": 4.0,
-      "cot_net": -9528.0,
+      "cot_pctile": 6.0,
+      "cot_net": -8708.0,
       "cot_pct_oi": -9.0,
-      "cot_date": "2026-12-16",
+      "cot_date": "2026-12-21",
       "cot_market": "Platinum",
       "cot_kind": "Managed money \u00b7 \u0444\u044e\u0447\u044a\u0440\u0441\u0438 \u0438 \u043e\u043f\u0446\u0438\u0438",
       "aum": 1505150592.0,
@@ -15311,8 +15311,8 @@
       "atr_pct": 2.5225,
       "chandelier_stop": 630.2936,
       "stop_distance_pct": 7.035,
-      "dollar_vol_20d": 33242515183.11,
-      "dollar_vol_trend": 3.0389,
+      "dollar_vol_20d": 33247325522.09,
+      "dollar_vol_trend": 3.0489,
       "liquidity_flag": "ok",
       "beta_1y": 1.36,
       "corr_1y": 0.94,
@@ -15893,8 +15893,8 @@
       "atr_pct": 1.4547,
       "chandelier_stop": 34.2543,
       "stop_distance_pct": -0.1882,
-      "dollar_vol_20d": 1000112043.27,
-      "dollar_vol_trend": 12.1754,
+      "dollar_vol_20d": 1000190680.27,
+      "dollar_vol_trend": 12.1811,
       "liquidity_flag": "ok",
       "beta_1y": 0.43,
       "corr_1y": 0.47,
@@ -16279,10 +16279,10 @@
       "beta_1y": -0.02,
       "corr_1y": -0.17,
       "conc_top10": null,
-      "cot_pctile": 95.0,
-      "cot_net": -1257905.0,
-      "cot_pct_oi": -31.5,
-      "cot_date": "2026-12-16",
+      "cot_pctile": 97.0,
+      "cot_net": -1176027.0,
+      "cot_pct_oi": -29.6,
+      "cot_date": "2026-12-21",
       "cot_market": "UST 2Y Note",
       "cot_kind": "Leveraged funds \u00b7 \u0441\u0430\u043c\u043e \u0444\u044e\u0447\u044a\u0440\u0441\u0438",
       "aum": 27037310976.0,
@@ -16431,8 +16431,8 @@
       "atr_pct": 4.204,
       "chandelier_stop": 67.3019,
       "stop_distance_pct": 3.5236,
-      "dollar_vol_20d": 85225259.18,
-      "dollar_vol_trend": 4.8765,
+      "dollar_vol_20d": 85265371.18,
+      "dollar_vol_trend": 4.9094,
       "liquidity_flag": "ok",
       "beta_1y": 1.85,
       "corr_1y": 0.49,
@@ -16783,16 +16783,16 @@
       "atr_pct": 4.0885,
       "chandelier_stop": 37.9013,
       "stop_distance_pct": -0.0035,
-      "dollar_vol_20d": 910168749.21,
-      "dollar_vol_trend": -0.478,
+      "dollar_vol_20d": 910301209.71,
+      "dollar_vol_trend": -0.4681,
       "liquidity_flag": "ok",
       "beta_1y": 1.52,
       "corr_1y": 0.47,
       "conc_top10": null,
-      "cot_pctile": 3.0,
-      "cot_net": -4468.0,
-      "cot_pct_oi": -3.3,
-      "cot_date": "2026-12-16",
+      "cot_pctile": 4.0,
+      "cot_net": -4343.0,
+      "cot_pct_oi": -3.2,
+      "cot_date": "2026-12-21",
       "cot_market": "Silver",
       "cot_kind": "Managed money \u00b7 \u0444\u044e\u0447\u044a\u0440\u0441\u0438 \u0438 \u043e\u043f\u0446\u0438\u0438",
       "aum": 21983102976.0,
@@ -17127,8 +17127,8 @@
       "atr_pct": 5.3755,
       "chandelier_stop": 125.2602,
       "stop_distance_pct": 15.0894,
-      "dollar_vol_20d": 5726545792.84,
-      "dollar_vol_trend": 5.2156,
+      "dollar_vol_20d": 5726890252.05,
+      "dollar_vol_trend": 5.2198,
       "liquidity_flag": "ok",
       "beta_1y": 2.2,
       "corr_1y": 0.76,
@@ -17313,8 +17313,8 @@
       "atr_pct": 1.7877,
       "chandelier_stop": 699.6818,
       "stop_distance_pct": 4.3471,
-      "dollar_vol_20d": 41745480998.64,
-      "dollar_vol_trend": 8.6576,
+      "dollar_vol_20d": 41748235020.77,
+      "dollar_vol_trend": 8.6623,
       "liquidity_flag": "ok",
       "beta_1y": 1.0,
       "corr_1y": 1.0,
@@ -17859,8 +17859,8 @@
       "atr_pct": 0.9064,
       "chandelier_stop": 79.9714,
       "stop_distance_pct": 0.0108,
-      "dollar_vol_20d": 3042110350.85,
-      "dollar_vol_trend": -8.4116,
+      "dollar_vol_20d": 3042608626.27,
+      "dollar_vol_trend": -8.401,
       "liquidity_flag": "ok",
       "beta_1y": -0.13,
       "corr_1y": -0.21,
@@ -18601,10 +18601,10 @@
       "beta_1y": -0.49,
       "corr_1y": -0.14,
       "conc_top10": null,
-      "cot_pctile": 13.0,
-      "cot_net": 38400.0,
-      "cot_pct_oi": 1.7,
-      "cot_date": "2026-12-16",
+      "cot_pctile": 17.0,
+      "cot_net": 50666.0,
+      "cot_pct_oi": 2.2,
+      "cot_date": "2026-12-21",
       "cot_market": "WTI Crude",
       "cot_kind": "Managed money \u00b7 \u0444\u044e\u0447\u044a\u0440\u0441\u0438 \u0438 \u043e\u043f\u0446\u0438\u0438",
       "aum": 1922691840.0,
@@ -20197,8 +20197,8 @@
       "atr_pct": 1.7814,
       "chandelier_stop": 643.4229,
       "stop_distance_pct": 4.3237,
-      "dollar_vol_20d": 8355826682.15,
-      "dollar_vol_trend": 32.6672,
+      "dollar_vol_20d": 8356448744.65,
+      "dollar_vol_trend": 32.6729,
       "liquidity_flag": "ok",
       "beta_1y": 0.99,
       "corr_1y": 1.0,
@@ -21327,10 +21327,10 @@
       "beta_1y": 0.18,
       "corr_1y": 0.13,
       "conc_top10": null,
-      "cot_pctile": 26.0,
-      "cot_net": -86163.0,
-      "cot_pct_oi": -13.5,
-      "cot_date": "2026-12-16",
+      "cot_pctile": 31.0,
+      "cot_net": -81876.0,
+      "cot_pct_oi": -12.8,
+      "cot_date": "2026-12-21",
       "cot_market": "Wheat SRW",
       "cot_kind": "Managed money \u00b7 \u0444\u044e\u0447\u044a\u0440\u0441\u0438 \u0438 \u043e\u043f\u0446\u0438\u0438",
       "aum": 210746128.0,
@@ -22991,8 +22991,8 @@
       "atr_pct": 1.6254,
       "chandelier_stop": 88.558,
       "stop_distance_pct": -1.4875,
-      "dollar_vol_20d": 1575316083.54,
-      "dollar_vol_trend": 4.3645,
+      "dollar_vol_20d": 1575412942.15,
+      "dollar_vol_trend": 4.3687,
       "liquidity_flag": "ok",
       "beta_1y": 0.16,
       "corr_1y": 0.18,
@@ -23924,13 +23924,13 @@
         "source": "FRED BAMLH0A0HYM2",
         "kind": "abs",
         "stress_dir": "high",
-        "value": 3.57,
+        "value": 3.58,
         "zone": "alarm",
         "base_threshold": 3.0,
         "alarm_threshold": 3.5,
         "calibrated": "2026-06-18",
-        "dist_to_alarm": -0.07,
-        "z": 2.38,
+        "dist_to_alarm": -0.08,
+        "z": 2.41,
         "z_base": null,
         "z_alarm": null,
         "trend_4w": "up",
@@ -23978,13 +23978,13 @@
         "source": "yfinance ^VIX",
         "kind": "abs",
         "stress_dir": "high",
-        "value": 17.35,
+        "value": 15.68,
         "zone": "base",
         "base_threshold": 20.0,
         "alarm_threshold": 25.0,
         "calibrated": "2026-06-18",
-        "dist_to_alarm": 7.65,
-        "z": -0.01,
+        "dist_to_alarm": 9.32,
+        "z": -0.66,
         "z_base": null,
         "z_alarm": null,
         "trend_4w": "down",
@@ -23996,13 +23996,13 @@
         "source": "FRED T10YIE",
         "kind": "abs",
         "stress_dir": "high",
-        "value": 2.16,
+        "value": 2.17,
         "zone": "base",
         "base_threshold": 2.4,
         "alarm_threshold": 2.6,
         "calibrated": "2026-06-18",
-        "dist_to_alarm": 0.44,
-        "z": -2.29,
+        "dist_to_alarm": 0.43,
+        "z": -2.16,
         "z_base": null,
         "z_alarm": null,
         "trend_4w": "flat",
@@ -24014,13 +24014,13 @@
         "source": "yfinance ^MOVE",
         "kind": "robust_z",
         "stress_dir": "high",
-        "value": 86.89,
+        "value": 85.05,
         "zone": "base",
         "base_threshold": null,
         "alarm_threshold": null,
         "calibrated": null,
         "dist_to_alarm": null,
-        "z": 0.31,
+        "z": 0.2,
         "z_base": 1.0,
         "z_alarm": 2.0,
         "trend_4w": "down",
@@ -24086,13 +24086,13 @@
         "source": "yfinance VUG/VTV (\u0440\u0430\u0441\u0442\u0435\u0436/\u0441\u0442\u043e\u0439\u043d\u043e\u0441\u0442; z_alarm 2.5 \u2014 S16)",
         "kind": "robust_z",
         "stress_dir": "high",
-        "value": 0.3763,
+        "value": 0.3729,
         "zone": "base",
         "base_threshold": null,
         "alarm_threshold": null,
         "calibrated": null,
         "dist_to_alarm": null,
-        "z": -1.15,
+        "z": -1.31,
         "z_base": 1.0,
         "z_alarm": 2.5,
         "trend_4w": "up",
@@ -24102,11 +24102,11 @@
     "snapshot": [
       {
         "indicator": "HY-spread",
-        "value": 3.57,
+        "value": 3.58,
         "kind": "abs",
         "base": 3.0,
         "alarm": 3.5,
-        "z": 2.38,
+        "z": 2.41,
         "zone": "alarm",
         "trend": "up",
         "stress_dir": "high",
@@ -24214,12 +24214,12 @@
             "value": 3.65
           },
           {
-            "date": "2026-12-21",
-            "value": 3.57
+            "date": "2026-12-22",
+            "value": 3.58
           }
         ],
-        "value_date": "2026-12-21",
-        "value_since": "2026-12-21",
+        "value_date": "2026-12-22",
+        "value_since": "2026-12-22",
         "lag_sessions": 1,
         "freshness": "fresh",
         "stale": false
@@ -24344,8 +24344,8 @@
         ],
         "value_date": "2026-12-21",
         "value_since": "2026-12-21",
-        "lag_sessions": 1,
-        "freshness": "fresh",
+        "lag_sessions": 2,
+        "freshness": "late",
         "stale": false
       },
       {
@@ -24468,17 +24468,17 @@
         ],
         "value_date": "2026-12-21",
         "value_since": "2026-12-21",
-        "lag_sessions": 1,
-        "freshness": "fresh",
+        "lag_sessions": 2,
+        "freshness": "late",
         "stale": false
       },
       {
         "indicator": "VIX",
-        "value": 17.35,
+        "value": 15.68,
         "kind": "abs",
         "base": 20.0,
         "alarm": 25.0,
-        "z": -0.01,
+        "z": -0.66,
         "zone": "base",
         "trend": "down",
         "stress_dir": "high",
@@ -24586,23 +24586,23 @@
             "value": 17.39
           },
           {
-            "date": "2026-12-22",
-            "value": 17.35
+            "date": "2026-12-23",
+            "value": 15.68
           }
         ],
-        "value_date": "2026-12-22",
-        "value_since": "2026-12-22",
+        "value_date": "2026-12-23",
+        "value_since": "2026-12-23",
         "lag_sessions": 0,
         "freshness": "fresh",
         "stale": false
       },
       {
         "indicator": "10Y breakeven",
-        "value": 2.16,
+        "value": 2.17,
         "kind": "abs",
         "base": 2.4,
         "alarm": 2.6,
-        "z": -2.29,
+        "z": -2.16,
         "zone": "base",
         "trend": "flat",
         "stress_dir": "high",
@@ -24710,23 +24710,23 @@
             "value": 2.14
           },
           {
-            "date": "2026-12-22",
-            "value": 2.16
+            "date": "2026-12-23",
+            "value": 2.17
           }
         ],
-        "value_date": "2026-12-22",
-        "value_since": "2026-12-22",
+        "value_date": "2026-12-23",
+        "value_since": "2026-12-23",
         "lag_sessions": 0,
         "freshness": "fresh",
         "stale": false
       },
       {
         "indicator": "MOVE",
-        "value": 86.89,
+        "value": 85.05,
         "kind": "robust_z",
         "base": null,
         "alarm": null,
-        "z": 0.31,
+        "z": 0.2,
         "zone": "base",
         "trend": "down",
         "stress_dir": "high",
@@ -24834,12 +24834,12 @@
             "value": 87.04
           },
           {
-            "date": "2026-12-22",
-            "value": 86.89
+            "date": "2026-12-23",
+            "value": 85.05
           }
         ],
-        "value_date": "2026-12-22",
-        "value_since": "2026-12-22",
+        "value_date": "2026-12-23",
+        "value_since": "2026-12-23",
         "lag_sessions": 0,
         "freshness": "fresh",
         "stale": false
@@ -24964,8 +24964,8 @@
         ],
         "value_date": "2026-12-21",
         "value_since": "2026-12-21",
-        "lag_sessions": 1,
-        "freshness": "fresh",
+        "lag_sessions": 2,
+        "freshness": "late",
         "stale": false
       },
       {
@@ -25088,8 +25088,8 @@
         ],
         "value_date": "2026-12-21",
         "value_since": "2026-12-21",
-        "lag_sessions": 1,
-        "freshness": "fresh",
+        "lag_sessions": 2,
+        "freshness": "late",
         "stale": false
       },
       {
@@ -25212,17 +25212,17 @@
         ],
         "value_date": "2026-12-21",
         "value_since": "2026-12-21",
-        "lag_sessions": 1,
-        "freshness": "fresh",
+        "lag_sessions": 2,
+        "freshness": "late",
         "stale": false
       },
       {
         "indicator": "VUG/VTV",
-        "value": 0.3763,
+        "value": 0.3729,
         "kind": "robust_z",
         "base": null,
         "alarm": null,
-        "z": -1.15,
+        "z": -1.31,
         "zone": "base",
         "trend": "up",
         "stress_dir": "high",
@@ -25231,111 +25231,111 @@
         "history": [
           {
             "date": "2026-07-02",
-            "value": 0.3915
+            "value": 0.3929
           },
           {
             "date": "2026-07-10",
-            "value": 0.4002
+            "value": 0.4016
           },
           {
             "date": "2026-07-17",
-            "value": 0.3927
-          },
-          {
-            "date": "2026-07-24",
-            "value": 0.3791
-          },
-          {
-            "date": "2026-07-31",
-            "value": 0.3888
-          },
-          {
-            "date": "2026-08-07",
-            "value": 0.4
-          },
-          {
-            "date": "2026-08-14",
             "value": 0.3941
           },
           {
+            "date": "2026-07-24",
+            "value": 0.3804
+          },
+          {
+            "date": "2026-07-31",
+            "value": 0.3901
+          },
+          {
+            "date": "2026-08-07",
+            "value": 0.4014
+          },
+          {
+            "date": "2026-08-14",
+            "value": 0.3955
+          },
+          {
             "date": "2026-08-21",
-            "value": 0.3879
+            "value": 0.3893
           },
           {
             "date": "2026-08-28",
-            "value": 0.3944
+            "value": 0.3958
           },
           {
             "date": "2026-09-04",
-            "value": 0.392
+            "value": 0.3934
           },
           {
             "date": "2026-09-11",
-            "value": 0.3944
+            "value": 0.3958
           },
           {
             "date": "2026-09-18",
-            "value": 0.4026
+            "value": 0.404
           },
           {
             "date": "2026-09-25",
-            "value": 0.4133
+            "value": 0.4148
           },
           {
             "date": "2026-10-02",
-            "value": 0.4197
+            "value": 0.4212
           },
           {
             "date": "2026-10-09",
-            "value": 0.4169
+            "value": 0.4184
           },
           {
             "date": "2026-10-16",
-            "value": 0.3936
+            "value": 0.395
           },
           {
             "date": "2026-10-23",
-            "value": 0.3855
+            "value": 0.3869
           },
           {
             "date": "2026-10-30",
-            "value": 0.373
+            "value": 0.3744
           },
           {
             "date": "2026-11-06",
-            "value": 0.3685
+            "value": 0.3698
           },
           {
             "date": "2026-11-13",
-            "value": 0.367
+            "value": 0.3683
           },
           {
             "date": "2026-11-20",
-            "value": 0.3533
+            "value": 0.3546
           },
           {
             "date": "2026-11-27",
-            "value": 0.3607
+            "value": 0.362
           },
           {
             "date": "2026-12-04",
-            "value": 0.3569
+            "value": 0.3582
           },
           {
             "date": "2026-12-11",
-            "value": 0.3594
+            "value": 0.3607
           },
           {
             "date": "2026-12-18",
-            "value": 0.3745
+            "value": 0.3758
           },
           {
-            "date": "2026-12-21",
-            "value": 0.3763
+            "date": "2026-12-22",
+            "value": 0.3729
           }
         ],
-        "value_date": "2026-12-21",
-        "value_since": "2026-12-21",
+        "value_date": "2026-12-22",
+        "value_since": "2026-12-22",
         "lag_sessions": 1,
         "freshness": "fresh",
         "stale": false
@@ -25346,11 +25346,11 @@
         "indicator": "HY-spread",
         "zone": "alarm",
         "kind": "abs",
-        "dist_to_alarm": -0.07,
-        "z": 2.38,
+        "dist_to_alarm": -0.08,
+        "z": 2.41,
         "trend_4w": "up",
         "change_4w_pct": 3.04,
-        "value_date": "2026-12-21",
+        "value_date": "2026-12-22",
         "lag_sessions": 1,
         "freshness": "fresh",
         "stale": false
@@ -25364,8 +25364,8 @@
         "trend_4w": "down",
         "change_4w_pct": -3.15,
         "value_date": "2026-12-21",
-        "lag_sessions": 1,
-        "freshness": "fresh",
+        "lag_sessions": 2,
+        "freshness": "late",
         "stale": false
       },
       {
@@ -25377,19 +25377,19 @@
         "trend_4w": "flat",
         "change_4w_pct": -1.57,
         "value_date": "2026-12-21",
-        "lag_sessions": 1,
-        "freshness": "fresh",
+        "lag_sessions": 2,
+        "freshness": "late",
         "stale": false
       },
       {
         "indicator": "VIX",
         "zone": "base",
         "kind": "abs",
-        "dist_to_alarm": 7.65,
-        "z": -0.01,
+        "dist_to_alarm": 9.32,
+        "z": -0.66,
         "trend_4w": "down",
         "change_4w_pct": -10.64,
-        "value_date": "2026-12-22",
+        "value_date": "2026-12-23",
         "lag_sessions": 0,
         "freshness": "fresh",
         "stale": false
@@ -25398,11 +25398,11 @@
         "indicator": "10Y breakeven",
         "zone": "base",
         "kind": "abs",
-        "dist_to_alarm": 0.44,
-        "z": -2.29,
+        "dist_to_alarm": 0.43,
+        "z": -2.16,
         "trend_4w": "flat",
         "change_4w_pct": -0.7,
-        "value_date": "2026-12-22",
+        "value_date": "2026-12-23",
         "lag_sessions": 0,
         "freshness": "fresh",
         "stale": false
@@ -25412,10 +25412,10 @@
         "zone": "base",
         "kind": "robust_z",
         "dist_to_alarm": null,
-        "z": 0.31,
+        "z": 0.2,
         "trend_4w": "down",
         "change_4w_pct": -5.98,
-        "value_date": "2026-12-22",
+        "value_date": "2026-12-23",
         "lag_sessions": 0,
         "freshness": "fresh",
         "stale": false
@@ -25429,8 +25429,8 @@
         "trend_4w": "flat",
         "change_4w_pct": -0.3,
         "value_date": "2026-12-21",
-        "lag_sessions": 1,
-        "freshness": "fresh",
+        "lag_sessions": 2,
+        "freshness": "late",
         "stale": false
       },
       {
@@ -25442,8 +25442,8 @@
         "trend_4w": "flat",
         "change_4w_pct": 0.84,
         "value_date": "2026-12-21",
-        "lag_sessions": 1,
-        "freshness": "fresh",
+        "lag_sessions": 2,
+        "freshness": "late",
         "stale": false
       },
       {
@@ -25455,8 +25455,8 @@
         "trend_4w": "flat",
         "change_4w_pct": -1.91,
         "value_date": "2026-12-21",
-        "lag_sessions": 1,
-        "freshness": "fresh",
+        "lag_sessions": 2,
+        "freshness": "late",
         "stale": false
       },
       {
@@ -25464,10 +25464,10 @@
         "zone": "base",
         "kind": "robust_z",
         "dist_to_alarm": null,
-        "z": -1.15,
+        "z": -1.31,
         "trend_4w": "up",
         "change_4w_pct": 2.26,
-        "value_date": "2026-12-21",
+        "value_date": "2026-12-22",
         "lag_sessions": 1,
         "freshness": "fresh",
         "stale": false
@@ -25567,8 +25567,8 @@
           "label": "\u043f\u043b\u043e\u0441\u043a\u0430",
           "value_date": "2026-12-21",
           "note": "\u043b\u0438\u0434\u0435\u0440\u0435\u043d \u0431\u0430\u0434\u0436 (\u043a\u0440\u0438\u0432\u0430 2s10s) \u2014 \u043e\u0446\u0432\u0435\u0442\u044f\u0432\u0430 \u043f\u0440\u043e\u0447\u0438\u0442\u0430, \u041d\u0415 \u0433\u043b\u0430\u0441 \u0432 \u0431\u0440\u043e\u044f\u0447\u0430",
-          "lag_sessions": 1,
-          "freshness": "fresh",
+          "lag_sessions": 2,
+          "freshness": "late",
           "stale": false
         }
       },
@@ -25577,11 +25577,17 @@
       "direction_grouped": "single"
     },
     "freshness": {
-      "newest_cohort": "2026-12-22",
+      "newest_cohort": "2026-12-23",
       "unit": "weekday sessions",
       "fresh_lag": 1,
       "stale_lag": 3,
-      "late": [],
+      "late": [
+        "XLE/SPY",
+        "GLD/TLT",
+        "HYG/LQD",
+        "XLY/XLP",
+        "IWM/SPY"
+      ],
       "stale": [],
       "missing": []
     }
@@ -25592,24 +25598,24 @@
       {
         "key": "stlfsi",
         "name": "Fin. Stress",
-        "value": -0.22,
+        "value": -0.24,
         "zone": "base",
         "z": null,
         "note": "0 = \u0441\u0440\u0435\u0434\u043d\u0438 \u0443\u0441\u043b\u043e\u0432\u0438\u044f; >0 \u043d\u0430\u0434 \u043d\u043e\u0440\u043c\u0430\u0442\u0430",
         "source": "FRED STLFSI4",
-        "trend_4w": "up",
-        "change_4w_pct": 219.68
+        "trend_4w": "down",
+        "change_4w_pct": -22.78
       },
       {
         "key": "nfci",
         "name": "Fin. Conditions",
-        "value": -0.43,
+        "value": -0.44,
         "zone": "base",
         "z": null,
         "note": "0 = \u0441\u0440\u0435\u0434\u043d\u0438; >0 \u043f\u043e-\u0441\u0442\u0435\u0433\u043d\u0430\u0442\u0438",
         "source": "FRED NFCI",
         "trend_4w": "flat",
-        "change_4w_pct": 1.06
+        "change_4w_pct": 1.87
       },
       {
         "key": "usd",
@@ -25625,7 +25631,7 @@
       {
         "key": "curve_2s10s",
         "name": "\u041a\u0440\u0438\u0432\u0430 2s10s",
-        "value": 0.16,
+        "value": 0.17,
         "zone": "gray",
         "z": null,
         "note": "\u0438\u043d\u0432\u0435\u0440\u0441\u0438\u044f (<0) = \u043f\u0440\u0435\u0434\u0443\u043f\u0440\u0435\u0434\u0438\u0442\u0435\u043b\u0435\u043d \u0441\u0438\u0433\u043d\u0430\u043b",
