@@ -1463,12 +1463,12 @@
         "note": "режимен маркер — не глас в брояча"
       },
       "t10y2y": {
-        "value": 0.17,
+        "value": 0.19,
         "zone": "gray",
         "label": "плоска",
-        "value_date": "2026-12-23",
+        "value_date": "2026-12-24",
         "note": "лидерен бадж (крива 2s10s) — оцветява прочита, НЕ глас в брояча",
-        "lag_sessions": 1,
+        "lag_sessions": 0,
         "freshness": "fresh",
         "stale": false
       }
