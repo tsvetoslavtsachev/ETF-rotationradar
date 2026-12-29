@@ -1785,11 +1785,11 @@
         ],
         [
           "Technology",
-          26.9
+          26.8
         ],
         [
           "Healthcare",
-          12.8
+          12.9
         ]
       ]
     },
@@ -8092,7 +8092,7 @@
       "liquidity_flag": "ok",
       "beta_1y": 0.43,
       "corr_1y": 0.34,
-      "conc_top10": 58.4,
+      "conc_top10": 58.3,
       "cot_pctile": null,
       "cot_net": null,
       "cot_pct_oi": null,
@@ -8217,29 +8217,29 @@
       "holdings": [
         [
           "00939",
-          10.15
+          10.11
         ],
         [
           "0700.HK",
-          8.03
+          8.13
         ],
         [
           "9988.HK",
-          8.02
+          8.03
         ],
         [
           "01398",
-          6.85
+          6.86
         ],
         [
           "1810.HK",
-          5.38
+          5.13
         ]
       ],
       "sectors": [
         [
           "Financials",
-          38.6
+          38.7
         ],
         [
           "Cons. Cyclical",
@@ -12169,23 +12169,23 @@
       "holdings": [
         [
           "AAPL",
-          6.3
+          6.25
         ],
         [
           "AMZN",
-          5.99
+          6.13
         ],
         [
           "MSFT",
-          4.86
+          4.82
         ],
         [
           "BRK-B",
-          2.87
+          2.85
         ],
         [
           "JPM",
-          2.29
+          2.3
         ]
       ],
       "sectors": [
@@ -12751,33 +12751,33 @@
       "holdings": [
         [
           "WELL",
-          10.44
+          10.37
         ],
         [
           "PLD",
-          8.47
+          8.55
         ],
         [
           "SPG",
-          5.03
+          5.04
         ],
         [
           "AMT",
-          4.8
+          4.84
         ],
         [
           "EQIX",
-          4.34
+          4.38
         ]
       ],
       "sectors": [
         [
           "Real Estate",
-          99.5
+          99.6
         ],
         [
           "Communication",
-          0.5
+          0.4
         ]
       ]
     },
@@ -13714,7 +13714,7 @@
       "liquidity_flag": "ok",
       "beta_1y": 1.4,
       "corr_1y": 0.79,
-      "conc_top10": 34.2,
+      "conc_top10": 37.9,
       "cot_pctile": null,
       "cot_net": null,
       "cot_pct_oi": null,
@@ -13838,38 +13838,38 @@
       ],
       "holdings": [
         [
-          "AMD",
-          5.43
-        ],
-        [
-          "JNJ",
-          4.18
-        ],
-        [
-          "MU",
-          4.12
-        ],
-        [
-          "CSCO",
-          3.76
+          "LLY",
+          4.59
         ],
         [
           "XOM",
-          3.12
+          4.58
+        ],
+        [
+          "MU",
+          4.46
+        ],
+        [
+          "JNJ",
+          4.4
+        ],
+        [
+          "AMD",
+          3.97
         ]
       ],
       "sectors": [
         [
           "Technology",
-          46.2
+          39.8
         ],
         [
           "Healthcare",
-          11.9
+          25.1
         ],
         [
-          "Industrials",
-          10.9
+          "Energy",
+          13.2
         ]
       ]
     },
@@ -15467,7 +15467,7 @@
         ],
         [
           "Communication",
-          12.3
+          12.4
         ],
         [
           "Cons. Cyclical",
@@ -18406,7 +18406,7 @@
       "liquidity_flag": "ok",
       "beta_1y": 0.56,
       "corr_1y": 0.74,
-      "conc_top10": 15.4,
+      "conc_top10": 14.8,
       "cot_pctile": null,
       "cot_net": null,
       "cot_pct_oi": null,
@@ -18531,37 +18531,37 @@
       "holdings": [
         [
           "MSI",
-          1.68
+          1.54
+        ],
+        [
+          "CVX",
+          1.52
         ],
         [
           "CB",
-          1.62
+          1.51
         ],
         [
           "BRK-B",
-          1.61
-        ],
-        [
-          "MCK",
-          1.6
+          1.48
         ],
         [
           "WELL",
-          1.57
+          1.47
         ]
       ],
       "sectors": [
         [
           "Technology",
-          29.4
-        ],
-        [
-          "Healthcare",
-          14.8
+          30.4
         ],
         [
           "Financials",
           14.6
+        ],
+        [
+          "Healthcare",
+          14.2
         ]
       ]
     },
@@ -23924,13 +23924,13 @@
         "source": "FRED BAMLH0A0HYM2",
         "kind": "abs",
         "stress_dir": "high",
-        "value": 3.55,
+        "value": 3.53,
         "zone": "alarm",
         "base_threshold": 3.0,
         "alarm_threshold": 3.5,
         "calibrated": "2026-06-18",
-        "dist_to_alarm": -0.05,
-        "z": 2.35,
+        "dist_to_alarm": -0.03,
+        "z": 2.2,
         "z_base": null,
         "z_alarm": null,
         "trend_4w": "up",
@@ -23948,7 +23948,7 @@
         "alarm_threshold": null,
         "calibrated": null,
         "dist_to_alarm": null,
-        "z": 1.14,
+        "z": 1.13,
         "z_base": 1.0,
         "z_alarm": 2.0,
         "trend_4w": "down",
@@ -23978,13 +23978,13 @@
         "source": "yfinance ^VIX",
         "kind": "abs",
         "stress_dir": "high",
-        "value": 14.82,
+        "value": 15.43,
         "zone": "base",
         "base_threshold": 20.0,
         "alarm_threshold": 25.0,
         "calibrated": "2026-06-18",
-        "dist_to_alarm": 10.18,
-        "z": -1.0,
+        "dist_to_alarm": 9.57,
+        "z": -0.76,
         "z_base": null,
         "z_alarm": null,
         "trend_4w": "down",
@@ -24014,13 +24014,13 @@
         "source": "yfinance ^MOVE",
         "kind": "robust_z",
         "stress_dir": "high",
-        "value": 82.73,
+        "value": 88.69,
         "zone": "base",
         "base_threshold": null,
         "alarm_threshold": null,
         "calibrated": null,
         "dist_to_alarm": null,
-        "z": 0.06,
+        "z": 0.42,
         "z_base": 1.0,
         "z_alarm": 2.0,
         "trend_4w": "down",
@@ -24038,7 +24038,7 @@
         "alarm_threshold": null,
         "calibrated": null,
         "dist_to_alarm": null,
-        "z": 1.74,
+        "z": 1.72,
         "z_base": 1.0,
         "z_alarm": 2.0,
         "trend_4w": "flat",
@@ -24056,7 +24056,7 @@
         "alarm_threshold": null,
         "calibrated": null,
         "dist_to_alarm": null,
-        "z": -0.6,
+        "z": -0.59,
         "z_base": 1.0,
         "z_alarm": 2.0,
         "trend_4w": "flat",
@@ -24086,13 +24086,13 @@
         "source": "yfinance VUG/VTV (\u0440\u0430\u0441\u0442\u0435\u0436/\u0441\u0442\u043e\u0439\u043d\u043e\u0441\u0442; z_alarm 2.5 \u2014 S16)",
         "kind": "robust_z",
         "stress_dir": "high",
-        "value": 0.3742,
+        "value": 0.3732,
         "zone": "base",
         "base_threshold": null,
         "alarm_threshold": null,
         "calibrated": null,
         "dist_to_alarm": null,
-        "z": -1.25,
+        "z": -1.27,
         "z_base": 1.0,
         "z_alarm": 2.5,
         "trend_4w": "up",
@@ -24102,11 +24102,11 @@
     "snapshot": [
       {
         "indicator": "HY-spread",
-        "value": 3.55,
+        "value": 3.53,
         "kind": "abs",
         "base": 3.0,
         "alarm": 3.5,
-        "z": 2.35,
+        "z": 2.2,
         "zone": "alarm",
         "trend": "up",
         "stress_dir": "high",
@@ -24214,14 +24214,14 @@
             "value": 3.65
           },
           {
-            "date": "2026-12-23",
-            "value": 3.55
+            "date": "2026-12-24",
+            "value": 3.53
           }
         ],
-        "value_date": "2026-12-23",
-        "value_since": "2026-12-23",
-        "lag_sessions": 1,
-        "freshness": "fresh",
+        "value_date": "2026-12-24",
+        "value_since": "2026-12-24",
+        "lag_sessions": 2,
+        "freshness": "late",
         "stale": false
       },
       {
@@ -24230,7 +24230,7 @@
         "kind": "robust_z",
         "base": null,
         "alarm": null,
-        "z": 1.14,
+        "z": 1.13,
         "zone": "gray",
         "trend": "down",
         "stress_dir": "high",
@@ -24344,8 +24344,8 @@
         ],
         "value_date": "2026-12-24",
         "value_since": "2026-12-24",
-        "lag_sessions": 0,
-        "freshness": "fresh",
+        "lag_sessions": 2,
+        "freshness": "late",
         "stale": false
       },
       {
@@ -24468,27 +24468,23 @@
         ],
         "value_date": "2026-12-24",
         "value_since": "2026-12-24",
-        "lag_sessions": 0,
-        "freshness": "fresh",
+        "lag_sessions": 2,
+        "freshness": "late",
         "stale": false
       },
       {
         "indicator": "VIX",
-        "value": 14.82,
+        "value": 15.43,
         "kind": "abs",
         "base": 20.0,
         "alarm": 25.0,
-        "z": -1.0,
+        "z": -0.76,
         "zone": "base",
         "trend": "down",
         "stress_dir": "high",
         "z_base": null,
         "z_alarm": null,
         "history": [
-          {
-            "date": "2026-07-02",
-            "value": 16.15
-          },
           {
             "date": "2026-07-10",
             "value": 15.03
@@ -24588,10 +24584,14 @@
           {
             "date": "2026-12-24",
             "value": 14.82
+          },
+          {
+            "date": "2026-12-28",
+            "value": 15.43
           }
         ],
-        "value_date": "2026-12-24",
-        "value_since": "2026-12-24",
+        "value_date": "2026-12-28",
+        "value_since": "2026-12-28",
         "lag_sessions": 0,
         "freshness": "fresh",
         "stale": false
@@ -24609,10 +24609,6 @@
         "z_base": null,
         "z_alarm": null,
         "history": [
-          {
-            "date": "2026-07-02",
-            "value": 2.23
-          },
           {
             "date": "2026-07-10",
             "value": 2.24
@@ -24712,9 +24708,13 @@
           {
             "date": "2026-12-24",
             "value": 2.17
+          },
+          {
+            "date": "2026-12-28",
+            "value": 2.17
           }
         ],
-        "value_date": "2026-12-24",
+        "value_date": "2026-12-28",
         "value_since": "2026-12-23",
         "lag_sessions": 0,
         "freshness": "fresh",
@@ -24722,21 +24722,17 @@
       },
       {
         "indicator": "MOVE",
-        "value": 82.73,
+        "value": 88.69,
         "kind": "robust_z",
         "base": null,
         "alarm": null,
-        "z": 0.06,
+        "z": 0.42,
         "zone": "base",
         "trend": "down",
         "stress_dir": "high",
         "z_base": 1.0,
         "z_alarm": 2.0,
         "history": [
-          {
-            "date": "2026-07-02",
-            "value": 65.4
-          },
           {
             "date": "2026-07-10",
             "value": 69.55
@@ -24836,10 +24832,14 @@
           {
             "date": "2026-12-24",
             "value": 82.73
+          },
+          {
+            "date": "2026-12-28",
+            "value": 88.69
           }
         ],
-        "value_date": "2026-12-24",
-        "value_since": "2026-12-24",
+        "value_date": "2026-12-28",
+        "value_since": "2026-12-28",
         "lag_sessions": 0,
         "freshness": "fresh",
         "stale": false
@@ -24850,7 +24850,7 @@
         "kind": "robust_z",
         "base": null,
         "alarm": null,
-        "z": 1.74,
+        "z": 1.72,
         "zone": "base",
         "trend": "flat",
         "stress_dir": "low",
@@ -24964,8 +24964,8 @@
         ],
         "value_date": "2026-12-24",
         "value_since": "2026-12-24",
-        "lag_sessions": 0,
-        "freshness": "fresh",
+        "lag_sessions": 2,
+        "freshness": "late",
         "stale": false
       },
       {
@@ -24974,7 +24974,7 @@
         "kind": "robust_z",
         "base": null,
         "alarm": null,
-        "z": -0.6,
+        "z": -0.59,
         "zone": "base",
         "trend": "flat",
         "stress_dir": "low",
@@ -25088,8 +25088,8 @@
         ],
         "value_date": "2026-12-24",
         "value_since": "2026-12-24",
-        "lag_sessions": 0,
-        "freshness": "fresh",
+        "lag_sessions": 2,
+        "freshness": "late",
         "stale": false
       },
       {
@@ -25212,27 +25212,23 @@
         ],
         "value_date": "2026-12-24",
         "value_since": "2026-12-24",
-        "lag_sessions": 0,
-        "freshness": "fresh",
+        "lag_sessions": 2,
+        "freshness": "late",
         "stale": false
       },
       {
         "indicator": "VUG/VTV",
-        "value": 0.3742,
+        "value": 0.3732,
         "kind": "robust_z",
         "base": null,
         "alarm": null,
-        "z": -1.25,
+        "z": -1.27,
         "zone": "base",
         "trend": "up",
         "stress_dir": "high",
         "z_base": 1.0,
         "z_alarm": 2.5,
         "history": [
-          {
-            "date": "2026-07-02",
-            "value": 0.3929
-          },
           {
             "date": "2026-07-10",
             "value": 0.4016
@@ -25332,10 +25328,14 @@
           {
             "date": "2026-12-24",
             "value": 0.3742
+          },
+          {
+            "date": "2026-12-28",
+            "value": 0.3732
           }
         ],
-        "value_date": "2026-12-24",
-        "value_since": "2026-12-24",
+        "value_date": "2026-12-28",
+        "value_since": "2026-12-28",
         "lag_sessions": 0,
         "freshness": "fresh",
         "stale": false
@@ -25346,13 +25346,13 @@
         "indicator": "HY-spread",
         "zone": "alarm",
         "kind": "abs",
-        "dist_to_alarm": -0.05,
-        "z": 2.35,
+        "dist_to_alarm": -0.03,
+        "z": 2.2,
         "trend_4w": "up",
         "change_4w_pct": 3.04,
-        "value_date": "2026-12-23",
-        "lag_sessions": 1,
-        "freshness": "fresh",
+        "value_date": "2026-12-24",
+        "lag_sessions": 2,
+        "freshness": "late",
         "stale": false
       },
       {
@@ -25360,12 +25360,12 @@
         "zone": "gray",
         "kind": "robust_z",
         "dist_to_alarm": null,
-        "z": 1.14,
+        "z": 1.13,
         "trend_4w": "down",
         "change_4w_pct": -3.15,
         "value_date": "2026-12-24",
-        "lag_sessions": 0,
-        "freshness": "fresh",
+        "lag_sessions": 2,
+        "freshness": "late",
         "stale": false
       },
       {
@@ -25377,19 +25377,19 @@
         "trend_4w": "flat",
         "change_4w_pct": -1.57,
         "value_date": "2026-12-24",
-        "lag_sessions": 0,
-        "freshness": "fresh",
+        "lag_sessions": 2,
+        "freshness": "late",
         "stale": false
       },
       {
         "indicator": "VIX",
         "zone": "base",
         "kind": "abs",
-        "dist_to_alarm": 10.18,
-        "z": -1.0,
+        "dist_to_alarm": 9.57,
+        "z": -0.76,
         "trend_4w": "down",
         "change_4w_pct": -10.64,
-        "value_date": "2026-12-24",
+        "value_date": "2026-12-28",
         "lag_sessions": 0,
         "freshness": "fresh",
         "stale": false
@@ -25402,7 +25402,7 @@
         "z": -2.16,
         "trend_4w": "flat",
         "change_4w_pct": -0.7,
-        "value_date": "2026-12-24",
+        "value_date": "2026-12-28",
         "lag_sessions": 0,
         "freshness": "fresh",
         "stale": false
@@ -25412,10 +25412,10 @@
         "zone": "base",
         "kind": "robust_z",
         "dist_to_alarm": null,
-        "z": 0.06,
+        "z": 0.42,
         "trend_4w": "down",
         "change_4w_pct": -5.98,
-        "value_date": "2026-12-24",
+        "value_date": "2026-12-28",
         "lag_sessions": 0,
         "freshness": "fresh",
         "stale": false
@@ -25425,12 +25425,12 @@
         "zone": "base",
         "kind": "robust_z",
         "dist_to_alarm": null,
-        "z": 1.74,
+        "z": 1.72,
         "trend_4w": "flat",
         "change_4w_pct": -0.3,
         "value_date": "2026-12-24",
-        "lag_sessions": 0,
-        "freshness": "fresh",
+        "lag_sessions": 2,
+        "freshness": "late",
         "stale": false
       },
       {
@@ -25438,12 +25438,12 @@
         "zone": "base",
         "kind": "robust_z",
         "dist_to_alarm": null,
-        "z": -0.6,
+        "z": -0.59,
         "trend_4w": "flat",
         "change_4w_pct": 0.84,
         "value_date": "2026-12-24",
-        "lag_sessions": 0,
-        "freshness": "fresh",
+        "lag_sessions": 2,
+        "freshness": "late",
         "stale": false
       },
       {
@@ -25455,8 +25455,8 @@
         "trend_4w": "flat",
         "change_4w_pct": -1.91,
         "value_date": "2026-12-24",
-        "lag_sessions": 0,
-        "freshness": "fresh",
+        "lag_sessions": 2,
+        "freshness": "late",
         "stale": false
       },
       {
@@ -25464,10 +25464,10 @@
         "zone": "base",
         "kind": "robust_z",
         "dist_to_alarm": null,
-        "z": -1.25,
+        "z": -1.27,
         "trend_4w": "up",
         "change_4w_pct": 2.26,
-        "value_date": "2026-12-24",
+        "value_date": "2026-12-28",
         "lag_sessions": 0,
         "freshness": "fresh",
         "stale": false
@@ -25567,8 +25567,8 @@
           "label": "\u043f\u043b\u043e\u0441\u043a\u0430",
           "value_date": "2026-12-24",
           "note": "\u043b\u0438\u0434\u0435\u0440\u0435\u043d \u0431\u0430\u0434\u0436 (\u043a\u0440\u0438\u0432\u0430 2s10s) \u2014 \u043e\u0446\u0432\u0435\u0442\u044f\u0432\u0430 \u043f\u0440\u043e\u0447\u0438\u0442\u0430, \u041d\u0415 \u0433\u043b\u0430\u0441 \u0432 \u0431\u0440\u043e\u044f\u0447\u0430",
-          "lag_sessions": 0,
-          "freshness": "fresh",
+          "lag_sessions": 2,
+          "freshness": "late",
           "stale": false
         }
       },
@@ -25577,11 +25577,18 @@
       "direction_grouped": "single"
     },
     "freshness": {
-      "newest_cohort": "2026-12-24",
+      "newest_cohort": "2026-12-28",
       "unit": "weekday sessions",
       "fresh_lag": 1,
       "stale_lag": 3,
-      "late": [],
+      "late": [
+        "HY-spread",
+        "XLE/SPY",
+        "GLD/TLT",
+        "HYG/LQD",
+        "XLY/XLP",
+        "IWM/SPY"
+      ],
       "stale": [],
       "missing": []
     }
@@ -25614,9 +25621,9 @@
       {
         "key": "usd",
         "name": "USD (Broad)",
-        "value": 125.88,
+        "value": 125.37,
         "zone": "alarm",
-        "z": 2.82,
+        "z": 2.55,
         "note": "\u0441\u0442\u0435\u0433\u043d\u0430\u0442 \u0441\u0438\u043b\u0435\u043d \u0434\u043e\u043b\u0430\u0440 = \u0433\u043b\u043e\u0431\u0430\u043b\u043d\u043e \u0437\u0430\u0442\u044f\u0433\u0430\u043d\u0435",
         "source": "FRED DTWEXBGS",
         "trend_4w": "flat",
@@ -25649,7 +25656,7 @@
         "name": "GLD/COPX",
         "value": 5.43,
         "zone": "base",
-        "z": -0.35,
+        "z": -0.34,
         "note": "\u0437\u043b\u0430\u0442\u043e/\u043c\u0435\u0434 \u2014 \u0441\u0442\u0440\u0430\u0445 \u0441\u0440\u0435\u0449\u0443 \u0440\u0430\u0441\u0442\u0435\u0436",
         "source": "yfinance GLD/COPX (\u043c\u0438\u043d\u044c\u043e\u0440\u0438, \u043d\u0435 \u0444\u044e\u0447\u044a\u0440\u0441\u0438 \u2014 \u043a\u043e\u043d\u0432\u0435\u043d\u0446\u0438\u044f)",
         "trend_4w": "flat",
