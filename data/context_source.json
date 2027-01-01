@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "by_indicator": {
     "breakeven_10y": "base+tail",
     "hy_spread": "base+tail"
@@ -8,26 +8,26 @@
     "breakeven_10y": {
       "series_id": "mkt_breakeven_10y",
       "base_rows": 5999,
-      "tail_rows": 3,
+      "tail_rows": 4,
       "base_last": "2026-12-24",
-      "fetch_last": "2026-12-30",
+      "fetch_last": "2026-12-31",
       "overlap": 5999,
       "overlap_mismatches": 0,
       "worst_abs_diff": 0.0,
-      "tail_bdays": 3,
+      "tail_bdays": 4,
       "max_tail_bdays": 10,
       "why": null
     },
     "hy_spread": {
       "series_id": "mkt_hy_oas",
       "base_rows": 851,
-      "tail_rows": 3,
+      "tail_rows": 4,
       "base_last": "2026-12-23",
-      "fetch_last": "2026-12-29",
-      "overlap": 782,
+      "fetch_last": "2026-12-30",
+      "overlap": 781,
       "overlap_mismatches": 0,
       "worst_abs_diff": 0.0,
-      "tail_bdays": 4,
+      "tail_bdays": 5,
       "max_tail_bdays": 10,
       "why": null
     }
